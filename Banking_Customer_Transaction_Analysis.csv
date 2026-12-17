@@ -1,0 +1,1001 @@
+Transaction_ID,Customer_ID,Transaction_Date,Transaction_Type,Amount,Channel,Merchant_or_Description,Transaction_Status,Branch_City,Customer_Name,Age,City,Account_Type,Customer_Segment,Account_Balance,Account_Open_Date
+TXN000001,CUST0032,2025-02-24 15:28:44,Withdrawal,32837.29,ATM,ATM Cash,Successful,Jaipur,Customer_032,74,Lucknow,Savings,Retail,183647.13,2025-02-24
+TXN000002,CUST0060,2025-08-22 04:51:17,Deposit,27914.55,Internet Banking,Salary Credit,Failed,Jaipur,Customer_060,38,Pune,Savings,Premium,156236.92,2022-04-25
+TXN000003,CUST0077,2025-11-10 18:22:42,Transfer,47506.98,Internet Banking,Salary Credit,Failed,Kolkata,Customer_077,29,Chennai,Current,Business,216355.85,2025-02-02
+TXN000004,CUST0021,2025-05-13 09:00:06,ATM Withdrawal,43088.6,Mobile App,Branch Cash,Failed,Kolkata,Customer_021,55,Ahmedabad,Salary,Premium,92094.12,2017-07-20
+TXN000005,CUST0081,2025-05-27 08:32:15,Withdrawal,13802.41,Mobile App,ATM Cash,Successful,Chennai,Customer_081,43,Chennai,Current,Retail,241805.05,2019-02-17
+TXN000006,CUST0070,2025-07-16 05:33:48,Deposit,7004.87,ATM,Salary Credit,Successful,Ahmedabad,Customer_070,58,Hyderabad,Savings,Business,111854.29,2023-11-30
+TXN000007,CUST0053,2025-02-01 07:31:50,Transfer,27176.3,Internet Banking,Rent Payment,Pending,Lucknow,Customer_053,65,Chennai,Savings,Retail,147083.95,2021-08-21
+TXN000008,CUST0090,2025-07-14 17:21:58,Deposit,42850.93,Branch,Other,Successful,Hyderabad,Customer_090,75,Hyderabad,Salary,Premium,167555.99,2019-08-29
+TXN000009,CUST0097,2025-10-03 19:53:02,Bill Payment,42687.05,UPI,Rent Payment,Successful,Kolkata,Customer_097,58,Lucknow,Current,Retail,205059.81,2024-06-03
+TXN000010,CUST0029,2025-07-19 12:14:17,Transfer,21848.22,Internet Banking,Grocery Store,Successful,Kolkata,Customer_029,71,Jaipur,Salary,Retail,40327.72,2024-07-20
+TXN000011,CUST0017,2025-10-31 20:32:55,Online Purchase,26752.77,Branch,Rent Payment,Successful,Ahmedabad,Customer_017,67,Mumbai,Savings,Retail,201748.84,2020-07-01
+TXN000012,CUST0018,2025-07-14 11:55:06,Bill Payment,9168.28,ATM,Restaurant,Pending,Chennai,Customer_018,35,Pune,Savings,Business,219400.99,2019-07-12
+TXN000013,CUST0044,2025-05-10 02:58:55,Bill Payment,13985.01,Internet Banking,Rent Payment,Successful,Jaipur,Customer_044,21,Ahmedabad,Salary,Premium,200646.65,2017-03-23
+TXN000014,CUST0007,2025-11-30 01:27:56,Transfer,11288.69,Branch,Utility Provider,Successful,Bengaluru,Customer_007,27,Bengaluru,Current,Retail,25454.6,2017-01-31
+TXN000015,CUST0003,2025-08-31 04:09:53,Online Purchase,7703.88,UPI,Online Marketplace,Successful,Kolkata,Customer_003,55,Ahmedabad,Savings,Retail,25689.57,2018-08-10
+TXN000016,CUST0090,2025-11-07 22:06:33,Transfer,38368.22,Branch,Online Marketplace,Successful,Hyderabad,Customer_090,75,Hyderabad,Salary,Premium,167555.99,2019-08-29
+TXN000017,CUST0014,2025-10-22 13:39:52,Online Purchase,1381.35,Internet Banking,Restaurant,Successful,Pune,Customer_014,59,Pune,Salary,Business,44856.82,2024-03-05
+TXN000018,CUST0076,2025-02-22 10:58:49,ATM Withdrawal,41545.52,UPI,ATM Cash,Successful,Lucknow,Customer_076,27,Bengaluru,Savings,Retail,220650.51,2016-04-11
+TXN000019,CUST0006,2025-02-05 18:25:17,Transfer,26683.99,Mobile App,Electronics Store,Successful,Ahmedabad,Customer_006,69,Mumbai,Savings,Business,107097.06,2019-02-12
+TXN000020,CUST0063,2025-11-22 16:44:18,Deposit,21732.82,ATM,Cash Deposit,Pending,Delhi,Customer_063,71,Jaipur,Salary,Premium,153890.25,2025-01-18
+TXN000021,CUST0094,2025-11-12 19:35:39,Online Purchase,48277.14,Internet Banking,Restaurant,Pending,Ahmedabad,Customer_094,55,Lucknow,Salary,Premium,117584.58,2020-12-16
+TXN000022,CUST0094,2025-02-14 10:09:19,Online Purchase,13492.94,Internet Banking,Fuel Station,Successful,Kolkata,Customer_094,55,Lucknow,Salary,Premium,117584.58,2020-12-16
+TXN000023,CUST0073,2025-01-15 17:59:49,Online Purchase,33442.6,Mobile App,Electronics Store,Successful,Kolkata,Customer_073,53,Delhi,Current,Retail,12852.64,2020-02-02
+TXN000024,CUST0028,2025-05-24 21:42:19,Transfer,39911.83,Mobile App,Electronics Store,Failed,Mumbai,Customer_028,50,Delhi,Salary,Retail,217953.35,2019-05-07
+TXN000025,CUST0067,2025-07-28 17:47:18,Withdrawal,4372.09,UPI,Other,Successful,Kolkata,Customer_067,63,Chennai,Savings,Business,159473.89,2018-12-17
+TXN000026,CUST0083,2025-02-17 10:42:46,ATM Withdrawal,24591.98,ATM,ATM Cash,Pending,Bengaluru,Customer_083,39,Mumbai,Savings,Premium,46695.53,2018-12-23
+TXN000027,CUST0040,2025-10-11 19:19:48,ATM Withdrawal,29119.62,Mobile App,Branch Cash,Pending,Jaipur,Customer_040,35,Kolkata,Savings,Business,35247.18,2022-05-27
+TXN000028,CUST0043,2025-06-06 09:09:11,Transfer,35172.46,ATM,Restaurant,Successful,Bengaluru,Customer_043,47,Mumbai,Salary,Business,246080.89,2017-02-07
+TXN000029,CUST0041,2025-04-05 06:58:25,Deposit,37169.77,ATM,Other,Pending,Hyderabad,Customer_041,54,Kolkata,Savings,Premium,202355.51,2018-02-18
+TXN000030,CUST0093,2025-11-02 10:18:13,Online Purchase,48832.69,Branch,Other,Successful,Hyderabad,Customer_093,71,Mumbai,Current,Premium,54520.21,2024-10-23
+TXN000031,CUST0030,2025-12-29 19:26:50,Transfer,9054.13,ATM,Grocery Store,Successful,Mumbai,Customer_030,28,Jaipur,Salary,Retail,150738.78,2021-06-24
+TXN000032,CUST0007,2025-11-23 17:52:20,Online Purchase,14677.62,Branch,Online Marketplace,Successful,Lucknow,Customer_007,27,Bengaluru,Current,Retail,25454.6,2017-01-31
+TXN000033,CUST0037,2025-04-05 01:52:14,Bill Payment,23987.84,Mobile App,Electronics Store,Pending,Pune,Customer_037,32,Pune,Current,Retail,148106.41,2018-07-31
+TXN000034,CUST0009,2025-03-19 05:25:55,Bill Payment,24638.15,UPI,Grocery Store,Successful,Pune,Customer_009,47,Jaipur,Savings,Premium,22003.05,2019-04-15
+TXN000035,CUST0032,2025-11-07 21:42:15,Deposit,27947.84,UPI,Cash Deposit,Successful,Jaipur,Customer_032,74,Lucknow,Savings,Retail,183647.13,2025-02-24
+TXN000036,CUST0049,2025-10-29 15:36:47,Bill Payment,45434.37,Mobile App,Restaurant,Failed,Lucknow,Customer_049,48,Bengaluru,Current,Retail,43247.69,2016-01-09
+TXN000037,CUST0008,2025-04-17 22:46:27,Online Purchase,48009.43,ATM,Utility Provider,Successful,Pune,Customer_008,40,Chennai,Salary,Premium,202264.25,2024-03-07
+TXN000038,CUST0021,2025-03-22 00:05:50,Withdrawal,8773.3,Internet Banking,ATM Cash,Pending,Lucknow,Customer_021,55,Ahmedabad,Salary,Premium,92094.12,2017-07-20
+TXN000039,CUST0061,2025-12-28 10:17:36,Transfer,1728.73,Internet Banking,Restaurant,Successful,Bengaluru,Customer_061,24,Pune,Salary,Retail,127706.46,2017-06-26
+TXN000040,CUST0034,2025-08-06 04:10:43,ATM Withdrawal,29530.5,UPI,ATM Cash,Successful,Delhi,Customer_034,28,Hyderabad,Salary,Business,107226.64,2018-05-17
+TXN000041,CUST0035,2025-06-07 21:39:53,Withdrawal,3663.35,UPI,ATM Cash,Successful,Kolkata,Customer_035,52,Bengaluru,Salary,Premium,101250.59,2023-07-14
+TXN000042,CUST0016,2025-05-20 18:13:17,Bill Payment,34465.03,UPI,Rent Payment,Pending,Kolkata,Customer_016,62,Jaipur,Savings,Business,82759.98,2024-08-13
+TXN000043,CUST0011,2025-06-15 21:58:49,Online Purchase,2089.05,Mobile App,Rent Payment,Successful,Pune,Customer_011,20,Bengaluru,Current,Retail,214191.14,2017-02-17
+TXN000044,CUST0030,2025-10-28 00:45:19,ATM Withdrawal,41814.33,Mobile App,Other,Failed,Mumbai,Customer_030,28,Jaipur,Salary,Retail,150738.78,2021-06-24
+TXN000045,CUST0098,2025-08-15 10:07:38,Withdrawal,23577.99,ATM,Other,Failed,Ahmedabad,Customer_098,33,Hyderabad,Savings,Retail,38970.11,2016-07-08
+TXN000046,CUST0082,2025-06-28 14:52:03,Bill Payment,48455.86,Mobile App,Salary Credit,Successful,Pune,Customer_082,40,Jaipur,Current,Business,245334.55,2022-01-05
+TXN000047,CUST0021,2025-05-28 14:34:48,Transfer,20641.09,UPI,Salary Credit,Successful,Kolkata,Customer_021,55,Ahmedabad,Salary,Premium,92094.12,2017-07-20
+TXN000048,CUST0012,2025-07-26 18:44:09,Transfer,12694.7,Branch,Utility Provider,Failed,Kolkata,Customer_012,42,Hyderabad,Current,Business,208942.33,2017-10-28
+TXN000049,CUST0053,2025-11-15 18:08:58,Deposit,9460.37,Internet Banking,Cash Deposit,Successful,Bengaluru,Customer_053,65,Chennai,Savings,Retail,147083.95,2021-08-21
+TXN000050,CUST0035,2025-08-13 17:38:52,Online Purchase,6637.56,Branch,Restaurant,Successful,Lucknow,Customer_035,52,Bengaluru,Salary,Premium,101250.59,2023-07-14
+TXN000051,CUST0031,2025-01-08 20:06:24,ATM Withdrawal,8003.07,Internet Banking,Other,Successful,Bengaluru,Customer_031,19,Pune,Current,Premium,61764.45,2018-09-13
+TXN000052,CUST0015,2025-09-13 10:37:34,Bill Payment,47358.33,UPI,Online Marketplace,Successful,Ahmedabad,Customer_015,33,Delhi,Current,Premium,69312.09,2023-03-06
+TXN000053,CUST0062,2025-03-16 13:57:57,Bill Payment,12262.17,ATM,Other,Failed,Jaipur,Customer_062,40,Pune,Savings,Premium,73034.38,2020-11-29
+TXN000054,CUST0096,2025-08-01 12:22:28,Withdrawal,43214.94,UPI,Branch Cash,Successful,Mumbai,Customer_096,65,Delhi,Salary,Retail,72737.14,2023-06-12
+TXN000055,CUST0037,2025-10-24 17:49:38,ATM Withdrawal,14997.94,ATM,Other,Pending,Jaipur,Customer_037,32,Pune,Current,Retail,148106.41,2018-07-31
+TXN000056,CUST0062,2025-07-13 16:34:42,Transfer,16688.75,Mobile App,Other,Successful,Bengaluru,Customer_062,40,Pune,Savings,Premium,73034.38,2020-11-29
+TXN000057,CUST0074,2025-01-23 11:35:04,Bill Payment,11754.77,Internet Banking,Rent Payment,Pending,Ahmedabad,Customer_074,75,Mumbai,Current,Retail,171311.51,2023-06-24
+TXN000058,CUST0085,2025-01-19 04:35:47,ATM Withdrawal,49042.83,UPI,Branch Cash,Failed,Chennai,Customer_085,38,Ahmedabad,Salary,Business,31122.33,2022-06-19
+TXN000059,CUST0013,2025-01-08 05:14:54,Bill Payment,5075.61,Internet Banking,Salary Credit,Successful,Pune,Customer_013,41,Chennai,Savings,Business,68577.01,2023-08-31
+TXN000060,CUST0061,2025-11-29 02:55:27,Transfer,16994.21,Mobile App,Rent Payment,Failed,Ahmedabad,Customer_061,24,Pune,Salary,Retail,127706.46,2017-06-26
+TXN000061,CUST0041,2025-10-05 01:18:25,ATM Withdrawal,35964.0,UPI,Branch Cash,Successful,Bengaluru,Customer_041,54,Kolkata,Savings,Premium,202355.51,2018-02-18
+TXN000062,CUST0081,2025-02-16 15:48:01,ATM Withdrawal,46054.36,Branch,ATM Cash,Successful,Kolkata,Customer_081,43,Chennai,Current,Retail,241805.05,2019-02-17
+TXN000063,CUST0022,2025-01-24 11:48:36,ATM Withdrawal,15043.36,Branch,ATM Cash,Successful,Chennai,Customer_022,50,Kolkata,Savings,Retail,215622.97,2017-09-18
+TXN000064,CUST0048,2025-07-30 20:36:17,Bill Payment,7363.93,ATM,Other,Successful,Delhi,Customer_048,71,Mumbai,Savings,Retail,43662.0,2021-06-12
+TXN000065,CUST0011,2025-09-12 21:13:55,Online Purchase,43554.9,ATM,Fuel Station,Successful,Kolkata,Customer_011,20,Bengaluru,Current,Retail,214191.14,2017-02-17
+TXN000066,CUST0082,2025-08-27 10:28:20,Transfer,23032.57,UPI,Grocery Store,Successful,Pune,Customer_082,40,Jaipur,Current,Business,245334.55,2022-01-05
+TXN000067,CUST0057,2025-11-24 15:26:55,Transfer,49383.82,Mobile App,Restaurant,Pending,Hyderabad,Customer_057,57,Pune,Current,Business,146958.89,2021-11-11
+TXN000068,CUST0026,2025-05-02 13:53:06,Bill Payment,42681.44,UPI,Utility Provider,Successful,Lucknow,Customer_026,66,Hyderabad,Salary,Premium,30109.16,2020-11-15
+TXN000069,CUST0038,2025-07-22 09:59:36,ATM Withdrawal,14832.01,Branch,Other,Failed,Mumbai,Customer_038,55,Bengaluru,Savings,Retail,177690.63,2016-08-29
+TXN000070,CUST0078,2025-04-28 22:06:09,ATM Withdrawal,24886.69,Mobile App,Branch Cash,Successful,Bengaluru,Customer_078,33,Hyderabad,Savings,Business,29253.67,2016-06-07
+TXN000071,CUST0080,2025-11-18 03:32:15,Transfer,33920.45,Branch,Online Marketplace,Successful,Kolkata,Customer_080,40,Hyderabad,Savings,Retail,8356.95,2018-03-02
+TXN000072,CUST0005,2025-02-16 10:44:40,Online Purchase,18306.58,Mobile App,Online Marketplace,Pending,Delhi,Customer_005,62,Jaipur,Current,Retail,113679.24,2019-02-13
+TXN000073,CUST0026,2025-09-29 18:16:11,Withdrawal,39346.99,Mobile App,Branch Cash,Successful,Hyderabad,Customer_026,66,Hyderabad,Salary,Premium,30109.16,2020-11-15
+TXN000074,CUST0062,2025-02-28 17:03:05,Transfer,37353.31,Branch,Electronics Store,Successful,Bengaluru,Customer_062,40,Pune,Savings,Premium,73034.38,2020-11-29
+TXN000075,CUST0087,2025-10-13 13:19:02,ATM Withdrawal,33752.87,Branch,Branch Cash,Pending,Mumbai,Customer_087,69,Jaipur,Salary,Business,235215.12,2024-04-06
+TXN000076,CUST0034,2025-12-11 09:32:42,Online Purchase,6267.08,UPI,Electronics Store,Pending,Chennai,Customer_034,28,Hyderabad,Salary,Business,107226.64,2018-05-17
+TXN000077,CUST0014,2025-11-14 20:26:24,ATM Withdrawal,11767.71,Mobile App,ATM Cash,Failed,Bengaluru,Customer_014,59,Pune,Salary,Business,44856.82,2024-03-05
+TXN000078,CUST0083,2025-12-25 11:00:08,Deposit,31806.66,Internet Banking,Cash Deposit,Successful,Delhi,Customer_083,39,Mumbai,Savings,Premium,46695.53,2018-12-23
+TXN000079,CUST0006,2025-03-01 03:32:19,Deposit,15287.79,ATM,Cash Deposit,Failed,Delhi,Customer_006,69,Mumbai,Savings,Business,107097.06,2019-02-12
+TXN000080,CUST0050,2025-08-03 21:23:03,Bill Payment,18613.47,ATM,Other,Pending,Pune,Customer_050,42,Hyderabad,Current,Premium,107194.35,2024-03-11
+TXN000081,CUST0063,2025-01-17 13:29:26,Online Purchase,20464.98,ATM,Restaurant,Pending,Kolkata,Customer_063,71,Jaipur,Salary,Premium,153890.25,2025-01-18
+TXN000082,CUST0031,2025-10-06 23:28:38,Transfer,5057.8,Mobile App,Electronics Store,Successful,Ahmedabad,Customer_031,19,Pune,Current,Premium,61764.45,2018-09-13
+TXN000083,CUST0036,2025-02-16 07:43:21,Withdrawal,48413.52,UPI,Branch Cash,Successful,Mumbai,Customer_036,59,Chennai,Current,Business,114242.82,2018-10-12
+TXN000084,CUST0043,2025-04-16 02:29:52,Withdrawal,49442.16,UPI,Other,Successful,Lucknow,Customer_043,47,Mumbai,Salary,Business,246080.89,2017-02-07
+TXN000085,CUST0028,2025-11-02 00:06:11,Withdrawal,16495.12,Mobile App,ATM Cash,Successful,Delhi,Customer_028,50,Delhi,Salary,Retail,217953.35,2019-05-07
+TXN000086,CUST0070,2025-12-05 00:56:19,Transfer,39945.84,ATM,Utility Provider,Successful,Chennai,Customer_070,58,Hyderabad,Savings,Business,111854.29,2023-11-30
+TXN000087,CUST0031,2025-05-16 01:54:28,Online Purchase,16256.2,ATM,Online Marketplace,Pending,Jaipur,Customer_031,19,Pune,Current,Premium,61764.45,2018-09-13
+TXN000088,CUST0015,2025-07-05 18:41:11,ATM Withdrawal,3271.55,UPI,Branch Cash,Successful,Kolkata,Customer_015,33,Delhi,Current,Premium,69312.09,2023-03-06
+TXN000089,CUST0065,2025-12-04 18:59:07,Withdrawal,47276.24,Mobile App,ATM Cash,Pending,Mumbai,Customer_065,60,Pune,Savings,Premium,31068.6,2017-03-14
+TXN000090,CUST0008,2025-12-18 03:55:50,Bill Payment,42380.2,Internet Banking,Rent Payment,Pending,Pune,Customer_008,40,Chennai,Salary,Premium,202264.25,2024-03-07
+TXN000091,CUST0011,2025-03-06 10:00:46,Transfer,30454.04,UPI,Utility Provider,Failed,Jaipur,Customer_011,20,Bengaluru,Current,Retail,214191.14,2017-02-17
+TXN000092,CUST0092,2025-05-31 16:31:09,Transfer,19107.13,UPI,Other,Failed,Ahmedabad,Customer_092,42,Delhi,Salary,Business,76985.09,2022-02-22
+TXN000093,CUST0013,2025-11-30 20:04:24,ATM Withdrawal,5809.26,ATM,Other,Pending,Kolkata,Customer_013,41,Chennai,Savings,Business,68577.01,2023-08-31
+TXN000094,CUST0030,2025-07-24 15:08:44,Bill Payment,17012.69,Branch,Salary Credit,Successful,Ahmedabad,Customer_030,28,Jaipur,Salary,Retail,150738.78,2021-06-24
+TXN000095,CUST0041,2025-12-18 17:16:03,ATM Withdrawal,12819.0,Branch,ATM Cash,Successful,Pune,Customer_041,54,Kolkata,Savings,Premium,202355.51,2018-02-18
+TXN000096,CUST0012,2025-03-08 20:15:24,Bill Payment,4918.57,Branch,Electronics Store,Failed,Jaipur,Customer_012,42,Hyderabad,Current,Business,208942.33,2017-10-28
+TXN000097,CUST0072,2025-07-01 15:23:55,Transfer,33533.66,Branch,Rent Payment,Successful,Lucknow,Customer_072,75,Delhi,Salary,Retail,209062.27,2022-07-13
+TXN000098,CUST0040,2025-04-19 05:38:00,Transfer,5269.67,Internet Banking,Other,Successful,Pune,Customer_040,35,Kolkata,Savings,Business,35247.18,2022-05-27
+TXN000099,CUST0045,2025-10-21 08:14:03,Online Purchase,18441.3,Internet Banking,Restaurant,Failed,Lucknow,Customer_045,33,Bengaluru,Savings,Business,113531.85,2020-09-24
+TXN000100,CUST0079,2025-11-08 23:57:03,ATM Withdrawal,32170.69,Mobile App,ATM Cash,Successful,Delhi,Customer_079,72,Kolkata,Savings,Retail,204605.18,2021-02-28
+TXN000101,CUST0035,2025-06-29 00:13:20,ATM Withdrawal,38144.23,ATM,Branch Cash,Successful,Lucknow,Customer_035,52,Bengaluru,Salary,Premium,101250.59,2023-07-14
+TXN000102,CUST0085,2025-02-16 19:18:51,Bill Payment,3572.31,ATM,Grocery Store,Pending,Ahmedabad,Customer_085,38,Ahmedabad,Salary,Business,31122.33,2022-06-19
+TXN000103,CUST0059,2025-06-16 20:39:55,Transfer,7954.72,UPI,Restaurant,Successful,Mumbai,Customer_059,34,Ahmedabad,Savings,Business,162261.45,2021-02-15
+TXN000104,CUST0020,2025-12-12 02:58:13,Withdrawal,37746.35,Mobile App,ATM Cash,Pending,Ahmedabad,Customer_020,26,Bengaluru,Salary,Business,135896.88,2024-05-17
+TXN000105,CUST0063,2025-04-21 18:39:14,Online Purchase,22158.0,Branch,Restaurant,Successful,Ahmedabad,Customer_063,71,Jaipur,Salary,Premium,153890.25,2025-01-18
+TXN000106,CUST0015,2025-09-27 11:13:45,Transfer,33943.07,Branch,Salary Credit,Successful,Ahmedabad,Customer_015,33,Delhi,Current,Premium,69312.09,2023-03-06
+TXN000107,CUST0077,2025-04-19 04:59:47,Deposit,483.59,Mobile App,Cash Deposit,Successful,Chennai,Customer_077,29,Chennai,Current,Business,216355.85,2025-02-02
+TXN000108,CUST0016,2025-03-31 04:42:12,Deposit,24919.53,Internet Banking,Cash Deposit,Failed,Bengaluru,Customer_016,62,Jaipur,Savings,Business,82759.98,2024-08-13
+TXN000109,CUST0065,2025-02-06 14:27:24,Online Purchase,41684.37,Branch,Electronics Store,Pending,Mumbai,Customer_065,60,Pune,Savings,Premium,31068.6,2017-03-14
+TXN000110,CUST0059,2025-08-08 20:52:36,Deposit,43119.29,Internet Banking,Other,Pending,Hyderabad,Customer_059,34,Ahmedabad,Savings,Business,162261.45,2021-02-15
+TXN000111,CUST0015,2025-03-29 22:30:18,Bill Payment,1140.74,Internet Banking,Electronics Store,Successful,Pune,Customer_015,33,Delhi,Current,Premium,69312.09,2023-03-06
+TXN000112,CUST0056,2025-07-25 19:04:36,Deposit,12241.49,Branch,Other,Pending,Hyderabad,Customer_056,43,Pune,Salary,Retail,145782.47,2016-06-11
+TXN000113,CUST0096,2025-02-09 18:35:10,Transfer,11156.45,Branch,Online Marketplace,Failed,Jaipur,Customer_096,65,Delhi,Salary,Retail,72737.14,2023-06-12
+TXN000114,CUST0025,2025-05-01 03:44:34,Transfer,17619.88,ATM,Online Marketplace,Successful,Bengaluru,Customer_025,73,Mumbai,Salary,Business,30851.56,2022-01-08
+TXN000115,CUST0023,2025-04-01 22:51:46,Online Purchase,7728.2,Internet Banking,Utility Provider,Pending,Lucknow,Customer_023,58,Delhi,Salary,Premium,150111.24,2020-04-25
+TXN000116,CUST0098,2025-11-18 11:30:36,Online Purchase,22500.37,ATM,Electronics Store,Pending,Pune,Customer_098,33,Hyderabad,Savings,Retail,38970.11,2016-07-08
+TXN000117,CUST0061,2025-10-30 02:02:42,Bill Payment,31606.12,Mobile App,Restaurant,Failed,Pune,Customer_061,24,Pune,Salary,Retail,127706.46,2017-06-26
+TXN000118,CUST0040,2025-07-08 10:27:07,Bill Payment,22650.5,Branch,Grocery Store,Successful,Lucknow,Customer_040,35,Kolkata,Savings,Business,35247.18,2022-05-27
+TXN000119,CUST0077,2025-01-22 16:22:27,Online Purchase,19285.68,UPI,Other,Successful,Chennai,Customer_077,29,Chennai,Current,Business,216355.85,2025-02-02
+TXN000120,CUST0078,2025-08-19 03:46:06,Bill Payment,25118.23,Mobile App,Grocery Store,Successful,Jaipur,Customer_078,33,Hyderabad,Savings,Business,29253.67,2016-06-07
+TXN000121,CUST0083,2025-08-13 15:59:55,Withdrawal,2053.19,UPI,Other,Failed,Lucknow,Customer_083,39,Mumbai,Savings,Premium,46695.53,2018-12-23
+TXN000122,CUST0021,2025-07-18 14:52:58,Transfer,18705.31,Mobile App,Restaurant,Failed,Mumbai,Customer_021,55,Ahmedabad,Salary,Premium,92094.12,2017-07-20
+TXN000123,CUST0081,2025-02-18 20:18:53,ATM Withdrawal,16799.0,Internet Banking,Branch Cash,Successful,Hyderabad,Customer_081,43,Chennai,Current,Retail,241805.05,2019-02-17
+TXN000124,CUST0093,2025-03-18 12:08:14,ATM Withdrawal,48224.06,Branch,Other,Failed,Delhi,Customer_093,71,Mumbai,Current,Premium,54520.21,2024-10-23
+TXN000125,CUST0045,2025-03-08 21:39:53,Transfer,48388.06,Branch,Rent Payment,Successful,Jaipur,Customer_045,33,Bengaluru,Savings,Business,113531.85,2020-09-24
+TXN000126,CUST0049,2025-12-10 19:09:55,ATM Withdrawal,39603.93,Branch,ATM Cash,Pending,Jaipur,Customer_049,48,Bengaluru,Current,Retail,43247.69,2016-01-09
+TXN000127,CUST0047,2025-04-20 12:26:31,Deposit,18193.62,Internet Banking,Salary Credit,Successful,Bengaluru,Customer_047,46,Jaipur,Savings,Retail,163905.86,2022-01-23
+TXN000128,CUST0018,2025-09-17 19:39:08,Withdrawal,3950.54,UPI,ATM Cash,Successful,Chennai,Customer_018,35,Pune,Savings,Business,219400.99,2019-07-12
+TXN000129,CUST0099,2025-03-20 05:54:26,Online Purchase,6639.35,ATM,Rent Payment,Failed,Delhi,Customer_099,33,Kolkata,Salary,Retail,115215.5,2023-01-23
+TXN000130,CUST0093,2025-12-13 08:38:53,Bill Payment,2280.25,Internet Banking,Electronics Store,Failed,Hyderabad,Customer_093,71,Mumbai,Current,Premium,54520.21,2024-10-23
+TXN000131,CUST0097,2025-10-01 08:42:28,ATM Withdrawal,39211.64,Mobile App,ATM Cash,Pending,Bengaluru,Customer_097,58,Lucknow,Current,Retail,205059.81,2024-06-03
+TXN000132,CUST0048,2025-08-25 10:15:32,ATM Withdrawal,47361.8,Internet Banking,Branch Cash,Failed,Jaipur,Customer_048,71,Mumbai,Savings,Retail,43662.0,2021-06-12
+TXN000133,CUST0054,2025-03-12 09:06:08,Withdrawal,40862.87,Branch,Other,Pending,Chennai,Customer_054,72,Jaipur,Savings,Retail,240292.78,2016-11-24
+TXN000134,CUST0071,2025-03-05 10:22:43,Deposit,35598.91,Branch,Other,Successful,Hyderabad,Customer_071,45,Jaipur,Savings,Retail,21122.86,2023-10-01
+TXN000135,CUST0058,2025-02-16 08:05:02,Online Purchase,7452.7,Internet Banking,Rent Payment,Successful,Mumbai,Customer_058,38,Hyderabad,Savings,Business,179757.47,2018-09-04
+TXN000136,CUST0054,2025-05-01 14:03:35,Deposit,19883.05,Branch,Cash Deposit,Successful,Bengaluru,Customer_054,72,Jaipur,Savings,Retail,240292.78,2016-11-24
+TXN000137,CUST0004,2025-03-16 05:00:35,Transfer,46548.21,Branch,Electronics Store,Successful,Kolkata,Customer_004,50,Lucknow,Savings,Business,51712.32,2023-04-15
+TXN000138,CUST0090,2025-08-18 22:24:14,Withdrawal,37966.17,Branch,Branch Cash,Successful,Mumbai,Customer_090,75,Hyderabad,Salary,Premium,167555.99,2019-08-29
+TXN000139,CUST0033,2025-11-08 19:12:56,Withdrawal,41764.66,Internet Banking,Other,Successful,Hyderabad,Customer_033,22,Jaipur,Savings,Retail,165788.33,2022-03-01
+TXN000140,CUST0031,2025-08-03 23:15:48,Transfer,6180.23,UPI,Fuel Station,Pending,Pune,Customer_031,19,Pune,Current,Premium,61764.45,2018-09-13
+TXN000141,CUST0015,2025-11-20 18:45:51,Bill Payment,29877.28,UPI,Grocery Store,Successful,Delhi,Customer_015,33,Delhi,Current,Premium,69312.09,2023-03-06
+TXN000142,CUST0038,2025-05-04 20:46:38,Bill Payment,178.06,Internet Banking,Electronics Store,Successful,Pune,Customer_038,55,Bengaluru,Savings,Retail,177690.63,2016-08-29
+TXN000143,CUST0068,2025-10-06 18:28:16,Transfer,3477.2,UPI,Other,Failed,Mumbai,Customer_068,50,Kolkata,Current,Retail,25343.87,2020-09-30
+TXN000144,CUST0050,2025-07-11 09:14:06,Bill Payment,2272.37,Branch,Rent Payment,Successful,Pune,Customer_050,42,Hyderabad,Current,Premium,107194.35,2024-03-11
+TXN000145,CUST0045,2025-02-23 21:11:11,Withdrawal,36673.76,Mobile App,Other,Successful,Mumbai,Customer_045,33,Bengaluru,Savings,Business,113531.85,2020-09-24
+TXN000146,CUST0046,2025-12-17 16:54:59,Online Purchase,16993.51,Internet Banking,Online Marketplace,Successful,Delhi,Customer_046,29,Hyderabad,Current,Retail,218935.27,2016-11-04
+TXN000147,CUST0009,2025-01-19 10:41:02,ATM Withdrawal,38831.9,ATM,Branch Cash,Successful,Bengaluru,Customer_009,47,Jaipur,Savings,Premium,22003.05,2019-04-15
+TXN000148,CUST0006,2025-07-23 19:46:16,Transfer,46675.21,Internet Banking,Other,Successful,Mumbai,Customer_006,69,Mumbai,Savings,Business,107097.06,2019-02-12
+TXN000149,CUST0097,2025-01-25 23:52:28,ATM Withdrawal,9636.06,Mobile App,Branch Cash,Successful,Pune,Customer_097,58,Lucknow,Current,Retail,205059.81,2024-06-03
+TXN000150,CUST0048,2025-07-17 12:20:38,Bill Payment,44485.38,ATM,Salary Credit,Pending,Kolkata,Customer_048,71,Mumbai,Savings,Retail,43662.0,2021-06-12
+TXN000151,CUST0048,2025-08-06 02:52:25,Online Purchase,13409.36,Internet Banking,Utility Provider,Failed,Delhi,Customer_048,71,Mumbai,Savings,Retail,43662.0,2021-06-12
+TXN000152,CUST0070,2025-06-17 10:45:50,Transfer,16128.45,Mobile App,Utility Provider,Pending,Lucknow,Customer_070,58,Hyderabad,Savings,Business,111854.29,2023-11-30
+TXN000153,CUST0092,2025-06-29 16:16:46,Bill Payment,8415.57,Branch,Salary Credit,Successful,Lucknow,Customer_092,42,Delhi,Salary,Business,76985.09,2022-02-22
+TXN000154,CUST0056,2025-02-08 23:12:40,Transfer,32009.52,Internet Banking,Grocery Store,Successful,Jaipur,Customer_056,43,Pune,Salary,Retail,145782.47,2016-06-11
+TXN000155,CUST0096,2025-03-15 22:07:15,ATM Withdrawal,8083.34,Internet Banking,ATM Cash,Successful,Delhi,Customer_096,65,Delhi,Salary,Retail,72737.14,2023-06-12
+TXN000156,CUST0009,2025-07-05 13:56:21,Withdrawal,38947.92,UPI,Branch Cash,Successful,Lucknow,Customer_009,47,Jaipur,Savings,Premium,22003.05,2019-04-15
+TXN000157,CUST0020,2025-07-10 16:09:48,ATM Withdrawal,22551.14,Branch,Branch Cash,Failed,Delhi,Customer_020,26,Bengaluru,Salary,Business,135896.88,2024-05-17
+TXN000158,CUST0068,2025-05-08 04:07:49,Transfer,19961.9,Branch,Restaurant,Successful,Kolkata,Customer_068,50,Kolkata,Current,Retail,25343.87,2020-09-30
+TXN000159,CUST0067,2025-05-15 09:28:36,Bill Payment,45685.77,Internet Banking,Utility Provider,Successful,Lucknow,Customer_067,63,Chennai,Savings,Business,159473.89,2018-12-17
+TXN000160,CUST0037,2025-04-13 04:27:54,ATM Withdrawal,45832.3,ATM,Branch Cash,Successful,Kolkata,Customer_037,32,Pune,Current,Retail,148106.41,2018-07-31
+TXN000161,CUST0023,2025-12-16 11:38:09,ATM Withdrawal,22311.05,Mobile App,ATM Cash,Successful,Jaipur,Customer_023,58,Delhi,Salary,Premium,150111.24,2020-04-25
+TXN000162,CUST0070,2025-12-31 23:13:04,Transfer,44577.45,ATM,Online Marketplace,Successful,Jaipur,Customer_070,58,Hyderabad,Savings,Business,111854.29,2023-11-30
+TXN000163,CUST0029,2025-05-02 17:59:12,Deposit,49258.11,Branch,Salary Credit,Successful,Jaipur,Customer_029,71,Jaipur,Salary,Retail,40327.72,2024-07-20
+TXN000164,CUST0074,2025-03-08 22:16:49,Transfer,23423.55,Branch,Other,Successful,Hyderabad,Customer_074,75,Mumbai,Current,Retail,171311.51,2023-06-24
+TXN000165,CUST0051,2025-07-30 14:54:25,ATM Withdrawal,35971.6,UPI,Other,Successful,Delhi,Customer_051,68,Jaipur,Salary,Business,122951.17,2018-02-16
+TXN000166,CUST0041,2025-12-15 18:50:11,ATM Withdrawal,3800.83,Mobile App,Branch Cash,Successful,Jaipur,Customer_041,54,Kolkata,Savings,Premium,202355.51,2018-02-18
+TXN000167,CUST0082,2025-08-10 18:18:31,Online Purchase,9179.96,Branch,Online Marketplace,Successful,Jaipur,Customer_082,40,Jaipur,Current,Business,245334.55,2022-01-05
+TXN000168,CUST0020,2025-12-30 08:12:32,Transfer,8316.39,Mobile App,Electronics Store,Failed,Hyderabad,Customer_020,26,Bengaluru,Salary,Business,135896.88,2024-05-17
+TXN000169,CUST0011,2025-05-21 04:33:26,Transfer,9895.47,Mobile App,Other,Failed,Jaipur,Customer_011,20,Bengaluru,Current,Retail,214191.14,2017-02-17
+TXN000170,CUST0012,2025-03-29 23:59:01,Online Purchase,32085.27,UPI,Online Marketplace,Failed,Chennai,Customer_012,42,Hyderabad,Current,Business,208942.33,2017-10-28
+TXN000171,CUST0073,2025-02-11 01:39:18,Deposit,41279.29,UPI,Salary Credit,Successful,Bengaluru,Customer_073,53,Delhi,Current,Retail,12852.64,2020-02-02
+TXN000172,CUST0099,2025-09-12 22:50:03,Online Purchase,20887.68,UPI,Grocery Store,Successful,Hyderabad,Customer_099,33,Kolkata,Salary,Retail,115215.5,2023-01-23
+TXN000173,CUST0062,2025-07-27 10:49:45,Withdrawal,40253.94,Internet Banking,Other,Successful,Mumbai,Customer_062,40,Pune,Savings,Premium,73034.38,2020-11-29
+TXN000174,CUST0021,2025-04-15 12:23:09,Bill Payment,20839.53,UPI,Salary Credit,Successful,Chennai,Customer_021,55,Ahmedabad,Salary,Premium,92094.12,2017-07-20
+TXN000175,CUST0092,2025-07-24 04:45:39,Transfer,36736.57,Mobile App,Electronics Store,Failed,Jaipur,Customer_092,42,Delhi,Salary,Business,76985.09,2022-02-22
+TXN000176,CUST0014,2025-05-17 16:22:09,Transfer,12162.72,ATM,Utility Provider,Successful,Pune,Customer_014,59,Pune,Salary,Business,44856.82,2024-03-05
+TXN000177,CUST0007,2025-05-08 05:48:52,Transfer,47274.71,Mobile App,Rent Payment,Failed,Chennai,Customer_007,27,Bengaluru,Current,Retail,25454.6,2017-01-31
+TXN000178,CUST0025,2025-08-28 18:09:33,Withdrawal,24963.45,Mobile App,Other,Pending,Mumbai,Customer_025,73,Mumbai,Salary,Business,30851.56,2022-01-08
+TXN000179,CUST0012,2025-04-21 21:14:20,Bill Payment,25321.68,Mobile App,Fuel Station,Successful,Mumbai,Customer_012,42,Hyderabad,Current,Business,208942.33,2017-10-28
+TXN000180,CUST0037,2025-05-27 19:32:25,Bill Payment,29916.19,Branch,Salary Credit,Successful,Ahmedabad,Customer_037,32,Pune,Current,Retail,148106.41,2018-07-31
+TXN000181,CUST0018,2025-07-07 01:38:50,Transfer,36402.65,Internet Banking,Rent Payment,Successful,Lucknow,Customer_018,35,Pune,Savings,Business,219400.99,2019-07-12
+TXN000182,CUST0072,2025-02-07 14:03:59,Withdrawal,18189.94,UPI,Branch Cash,Pending,Jaipur,Customer_072,75,Delhi,Salary,Retail,209062.27,2022-07-13
+TXN000183,CUST0036,2025-03-07 03:31:12,Online Purchase,34051.89,Internet Banking,Utility Provider,Successful,Chennai,Customer_036,59,Chennai,Current,Business,114242.82,2018-10-12
+TXN000184,CUST0072,2025-11-05 18:32:11,Transfer,37772.76,Internet Banking,Fuel Station,Failed,Mumbai,Customer_072,75,Delhi,Salary,Retail,209062.27,2022-07-13
+TXN000185,CUST0006,2025-08-31 18:54:29,Deposit,6938.12,Internet Banking,Cash Deposit,Successful,Lucknow,Customer_006,69,Mumbai,Savings,Business,107097.06,2019-02-12
+TXN000186,CUST0066,2025-06-13 05:54:59,Withdrawal,16465.5,Internet Banking,Other,Failed,Hyderabad,Customer_066,65,Jaipur,Savings,Premium,72234.68,2018-05-12
+TXN000187,CUST0076,2025-09-30 17:50:05,Transfer,25415.02,UPI,Other,Successful,Kolkata,Customer_076,27,Bengaluru,Savings,Retail,220650.51,2016-04-11
+TXN000188,CUST0003,2025-08-02 21:15:07,Transfer,16628.86,Mobile App,Utility Provider,Successful,Lucknow,Customer_003,55,Ahmedabad,Savings,Retail,25689.57,2018-08-10
+TXN000189,CUST0061,2025-01-27 21:14:43,Transfer,48356.83,Internet Banking,Fuel Station,Successful,Jaipur,Customer_061,24,Pune,Salary,Retail,127706.46,2017-06-26
+TXN000190,CUST0081,2025-03-17 08:49:05,ATM Withdrawal,31024.82,Branch,Branch Cash,Failed,Pune,Customer_081,43,Chennai,Current,Retail,241805.05,2019-02-17
+TXN000191,CUST0025,2025-03-19 15:02:07,Deposit,22107.82,ATM,Cash Deposit,Pending,Jaipur,Customer_025,73,Mumbai,Salary,Business,30851.56,2022-01-08
+TXN000192,CUST0100,2025-12-28 05:01:38,Online Purchase,46034.0,UPI,Grocery Store,Successful,Jaipur,Customer_100,54,Bengaluru,Salary,Business,97534.67,2020-06-24
+TXN000193,CUST0042,2025-06-10 06:18:19,ATM Withdrawal,23970.71,Internet Banking,Branch Cash,Failed,Chennai,Customer_042,24,Pune,Salary,Premium,90188.65,2020-08-10
+TXN000194,CUST0070,2025-11-09 17:37:42,Transfer,33825.84,ATM,Restaurant,Successful,Hyderabad,Customer_070,58,Hyderabad,Savings,Business,111854.29,2023-11-30
+TXN000195,CUST0072,2025-05-28 07:32:48,Transfer,11320.87,Internet Banking,Restaurant,Successful,Kolkata,Customer_072,75,Delhi,Salary,Retail,209062.27,2022-07-13
+TXN000196,CUST0045,2025-05-28 04:26:14,Online Purchase,46691.65,UPI,Restaurant,Failed,Ahmedabad,Customer_045,33,Bengaluru,Savings,Business,113531.85,2020-09-24
+TXN000197,CUST0051,2025-05-29 01:31:53,Transfer,47734.98,Mobile App,Online Marketplace,Successful,Chennai,Customer_051,68,Jaipur,Salary,Business,122951.17,2018-02-16
+TXN000198,CUST0057,2025-04-20 07:21:25,ATM Withdrawal,12896.55,UPI,Branch Cash,Successful,Jaipur,Customer_057,57,Pune,Current,Business,146958.89,2021-11-11
+TXN000199,CUST0090,2025-05-05 01:50:53,Transfer,6949.92,UPI,Fuel Station,Successful,Bengaluru,Customer_090,75,Hyderabad,Salary,Premium,167555.99,2019-08-29
+TXN000200,CUST0007,2025-08-30 03:39:38,Deposit,20723.74,ATM,Other,Successful,Jaipur,Customer_007,27,Bengaluru,Current,Retail,25454.6,2017-01-31
+TXN000201,CUST0021,2025-09-02 23:41:07,Bill Payment,32679.35,ATM,Salary Credit,Successful,Chennai,Customer_021,55,Ahmedabad,Salary,Premium,92094.12,2017-07-20
+TXN000202,CUST0037,2025-11-30 20:54:12,ATM Withdrawal,3052.21,ATM,ATM Cash,Failed,Mumbai,Customer_037,32,Pune,Current,Retail,148106.41,2018-07-31
+TXN000203,CUST0023,2025-01-19 14:27:14,Bill Payment,44124.02,Internet Banking,Online Marketplace,Successful,Hyderabad,Customer_023,58,Delhi,Salary,Premium,150111.24,2020-04-25
+TXN000204,CUST0005,2025-02-24 12:11:54,Deposit,14989.77,Mobile App,Other,Pending,Jaipur,Customer_005,62,Jaipur,Current,Retail,113679.24,2019-02-13
+TXN000205,CUST0068,2025-09-16 17:02:24,Bill Payment,44474.07,Mobile App,Online Marketplace,Successful,Pune,Customer_068,50,Kolkata,Current,Retail,25343.87,2020-09-30
+TXN000206,CUST0043,2025-05-12 06:46:45,Withdrawal,36582.85,Branch,Other,Successful,Hyderabad,Customer_043,47,Mumbai,Salary,Business,246080.89,2017-02-07
+TXN000207,CUST0073,2025-11-09 23:15:19,ATM Withdrawal,37888.41,Internet Banking,ATM Cash,Pending,Jaipur,Customer_073,53,Delhi,Current,Retail,12852.64,2020-02-02
+TXN000208,CUST0042,2025-04-05 05:07:10,Deposit,20101.58,Internet Banking,Salary Credit,Successful,Bengaluru,Customer_042,24,Pune,Salary,Premium,90188.65,2020-08-10
+TXN000209,CUST0001,2025-05-17 12:00:04,Transfer,19240.36,Mobile App,Salary Credit,Failed,Lucknow,Customer_001,58,Pune,Savings,Business,70569.76,2018-07-03
+TXN000210,CUST0002,2025-02-01 04:18:15,Transfer,32718.8,Internet Banking,Fuel Station,Successful,Delhi,Customer_002,26,Pune,Salary,Business,223314.44,2016-12-22
+TXN000211,CUST0052,2025-06-09 04:16:29,ATM Withdrawal,25175.77,Mobile App,Other,Successful,Lucknow,Customer_052,36,Bengaluru,Savings,Business,184594.95,2016-09-06
+TXN000212,CUST0029,2025-03-20 16:33:54,Withdrawal,47872.29,UPI,Branch Cash,Successful,Ahmedabad,Customer_029,71,Jaipur,Salary,Retail,40327.72,2024-07-20
+TXN000213,CUST0090,2025-12-07 07:57:07,Online Purchase,45648.56,ATM,Other,Failed,Pune,Customer_090,75,Hyderabad,Salary,Premium,167555.99,2019-08-29
+TXN000214,CUST0068,2025-02-09 20:32:26,Bill Payment,26455.84,Branch,Electronics Store,Successful,Jaipur,Customer_068,50,Kolkata,Current,Retail,25343.87,2020-09-30
+TXN000215,CUST0065,2025-03-26 11:56:47,Withdrawal,28677.81,UPI,ATM Cash,Pending,Pune,Customer_065,60,Pune,Savings,Premium,31068.6,2017-03-14
+TXN000216,CUST0088,2025-02-16 18:34:55,Withdrawal,35874.21,Internet Banking,Branch Cash,Successful,Kolkata,Customer_088,60,Bengaluru,Current,Premium,19818.52,2023-06-13
+TXN000217,CUST0017,2025-10-14 16:50:04,Online Purchase,20829.69,Mobile App,Grocery Store,Successful,Ahmedabad,Customer_017,67,Mumbai,Savings,Retail,201748.84,2020-07-01
+TXN000218,CUST0033,2025-02-07 01:38:56,Deposit,37315.64,Internet Banking,Other,Successful,Pune,Customer_033,22,Jaipur,Savings,Retail,165788.33,2022-03-01
+TXN000219,CUST0070,2025-08-30 01:09:19,Deposit,46735.68,Mobile App,Salary Credit,Pending,Delhi,Customer_070,58,Hyderabad,Savings,Business,111854.29,2023-11-30
+TXN000220,CUST0099,2025-11-27 15:18:17,Withdrawal,38314.8,Mobile App,Other,Pending,Kolkata,Customer_099,33,Kolkata,Salary,Retail,115215.5,2023-01-23
+TXN000221,CUST0049,2025-03-10 23:47:40,Bill Payment,4104.47,Mobile App,Other,Successful,Delhi,Customer_049,48,Bengaluru,Current,Retail,43247.69,2016-01-09
+TXN000222,CUST0069,2025-01-02 00:49:39,Bill Payment,26489.24,Mobile App,Fuel Station,Pending,Jaipur,Customer_069,71,Hyderabad,Savings,Retail,85055.24,2017-06-19
+TXN000223,CUST0055,2025-05-07 16:46:15,Online Purchase,19025.9,Mobile App,Fuel Station,Successful,Hyderabad,Customer_055,72,Delhi,Savings,Business,19320.31,2018-08-21
+TXN000224,CUST0025,2025-12-05 15:15:50,ATM Withdrawal,38297.95,UPI,ATM Cash,Successful,Bengaluru,Customer_025,73,Mumbai,Salary,Business,30851.56,2022-01-08
+TXN000225,CUST0027,2025-08-17 21:45:52,Deposit,5134.75,Branch,Salary Credit,Successful,Mumbai,Customer_027,28,Kolkata,Savings,Business,219273.6,2018-12-14
+TXN000226,CUST0052,2025-01-29 05:06:07,Bill Payment,11793.53,UPI,Fuel Station,Successful,Bengaluru,Customer_052,36,Bengaluru,Savings,Business,184594.95,2016-09-06
+TXN000227,CUST0094,2025-05-02 10:59:12,Online Purchase,16013.29,ATM,Electronics Store,Failed,Bengaluru,Customer_094,55,Lucknow,Salary,Premium,117584.58,2020-12-16
+TXN000228,CUST0053,2025-10-30 06:22:35,Transfer,13830.18,Internet Banking,Other,Failed,Kolkata,Customer_053,65,Chennai,Savings,Retail,147083.95,2021-08-21
+TXN000229,CUST0007,2025-09-26 11:36:17,Transfer,47085.16,Internet Banking,Rent Payment,Pending,Delhi,Customer_007,27,Bengaluru,Current,Retail,25454.6,2017-01-31
+TXN000230,CUST0039,2025-08-31 08:46:24,Bill Payment,9275.56,ATM,Other,Successful,Delhi,Customer_039,32,Pune,Savings,Premium,20037.19,2018-09-01
+TXN000231,CUST0060,2025-10-13 19:17:47,Deposit,28163.06,ATM,Cash Deposit,Pending,Bengaluru,Customer_060,38,Pune,Savings,Premium,156236.92,2022-04-25
+TXN000232,CUST0033,2025-08-19 13:30:37,Withdrawal,16580.12,Branch,ATM Cash,Failed,Bengaluru,Customer_033,22,Jaipur,Savings,Retail,165788.33,2022-03-01
+TXN000233,CUST0007,2025-02-07 06:51:02,Transfer,18920.68,UPI,Grocery Store,Failed,Bengaluru,Customer_007,27,Bengaluru,Current,Retail,25454.6,2017-01-31
+TXN000234,CUST0062,2025-06-05 00:33:29,Withdrawal,43486.75,ATM,Branch Cash,Successful,Pune,Customer_062,40,Pune,Savings,Premium,73034.38,2020-11-29
+TXN000235,CUST0096,2025-07-23 08:42:49,Bill Payment,45730.62,UPI,Fuel Station,Successful,Hyderabad,Customer_096,65,Delhi,Salary,Retail,72737.14,2023-06-12
+TXN000236,CUST0049,2025-06-07 09:31:23,Bill Payment,26729.14,Mobile App,Electronics Store,Failed,Kolkata,Customer_049,48,Bengaluru,Current,Retail,43247.69,2016-01-09
+TXN000237,CUST0060,2025-08-29 11:39:33,Deposit,40160.55,ATM,Other,Successful,Chennai,Customer_060,38,Pune,Savings,Premium,156236.92,2022-04-25
+TXN000238,CUST0053,2025-03-16 00:35:25,Deposit,28169.98,Mobile App,Salary Credit,Failed,Lucknow,Customer_053,65,Chennai,Savings,Retail,147083.95,2021-08-21
+TXN000239,CUST0075,2025-04-11 12:00:36,ATM Withdrawal,20937.15,ATM,ATM Cash,Pending,Lucknow,Customer_075,24,Chennai,Salary,Premium,243524.66,2024-05-27
+TXN000240,CUST0032,2025-05-12 17:47:24,Bill Payment,27577.06,Internet Banking,Electronics Store,Pending,Delhi,Customer_032,74,Lucknow,Savings,Retail,183647.13,2025-02-24
+TXN000241,CUST0094,2025-09-08 06:42:03,Transfer,8546.36,UPI,Other,Successful,Jaipur,Customer_094,55,Lucknow,Salary,Premium,117584.58,2020-12-16
+TXN000242,CUST0005,2025-01-25 00:13:56,Deposit,47264.89,Internet Banking,Other,Successful,Bengaluru,Customer_005,62,Jaipur,Current,Retail,113679.24,2019-02-13
+TXN000243,CUST0009,2025-09-16 16:36:10,ATM Withdrawal,7636.38,Mobile App,ATM Cash,Successful,Lucknow,Customer_009,47,Jaipur,Savings,Premium,22003.05,2019-04-15
+TXN000244,CUST0082,2025-12-04 17:45:44,ATM Withdrawal,46701.8,Branch,Branch Cash,Successful,Jaipur,Customer_082,40,Jaipur,Current,Business,245334.55,2022-01-05
+TXN000245,CUST0071,2025-05-21 19:30:20,Bill Payment,691.36,Mobile App,Other,Successful,Jaipur,Customer_071,45,Jaipur,Savings,Retail,21122.86,2023-10-01
+TXN000246,CUST0090,2025-02-24 03:30:24,ATM Withdrawal,21585.6,UPI,ATM Cash,Successful,Bengaluru,Customer_090,75,Hyderabad,Salary,Premium,167555.99,2019-08-29
+TXN000247,CUST0025,2025-05-17 14:27:02,Online Purchase,26370.15,Branch,Electronics Store,Successful,Ahmedabad,Customer_025,73,Mumbai,Salary,Business,30851.56,2022-01-08
+TXN000248,CUST0059,2025-06-03 02:56:06,Online Purchase,12236.07,Branch,Fuel Station,Successful,Ahmedabad,Customer_059,34,Ahmedabad,Savings,Business,162261.45,2021-02-15
+TXN000249,CUST0049,2025-11-23 00:20:38,Bill Payment,27679.8,ATM,Grocery Store,Successful,Kolkata,Customer_049,48,Bengaluru,Current,Retail,43247.69,2016-01-09
+TXN000250,CUST0056,2025-02-18 19:13:46,ATM Withdrawal,39240.38,Branch,Other,Successful,Bengaluru,Customer_056,43,Pune,Salary,Retail,145782.47,2016-06-11
+TXN000251,CUST0089,2025-02-08 10:12:29,Online Purchase,23827.46,UPI,Grocery Store,Failed,Mumbai,Customer_089,39,Lucknow,Current,Business,212383.78,2024-01-27
+TXN000252,CUST0023,2025-10-28 05:14:59,Transfer,881.34,Internet Banking,Fuel Station,Successful,Hyderabad,Customer_023,58,Delhi,Salary,Premium,150111.24,2020-04-25
+TXN000253,CUST0021,2025-12-13 19:40:52,Online Purchase,12099.56,Mobile App,Rent Payment,Pending,Delhi,Customer_021,55,Ahmedabad,Salary,Premium,92094.12,2017-07-20
+TXN000254,CUST0089,2025-06-27 01:57:18,ATM Withdrawal,4013.54,Branch,Other,Pending,Bengaluru,Customer_089,39,Lucknow,Current,Business,212383.78,2024-01-27
+TXN000255,CUST0010,2025-06-17 01:04:43,Transfer,30297.92,Mobile App,Rent Payment,Pending,Kolkata,Customer_010,71,Lucknow,Current,Business,50091.43,2016-10-11
+TXN000256,CUST0030,2025-08-10 06:45:45,Transfer,27696.58,UPI,Rent Payment,Pending,Pune,Customer_030,28,Jaipur,Salary,Retail,150738.78,2021-06-24
+TXN000257,CUST0099,2025-02-07 02:59:12,Online Purchase,14839.44,Mobile App,Fuel Station,Successful,Ahmedabad,Customer_099,33,Kolkata,Salary,Retail,115215.5,2023-01-23
+TXN000258,CUST0092,2025-06-12 13:07:57,ATM Withdrawal,7798.42,Branch,Branch Cash,Successful,Mumbai,Customer_092,42,Delhi,Salary,Business,76985.09,2022-02-22
+TXN000259,CUST0040,2025-02-22 04:49:27,Bill Payment,18059.88,Branch,Restaurant,Successful,Ahmedabad,Customer_040,35,Kolkata,Savings,Business,35247.18,2022-05-27
+TXN000260,CUST0058,2025-02-22 00:57:22,Online Purchase,27781.53,Branch,Rent Payment,Successful,Jaipur,Customer_058,38,Hyderabad,Savings,Business,179757.47,2018-09-04
+TXN000261,CUST0012,2025-07-17 00:26:57,Online Purchase,29942.39,Mobile App,Electronics Store,Pending,Ahmedabad,Customer_012,42,Hyderabad,Current,Business,208942.33,2017-10-28
+TXN000262,CUST0100,2025-05-05 20:49:27,Deposit,36269.71,UPI,Other,Successful,Ahmedabad,Customer_100,54,Bengaluru,Salary,Business,97534.67,2020-06-24
+TXN000263,CUST0022,2025-09-10 05:18:47,Withdrawal,13519.06,Branch,Branch Cash,Successful,Ahmedabad,Customer_022,50,Kolkata,Savings,Retail,215622.97,2017-09-18
+TXN000264,CUST0036,2025-07-04 09:09:50,Bill Payment,15057.64,ATM,Utility Provider,Pending,Lucknow,Customer_036,59,Chennai,Current,Business,114242.82,2018-10-12
+TXN000265,CUST0079,2025-06-05 00:14:47,Withdrawal,22947.3,Internet Banking,ATM Cash,Successful,Lucknow,Customer_079,72,Kolkata,Savings,Retail,204605.18,2021-02-28
+TXN000266,CUST0049,2025-11-30 21:38:28,Transfer,22067.12,ATM,Rent Payment,Successful,Chennai,Customer_049,48,Bengaluru,Current,Retail,43247.69,2016-01-09
+TXN000267,CUST0078,2025-04-01 14:29:58,ATM Withdrawal,10122.49,Mobile App,Branch Cash,Successful,Kolkata,Customer_078,33,Hyderabad,Savings,Business,29253.67,2016-06-07
+TXN000268,CUST0074,2025-07-21 13:17:23,Withdrawal,16361.72,Branch,Branch Cash,Failed,Bengaluru,Customer_074,75,Mumbai,Current,Retail,171311.51,2023-06-24
+TXN000269,CUST0076,2025-01-14 16:48:25,Online Purchase,9078.37,ATM,Other,Pending,Hyderabad,Customer_076,27,Bengaluru,Savings,Retail,220650.51,2016-04-11
+TXN000270,CUST0089,2025-12-11 18:10:44,Deposit,40966.38,ATM,Cash Deposit,Successful,Bengaluru,Customer_089,39,Lucknow,Current,Business,212383.78,2024-01-27
+TXN000271,CUST0033,2025-07-13 02:41:34,ATM Withdrawal,7791.75,Internet Banking,Branch Cash,Failed,Kolkata,Customer_033,22,Jaipur,Savings,Retail,165788.33,2022-03-01
+TXN000272,CUST0075,2025-10-06 01:20:18,Bill Payment,26764.93,Mobile App,Rent Payment,Failed,Lucknow,Customer_075,24,Chennai,Salary,Premium,243524.66,2024-05-27
+TXN000273,CUST0082,2025-12-03 12:55:31,Deposit,5557.53,ATM,Salary Credit,Failed,Mumbai,Customer_082,40,Jaipur,Current,Business,245334.55,2022-01-05
+TXN000274,CUST0073,2025-06-19 15:40:20,ATM Withdrawal,33905.85,Branch,Branch Cash,Successful,Pune,Customer_073,53,Delhi,Current,Retail,12852.64,2020-02-02
+TXN000275,CUST0034,2025-10-13 21:08:09,Withdrawal,25582.74,UPI,Other,Successful,Kolkata,Customer_034,28,Hyderabad,Salary,Business,107226.64,2018-05-17
+TXN000276,CUST0048,2025-03-19 12:33:35,Bill Payment,23206.85,Branch,Other,Pending,Pune,Customer_048,71,Mumbai,Savings,Retail,43662.0,2021-06-12
+TXN000277,CUST0038,2025-03-01 05:09:29,Bill Payment,46035.32,Mobile App,Utility Provider,Successful,Chennai,Customer_038,55,Bengaluru,Savings,Retail,177690.63,2016-08-29
+TXN000278,CUST0059,2025-09-01 03:33:15,Withdrawal,26103.63,Internet Banking,Branch Cash,Pending,Chennai,Customer_059,34,Ahmedabad,Savings,Business,162261.45,2021-02-15
+TXN000279,CUST0009,2025-01-12 12:29:27,Transfer,2329.68,Branch,Utility Provider,Successful,Bengaluru,Customer_009,47,Jaipur,Savings,Premium,22003.05,2019-04-15
+TXN000280,CUST0067,2025-10-14 15:31:25,Withdrawal,27640.32,Internet Banking,Branch Cash,Successful,Ahmedabad,Customer_067,63,Chennai,Savings,Business,159473.89,2018-12-17
+TXN000281,CUST0081,2025-08-10 14:24:09,Withdrawal,9400.71,Branch,Other,Failed,Bengaluru,Customer_081,43,Chennai,Current,Retail,241805.05,2019-02-17
+TXN000282,CUST0058,2025-12-27 07:49:13,Online Purchase,21534.69,ATM,Grocery Store,Successful,Pune,Customer_058,38,Hyderabad,Savings,Business,179757.47,2018-09-04
+TXN000283,CUST0074,2025-04-06 13:19:05,Deposit,39995.17,Mobile App,Other,Successful,Kolkata,Customer_074,75,Mumbai,Current,Retail,171311.51,2023-06-24
+TXN000284,CUST0015,2025-09-28 23:16:09,Transfer,33568.0,Mobile App,Salary Credit,Failed,Ahmedabad,Customer_015,33,Delhi,Current,Premium,69312.09,2023-03-06
+TXN000285,CUST0079,2025-06-30 16:40:12,Bill Payment,29391.54,UPI,Electronics Store,Successful,Hyderabad,Customer_079,72,Kolkata,Savings,Retail,204605.18,2021-02-28
+TXN000286,CUST0079,2025-06-10 04:17:28,Online Purchase,4329.12,ATM,Online Marketplace,Successful,Pune,Customer_079,72,Kolkata,Savings,Retail,204605.18,2021-02-28
+TXN000287,CUST0024,2025-07-18 15:13:39,Transfer,34702.48,UPI,Other,Successful,Lucknow,Customer_024,42,Lucknow,Current,Business,64724.99,2022-03-16
+TXN000288,CUST0050,2025-12-22 23:29:35,Bill Payment,9369.11,ATM,Other,Failed,Delhi,Customer_050,42,Hyderabad,Current,Premium,107194.35,2024-03-11
+TXN000289,CUST0063,2025-08-19 22:33:07,Transfer,7100.8,Branch,Electronics Store,Successful,Mumbai,Customer_063,71,Jaipur,Salary,Premium,153890.25,2025-01-18
+TXN000290,CUST0063,2025-10-15 18:24:08,Withdrawal,9836.91,Internet Banking,Branch Cash,Pending,Kolkata,Customer_063,71,Jaipur,Salary,Premium,153890.25,2025-01-18
+TXN000291,CUST0054,2025-03-27 03:00:35,ATM Withdrawal,42010.6,UPI,Branch Cash,Successful,Bengaluru,Customer_054,72,Jaipur,Savings,Retail,240292.78,2016-11-24
+TXN000292,CUST0038,2025-05-28 06:07:27,Deposit,13815.16,Internet Banking,Other,Failed,Kolkata,Customer_038,55,Bengaluru,Savings,Retail,177690.63,2016-08-29
+TXN000293,CUST0071,2025-05-18 19:46:26,Online Purchase,5749.23,Mobile App,Utility Provider,Failed,Mumbai,Customer_071,45,Jaipur,Savings,Retail,21122.86,2023-10-01
+TXN000294,CUST0098,2025-08-06 03:43:43,ATM Withdrawal,22124.19,ATM,ATM Cash,Successful,Mumbai,Customer_098,33,Hyderabad,Savings,Retail,38970.11,2016-07-08
+TXN000295,CUST0058,2025-08-13 04:16:26,Transfer,17493.99,ATM,Utility Provider,Successful,Lucknow,Customer_058,38,Hyderabad,Savings,Business,179757.47,2018-09-04
+TXN000296,CUST0089,2025-03-26 22:26:00,Transfer,43066.33,ATM,Rent Payment,Successful,Bengaluru,Customer_089,39,Lucknow,Current,Business,212383.78,2024-01-27
+TXN000297,CUST0008,2025-11-02 19:36:57,Online Purchase,17605.69,ATM,Restaurant,Successful,Hyderabad,Customer_008,40,Chennai,Salary,Premium,202264.25,2024-03-07
+TXN000298,CUST0038,2025-12-14 03:28:01,Online Purchase,13440.42,ATM,Other,Pending,Mumbai,Customer_038,55,Bengaluru,Savings,Retail,177690.63,2016-08-29
+TXN000299,CUST0036,2025-05-08 05:19:28,ATM Withdrawal,6431.72,Mobile App,ATM Cash,Successful,Ahmedabad,Customer_036,59,Chennai,Current,Business,114242.82,2018-10-12
+TXN000300,CUST0063,2025-11-18 15:04:53,Withdrawal,28913.53,Internet Banking,Branch Cash,Pending,Pune,Customer_063,71,Jaipur,Salary,Premium,153890.25,2025-01-18
+TXN000301,CUST0082,2025-05-23 13:26:14,Deposit,20202.25,Internet Banking,Other,Pending,Chennai,Customer_082,40,Jaipur,Current,Business,245334.55,2022-01-05
+TXN000302,CUST0075,2025-02-17 16:41:29,Deposit,43458.5,Mobile App,Other,Successful,Jaipur,Customer_075,24,Chennai,Salary,Premium,243524.66,2024-05-27
+TXN000303,CUST0051,2025-09-11 09:46:37,Withdrawal,48409.62,Mobile App,ATM Cash,Successful,Chennai,Customer_051,68,Jaipur,Salary,Business,122951.17,2018-02-16
+TXN000304,CUST0071,2025-06-25 01:45:45,Online Purchase,6616.65,Branch,Salary Credit,Successful,Kolkata,Customer_071,45,Jaipur,Savings,Retail,21122.86,2023-10-01
+TXN000305,CUST0003,2025-08-14 16:37:16,Deposit,46478.7,Branch,Salary Credit,Pending,Bengaluru,Customer_003,55,Ahmedabad,Savings,Retail,25689.57,2018-08-10
+TXN000306,CUST0089,2025-03-23 09:58:36,Withdrawal,44119.17,Branch,Branch Cash,Successful,Hyderabad,Customer_089,39,Lucknow,Current,Business,212383.78,2024-01-27
+TXN000307,CUST0011,2025-01-27 14:25:49,Transfer,33258.99,Mobile App,Online Marketplace,Successful,Ahmedabad,Customer_011,20,Bengaluru,Current,Retail,214191.14,2017-02-17
+TXN000308,CUST0084,2025-04-20 17:21:36,Deposit,35214.53,Branch,Salary Credit,Successful,Lucknow,Customer_084,20,Pune,Salary,Premium,88057.56,2024-10-26
+TXN000309,CUST0029,2025-01-05 12:30:32,Online Purchase,34031.14,Branch,Grocery Store,Pending,Delhi,Customer_029,71,Jaipur,Salary,Retail,40327.72,2024-07-20
+TXN000310,CUST0062,2025-02-22 03:45:26,Deposit,11524.45,Mobile App,Salary Credit,Successful,Hyderabad,Customer_062,40,Pune,Savings,Premium,73034.38,2020-11-29
+TXN000311,CUST0018,2025-11-25 05:12:04,Bill Payment,38695.68,Branch,Online Marketplace,Failed,Lucknow,Customer_018,35,Pune,Savings,Business,219400.99,2019-07-12
+TXN000312,CUST0002,2025-06-29 07:45:25,Online Purchase,32536.01,ATM,Salary Credit,Pending,Lucknow,Customer_002,26,Pune,Salary,Business,223314.44,2016-12-22
+TXN000313,CUST0088,2025-02-21 05:05:51,Bill Payment,43012.13,Branch,Utility Provider,Failed,Ahmedabad,Customer_088,60,Bengaluru,Current,Premium,19818.52,2023-06-13
+TXN000314,CUST0045,2025-05-07 10:05:02,Bill Payment,15793.73,Branch,Online Marketplace,Successful,Jaipur,Customer_045,33,Bengaluru,Savings,Business,113531.85,2020-09-24
+TXN000315,CUST0077,2025-12-20 00:58:35,Online Purchase,36086.86,Mobile App,Restaurant,Successful,Jaipur,Customer_077,29,Chennai,Current,Business,216355.85,2025-02-02
+TXN000316,CUST0078,2025-06-01 23:31:34,Online Purchase,9513.46,Branch,Rent Payment,Successful,Kolkata,Customer_078,33,Hyderabad,Savings,Business,29253.67,2016-06-07
+TXN000317,CUST0050,2025-11-01 02:35:07,Deposit,12129.98,UPI,Other,Successful,Chennai,Customer_050,42,Hyderabad,Current,Premium,107194.35,2024-03-11
+TXN000318,CUST0041,2025-08-04 13:18:15,Withdrawal,19403.23,UPI,Other,Successful,Kolkata,Customer_041,54,Kolkata,Savings,Premium,202355.51,2018-02-18
+TXN000319,CUST0099,2025-01-08 09:32:45,Deposit,932.8,ATM,Salary Credit,Successful,Mumbai,Customer_099,33,Kolkata,Salary,Retail,115215.5,2023-01-23
+TXN000320,CUST0051,2025-08-01 15:25:18,Online Purchase,14395.74,Internet Banking,Other,Successful,Jaipur,Customer_051,68,Jaipur,Salary,Business,122951.17,2018-02-16
+TXN000321,CUST0069,2025-06-08 02:52:37,Online Purchase,7718.75,UPI,Utility Provider,Successful,Delhi,Customer_069,71,Hyderabad,Savings,Retail,85055.24,2017-06-19
+TXN000322,CUST0069,2025-06-08 15:55:42,Transfer,19597.5,ATM,Utility Provider,Successful,Bengaluru,Customer_069,71,Hyderabad,Savings,Retail,85055.24,2017-06-19
+TXN000323,CUST0012,2025-06-08 23:57:32,Bill Payment,5887.73,ATM,Grocery Store,Successful,Mumbai,Customer_012,42,Hyderabad,Current,Business,208942.33,2017-10-28
+TXN000324,CUST0091,2025-09-12 12:37:23,Withdrawal,35104.83,UPI,ATM Cash,Failed,Hyderabad,Customer_091,43,Hyderabad,Salary,Retail,49980.42,2023-06-16
+TXN000325,CUST0022,2025-03-02 01:04:07,Transfer,6433.84,Mobile App,Restaurant,Pending,Hyderabad,Customer_022,50,Kolkata,Savings,Retail,215622.97,2017-09-18
+TXN000326,CUST0068,2025-11-18 02:48:21,Deposit,13221.19,Internet Banking,Other,Pending,Jaipur,Customer_068,50,Kolkata,Current,Retail,25343.87,2020-09-30
+TXN000327,CUST0047,2025-03-27 13:23:13,Deposit,25030.54,ATM,Other,Successful,Pune,Customer_047,46,Jaipur,Savings,Retail,163905.86,2022-01-23
+TXN000328,CUST0074,2025-09-18 00:05:36,ATM Withdrawal,36166.64,Branch,ATM Cash,Successful,Bengaluru,Customer_074,75,Mumbai,Current,Retail,171311.51,2023-06-24
+TXN000329,CUST0006,2025-04-02 01:17:15,Bill Payment,18262.43,UPI,Online Marketplace,Pending,Bengaluru,Customer_006,69,Mumbai,Savings,Business,107097.06,2019-02-12
+TXN000330,CUST0042,2025-06-13 09:52:34,Withdrawal,20871.2,Branch,Other,Failed,Chennai,Customer_042,24,Pune,Salary,Premium,90188.65,2020-08-10
+TXN000331,CUST0016,2025-04-02 08:07:33,Online Purchase,33698.95,UPI,Grocery Store,Successful,Ahmedabad,Customer_016,62,Jaipur,Savings,Business,82759.98,2024-08-13
+TXN000332,CUST0009,2025-06-17 03:08:42,Bill Payment,43315.01,UPI,Restaurant,Pending,Mumbai,Customer_009,47,Jaipur,Savings,Premium,22003.05,2019-04-15
+TXN000333,CUST0048,2025-11-15 08:49:55,Withdrawal,14650.6,Internet Banking,Branch Cash,Successful,Lucknow,Customer_048,71,Mumbai,Savings,Retail,43662.0,2021-06-12
+TXN000334,CUST0064,2025-05-06 05:28:55,Withdrawal,36649.92,Branch,Other,Pending,Mumbai,Customer_064,59,Jaipur,Savings,Business,204733.27,2019-05-11
+TXN000335,CUST0030,2025-06-21 00:03:11,Online Purchase,17386.54,Internet Banking,Grocery Store,Successful,Pune,Customer_030,28,Jaipur,Salary,Retail,150738.78,2021-06-24
+TXN000336,CUST0027,2025-09-09 02:10:50,Online Purchase,49157.48,ATM,Rent Payment,Successful,Pune,Customer_027,28,Kolkata,Savings,Business,219273.6,2018-12-14
+TXN000337,CUST0006,2025-07-31 13:33:43,Withdrawal,44874.64,Internet Banking,Other,Successful,Lucknow,Customer_006,69,Mumbai,Savings,Business,107097.06,2019-02-12
+TXN000338,CUST0013,2025-02-08 21:33:00,Online Purchase,6762.34,UPI,Rent Payment,Successful,Ahmedabad,Customer_013,41,Chennai,Savings,Business,68577.01,2023-08-31
+TXN000339,CUST0085,2025-06-11 14:18:25,Withdrawal,11914.91,Mobile App,Branch Cash,Successful,Kolkata,Customer_085,38,Ahmedabad,Salary,Business,31122.33,2022-06-19
+TXN000340,CUST0035,2025-03-11 21:17:18,Withdrawal,3826.9,Branch,ATM Cash,Successful,Pune,Customer_035,52,Bengaluru,Salary,Premium,101250.59,2023-07-14
+TXN000341,CUST0022,2025-03-03 19:30:44,Bill Payment,23356.15,Mobile App,Rent Payment,Successful,Kolkata,Customer_022,50,Kolkata,Savings,Retail,215622.97,2017-09-18
+TXN000342,CUST0040,2025-02-16 05:44:18,Bill Payment,13323.9,Mobile App,Utility Provider,Failed,Mumbai,Customer_040,35,Kolkata,Savings,Business,35247.18,2022-05-27
+TXN000343,CUST0028,2025-07-02 14:25:36,Transfer,7501.36,UPI,Fuel Station,Successful,Hyderabad,Customer_028,50,Delhi,Salary,Retail,217953.35,2019-05-07
+TXN000344,CUST0034,2025-08-20 20:14:29,Withdrawal,1651.0,UPI,Branch Cash,Successful,Pune,Customer_034,28,Hyderabad,Salary,Business,107226.64,2018-05-17
+TXN000345,CUST0060,2025-03-04 00:26:07,Deposit,40214.45,Branch,Salary Credit,Successful,Delhi,Customer_060,38,Pune,Savings,Premium,156236.92,2022-04-25
+TXN000346,CUST0026,2025-10-26 21:20:23,Bill Payment,18674.76,Mobile App,Utility Provider,Successful,Mumbai,Customer_026,66,Hyderabad,Salary,Premium,30109.16,2020-11-15
+TXN000347,CUST0009,2025-03-07 03:20:55,Withdrawal,45134.55,Mobile App,Branch Cash,Successful,Mumbai,Customer_009,47,Jaipur,Savings,Premium,22003.05,2019-04-15
+TXN000348,CUST0060,2025-08-10 14:22:53,Deposit,8482.66,Internet Banking,Other,Successful,Ahmedabad,Customer_060,38,Pune,Savings,Premium,156236.92,2022-04-25
+TXN000349,CUST0088,2025-04-06 10:00:42,Bill Payment,8723.08,Mobile App,Fuel Station,Pending,Delhi,Customer_088,60,Bengaluru,Current,Premium,19818.52,2023-06-13
+TXN000350,CUST0005,2025-11-28 10:44:40,Online Purchase,30996.91,Internet Banking,Fuel Station,Pending,Jaipur,Customer_005,62,Jaipur,Current,Retail,113679.24,2019-02-13
+TXN000351,CUST0062,2025-03-12 15:15:49,Deposit,4477.31,ATM,Cash Deposit,Failed,Bengaluru,Customer_062,40,Pune,Savings,Premium,73034.38,2020-11-29
+TXN000352,CUST0081,2025-07-03 17:27:53,Online Purchase,39762.83,UPI,Rent Payment,Pending,Chennai,Customer_081,43,Chennai,Current,Retail,241805.05,2019-02-17
+TXN000353,CUST0073,2025-04-03 00:56:56,Online Purchase,16148.06,Mobile App,Restaurant,Failed,Bengaluru,Customer_073,53,Delhi,Current,Retail,12852.64,2020-02-02
+TXN000354,CUST0004,2025-09-29 13:00:49,Transfer,3023.7,UPI,Salary Credit,Successful,Delhi,Customer_004,50,Lucknow,Savings,Business,51712.32,2023-04-15
+TXN000355,CUST0013,2025-10-01 02:02:08,Withdrawal,32877.53,ATM,Branch Cash,Failed,Ahmedabad,Customer_013,41,Chennai,Savings,Business,68577.01,2023-08-31
+TXN000356,CUST0046,2025-06-12 13:03:46,Withdrawal,8887.41,UPI,Other,Successful,Chennai,Customer_046,29,Hyderabad,Current,Retail,218935.27,2016-11-04
+TXN000357,CUST0073,2025-09-10 19:44:17,Online Purchase,7190.9,Mobile App,Fuel Station,Successful,Kolkata,Customer_073,53,Delhi,Current,Retail,12852.64,2020-02-02
+TXN000358,CUST0005,2025-04-23 00:43:32,Deposit,2902.78,UPI,Other,Pending,Mumbai,Customer_005,62,Jaipur,Current,Retail,113679.24,2019-02-13
+TXN000359,CUST0043,2025-06-24 06:27:40,Online Purchase,10153.07,Mobile App,Online Marketplace,Successful,Mumbai,Customer_043,47,Mumbai,Salary,Business,246080.89,2017-02-07
+TXN000360,CUST0019,2025-02-26 19:09:42,Online Purchase,35264.35,Mobile App,Online Marketplace,Successful,Chennai,Customer_019,31,Kolkata,Current,Business,116065.83,2018-12-20
+TXN000361,CUST0091,2025-06-22 10:59:12,ATM Withdrawal,19840.22,Mobile App,ATM Cash,Successful,Delhi,Customer_091,43,Hyderabad,Salary,Retail,49980.42,2023-06-16
+TXN000362,CUST0094,2025-11-29 11:33:06,Bill Payment,39612.94,ATM,Salary Credit,Failed,Lucknow,Customer_094,55,Lucknow,Salary,Premium,117584.58,2020-12-16
+TXN000363,CUST0046,2025-07-13 11:10:15,Withdrawal,33310.03,Mobile App,ATM Cash,Successful,Delhi,Customer_046,29,Hyderabad,Current,Retail,218935.27,2016-11-04
+TXN000364,CUST0094,2025-07-20 20:39:41,Deposit,47444.53,Branch,Other,Successful,Lucknow,Customer_094,55,Lucknow,Salary,Premium,117584.58,2020-12-16
+TXN000365,CUST0041,2025-09-12 05:07:14,Online Purchase,11122.67,Mobile App,Utility Provider,Successful,Bengaluru,Customer_041,54,Kolkata,Savings,Premium,202355.51,2018-02-18
+TXN000366,CUST0045,2025-12-29 23:16:08,Transfer,8477.58,Mobile App,Utility Provider,Pending,Mumbai,Customer_045,33,Bengaluru,Savings,Business,113531.85,2020-09-24
+TXN000367,CUST0034,2025-06-29 09:20:40,Withdrawal,12552.09,Branch,ATM Cash,Successful,Mumbai,Customer_034,28,Hyderabad,Salary,Business,107226.64,2018-05-17
+TXN000368,CUST0050,2025-07-31 17:57:09,Bill Payment,36655.97,Internet Banking,Online Marketplace,Successful,Jaipur,Customer_050,42,Hyderabad,Current,Premium,107194.35,2024-03-11
+TXN000369,CUST0049,2025-11-30 08:12:47,Deposit,41457.47,ATM,Other,Pending,Pune,Customer_049,48,Bengaluru,Current,Retail,43247.69,2016-01-09
+TXN000370,CUST0005,2025-02-23 02:42:05,Transfer,1101.89,Mobile App,Restaurant,Successful,Ahmedabad,Customer_005,62,Jaipur,Current,Retail,113679.24,2019-02-13
+TXN000371,CUST0021,2025-06-23 21:37:40,ATM Withdrawal,3842.62,UPI,ATM Cash,Pending,Mumbai,Customer_021,55,Ahmedabad,Salary,Premium,92094.12,2017-07-20
+TXN000372,CUST0056,2025-03-22 01:56:59,ATM Withdrawal,8333.36,Branch,Branch Cash,Successful,Bengaluru,Customer_056,43,Pune,Salary,Retail,145782.47,2016-06-11
+TXN000373,CUST0025,2025-05-16 10:14:59,Bill Payment,34890.12,Mobile App,Other,Successful,Pune,Customer_025,73,Mumbai,Salary,Business,30851.56,2022-01-08
+TXN000374,CUST0007,2025-03-20 01:59:04,Bill Payment,28631.31,Mobile App,Salary Credit,Successful,Ahmedabad,Customer_007,27,Bengaluru,Current,Retail,25454.6,2017-01-31
+TXN000375,CUST0012,2025-04-13 03:31:52,Transfer,41212.48,Branch,Salary Credit,Successful,Delhi,Customer_012,42,Hyderabad,Current,Business,208942.33,2017-10-28
+TXN000376,CUST0082,2025-03-01 11:13:36,Transfer,48855.18,Internet Banking,Salary Credit,Pending,Kolkata,Customer_082,40,Jaipur,Current,Business,245334.55,2022-01-05
+TXN000377,CUST0085,2025-07-18 06:43:52,Transfer,4647.73,Mobile App,Other,Pending,Chennai,Customer_085,38,Ahmedabad,Salary,Business,31122.33,2022-06-19
+TXN000378,CUST0024,2025-08-27 09:35:24,Bill Payment,2326.38,ATM,Salary Credit,Successful,Lucknow,Customer_024,42,Lucknow,Current,Business,64724.99,2022-03-16
+TXN000379,CUST0008,2025-02-19 03:07:13,Withdrawal,37636.53,Mobile App,Other,Failed,Ahmedabad,Customer_008,40,Chennai,Salary,Premium,202264.25,2024-03-07
+TXN000380,CUST0097,2025-07-18 19:01:35,Online Purchase,11452.89,Internet Banking,Grocery Store,Failed,Kolkata,Customer_097,58,Lucknow,Current,Retail,205059.81,2024-06-03
+TXN000381,CUST0074,2025-07-22 01:15:51,Withdrawal,23865.49,UPI,ATM Cash,Failed,Jaipur,Customer_074,75,Mumbai,Current,Retail,171311.51,2023-06-24
+TXN000382,CUST0074,2025-03-03 16:20:56,ATM Withdrawal,49139.46,ATM,ATM Cash,Successful,Bengaluru,Customer_074,75,Mumbai,Current,Retail,171311.51,2023-06-24
+TXN000383,CUST0025,2025-12-16 15:51:07,Withdrawal,2229.53,ATM,ATM Cash,Successful,Lucknow,Customer_025,73,Mumbai,Salary,Business,30851.56,2022-01-08
+TXN000384,CUST0034,2025-02-14 14:07:48,Transfer,45549.14,UPI,Utility Provider,Pending,Jaipur,Customer_034,28,Hyderabad,Salary,Business,107226.64,2018-05-17
+TXN000385,CUST0042,2025-12-25 22:41:05,Transfer,26032.44,UPI,Grocery Store,Failed,Ahmedabad,Customer_042,24,Pune,Salary,Premium,90188.65,2020-08-10
+TXN000386,CUST0015,2025-02-24 20:29:12,Bill Payment,7567.15,Branch,Utility Provider,Successful,Jaipur,Customer_015,33,Delhi,Current,Premium,69312.09,2023-03-06
+TXN000387,CUST0045,2025-10-20 22:10:17,Bill Payment,13280.42,Internet Banking,Salary Credit,Successful,Delhi,Customer_045,33,Bengaluru,Savings,Business,113531.85,2020-09-24
+TXN000388,CUST0036,2025-01-20 14:24:37,Bill Payment,7278.25,Mobile App,Rent Payment,Successful,Mumbai,Customer_036,59,Chennai,Current,Business,114242.82,2018-10-12
+TXN000389,CUST0096,2025-01-11 12:18:04,Bill Payment,46049.67,Mobile App,Electronics Store,Successful,Hyderabad,Customer_096,65,Delhi,Salary,Retail,72737.14,2023-06-12
+TXN000390,CUST0063,2025-03-10 10:56:24,ATM Withdrawal,34274.12,Internet Banking,ATM Cash,Successful,Hyderabad,Customer_063,71,Jaipur,Salary,Premium,153890.25,2025-01-18
+TXN000391,CUST0094,2025-04-07 16:04:56,Bill Payment,30288.46,ATM,Utility Provider,Pending,Kolkata,Customer_094,55,Lucknow,Salary,Premium,117584.58,2020-12-16
+TXN000392,CUST0098,2025-09-21 05:47:16,Online Purchase,43372.73,Branch,Grocery Store,Successful,Jaipur,Customer_098,33,Hyderabad,Savings,Retail,38970.11,2016-07-08
+TXN000393,CUST0052,2025-10-19 01:03:14,Withdrawal,39047.77,ATM,Other,Successful,Bengaluru,Customer_052,36,Bengaluru,Savings,Business,184594.95,2016-09-06
+TXN000394,CUST0008,2025-07-04 07:14:57,Withdrawal,1750.25,Mobile App,ATM Cash,Successful,Kolkata,Customer_008,40,Chennai,Salary,Premium,202264.25,2024-03-07
+TXN000395,CUST0065,2025-12-15 01:06:45,Bill Payment,31806.95,ATM,Utility Provider,Successful,Kolkata,Customer_065,60,Pune,Savings,Premium,31068.6,2017-03-14
+TXN000396,CUST0077,2025-10-28 20:04:24,Bill Payment,8961.43,Mobile App,Salary Credit,Successful,Delhi,Customer_077,29,Chennai,Current,Business,216355.85,2025-02-02
+TXN000397,CUST0034,2025-05-26 00:59:57,ATM Withdrawal,41560.42,Internet Banking,ATM Cash,Successful,Delhi,Customer_034,28,Hyderabad,Salary,Business,107226.64,2018-05-17
+TXN000398,CUST0074,2025-04-26 07:31:36,Withdrawal,42869.85,Mobile App,Other,Pending,Jaipur,Customer_074,75,Mumbai,Current,Retail,171311.51,2023-06-24
+TXN000399,CUST0003,2025-11-28 06:18:21,ATM Withdrawal,544.01,UPI,ATM Cash,Successful,Bengaluru,Customer_003,55,Ahmedabad,Savings,Retail,25689.57,2018-08-10
+TXN000400,CUST0033,2025-12-31 23:24:05,Online Purchase,40273.77,Mobile App,Restaurant,Pending,Ahmedabad,Customer_033,22,Jaipur,Savings,Retail,165788.33,2022-03-01
+TXN000401,CUST0045,2025-06-04 18:57:21,Bill Payment,12674.74,UPI,Salary Credit,Pending,Lucknow,Customer_045,33,Bengaluru,Savings,Business,113531.85,2020-09-24
+TXN000402,CUST0014,2025-07-11 20:26:31,Deposit,25624.53,UPI,Other,Failed,Hyderabad,Customer_014,59,Pune,Salary,Business,44856.82,2024-03-05
+TXN000403,CUST0039,2025-06-22 10:03:59,ATM Withdrawal,5494.42,Mobile App,ATM Cash,Successful,Hyderabad,Customer_039,32,Pune,Savings,Premium,20037.19,2018-09-01
+TXN000404,CUST0084,2025-06-02 06:51:28,ATM Withdrawal,47614.17,ATM,Other,Failed,Bengaluru,Customer_084,20,Pune,Salary,Premium,88057.56,2024-10-26
+TXN000405,CUST0008,2025-12-15 05:05:40,Online Purchase,20264.51,Branch,Electronics Store,Pending,Hyderabad,Customer_008,40,Chennai,Salary,Premium,202264.25,2024-03-07
+TXN000406,CUST0034,2025-10-26 20:49:38,Bill Payment,20289.48,ATM,Grocery Store,Successful,Bengaluru,Customer_034,28,Hyderabad,Salary,Business,107226.64,2018-05-17
+TXN000407,CUST0088,2025-12-10 13:03:08,Online Purchase,31951.85,UPI,Salary Credit,Successful,Delhi,Customer_088,60,Bengaluru,Current,Premium,19818.52,2023-06-13
+TXN000408,CUST0085,2025-08-30 04:39:29,Online Purchase,9138.68,Mobile App,Utility Provider,Failed,Delhi,Customer_085,38,Ahmedabad,Salary,Business,31122.33,2022-06-19
+TXN000409,CUST0088,2025-07-01 08:07:52,Transfer,32756.29,Mobile App,Fuel Station,Pending,Chennai,Customer_088,60,Bengaluru,Current,Premium,19818.52,2023-06-13
+TXN000410,CUST0048,2025-03-02 17:07:54,Transfer,29319.98,Branch,Salary Credit,Failed,Lucknow,Customer_048,71,Mumbai,Savings,Retail,43662.0,2021-06-12
+TXN000411,CUST0080,2025-09-14 04:21:44,Deposit,23663.76,Internet Banking,Salary Credit,Failed,Hyderabad,Customer_080,40,Hyderabad,Savings,Retail,8356.95,2018-03-02
+TXN000412,CUST0053,2025-03-12 07:17:33,Deposit,43555.37,Mobile App,Salary Credit,Pending,Lucknow,Customer_053,65,Chennai,Savings,Retail,147083.95,2021-08-21
+TXN000413,CUST0059,2025-04-03 02:56:32,Withdrawal,15887.53,Internet Banking,Other,Successful,Delhi,Customer_059,34,Ahmedabad,Savings,Business,162261.45,2021-02-15
+TXN000414,CUST0041,2025-05-21 07:37:24,ATM Withdrawal,2994.88,ATM,Branch Cash,Failed,Delhi,Customer_041,54,Kolkata,Savings,Premium,202355.51,2018-02-18
+TXN000415,CUST0063,2025-11-21 15:38:03,Deposit,6557.36,Internet Banking,Cash Deposit,Pending,Kolkata,Customer_063,71,Jaipur,Salary,Premium,153890.25,2025-01-18
+TXN000416,CUST0050,2025-07-11 00:30:45,Deposit,1982.49,Mobile App,Salary Credit,Failed,Bengaluru,Customer_050,42,Hyderabad,Current,Premium,107194.35,2024-03-11
+TXN000417,CUST0003,2025-05-08 08:14:17,ATM Withdrawal,305.78,Mobile App,Other,Successful,Delhi,Customer_003,55,Ahmedabad,Savings,Retail,25689.57,2018-08-10
+TXN000418,CUST0014,2025-03-27 02:22:37,Bill Payment,25216.49,Branch,Restaurant,Successful,Hyderabad,Customer_014,59,Pune,Salary,Business,44856.82,2024-03-05
+TXN000419,CUST0059,2025-06-22 15:47:21,ATM Withdrawal,26062.39,ATM,Other,Successful,Kolkata,Customer_059,34,Ahmedabad,Savings,Business,162261.45,2021-02-15
+TXN000420,CUST0046,2025-01-10 08:18:59,Withdrawal,8327.69,ATM,Branch Cash,Successful,Bengaluru,Customer_046,29,Hyderabad,Current,Retail,218935.27,2016-11-04
+TXN000421,CUST0094,2025-03-05 13:20:49,Deposit,29525.67,Branch,Salary Credit,Pending,Hyderabad,Customer_094,55,Lucknow,Salary,Premium,117584.58,2020-12-16
+TXN000422,CUST0099,2025-12-05 03:56:10,Online Purchase,31194.43,Branch,Grocery Store,Successful,Pune,Customer_099,33,Kolkata,Salary,Retail,115215.5,2023-01-23
+TXN000423,CUST0054,2025-05-10 17:16:20,Bill Payment,19074.66,ATM,Other,Successful,Mumbai,Customer_054,72,Jaipur,Savings,Retail,240292.78,2016-11-24
+TXN000424,CUST0039,2025-05-19 22:40:31,Bill Payment,33117.06,UPI,Other,Successful,Ahmedabad,Customer_039,32,Pune,Savings,Premium,20037.19,2018-09-01
+TXN000425,CUST0014,2025-05-25 04:09:03,Online Purchase,35966.43,Branch,Utility Provider,Pending,Bengaluru,Customer_014,59,Pune,Salary,Business,44856.82,2024-03-05
+TXN000426,CUST0078,2025-04-14 13:01:53,Withdrawal,38920.15,Internet Banking,Other,Successful,Delhi,Customer_078,33,Hyderabad,Savings,Business,29253.67,2016-06-07
+TXN000427,CUST0006,2025-12-19 17:30:01,Online Purchase,24868.1,Mobile App,Fuel Station,Successful,Mumbai,Customer_006,69,Mumbai,Savings,Business,107097.06,2019-02-12
+TXN000428,CUST0002,2025-10-21 17:59:23,ATM Withdrawal,4541.24,ATM,ATM Cash,Successful,Jaipur,Customer_002,26,Pune,Salary,Business,223314.44,2016-12-22
+TXN000429,CUST0010,2025-11-26 08:24:58,ATM Withdrawal,36206.45,Internet Banking,Branch Cash,Successful,Hyderabad,Customer_010,71,Lucknow,Current,Business,50091.43,2016-10-11
+TXN000430,CUST0060,2025-01-21 10:34:45,Deposit,5080.46,Mobile App,Salary Credit,Successful,Ahmedabad,Customer_060,38,Pune,Savings,Premium,156236.92,2022-04-25
+TXN000431,CUST0095,2025-01-05 05:02:19,Deposit,4840.42,ATM,Salary Credit,Successful,Chennai,Customer_095,61,Bengaluru,Salary,Premium,198949.51,2024-12-04
+TXN000432,CUST0057,2025-07-10 12:28:41,Online Purchase,13488.64,ATM,Utility Provider,Successful,Ahmedabad,Customer_057,57,Pune,Current,Business,146958.89,2021-11-11
+TXN000433,CUST0052,2025-12-20 17:24:44,Bill Payment,13664.47,Internet Banking,Rent Payment,Successful,Pune,Customer_052,36,Bengaluru,Savings,Business,184594.95,2016-09-06
+TXN000434,CUST0017,2025-02-23 15:08:49,ATM Withdrawal,36347.91,UPI,ATM Cash,Pending,Lucknow,Customer_017,67,Mumbai,Savings,Retail,201748.84,2020-07-01
+TXN000435,CUST0087,2025-07-03 22:15:31,Bill Payment,9144.9,Branch,Rent Payment,Successful,Kolkata,Customer_087,69,Jaipur,Salary,Business,235215.12,2024-04-06
+TXN000436,CUST0063,2025-01-24 02:18:21,Deposit,44390.94,Mobile App,Cash Deposit,Successful,Mumbai,Customer_063,71,Jaipur,Salary,Premium,153890.25,2025-01-18
+TXN000437,CUST0091,2025-10-23 20:34:17,ATM Withdrawal,26288.41,ATM,Other,Successful,Jaipur,Customer_091,43,Hyderabad,Salary,Retail,49980.42,2023-06-16
+TXN000438,CUST0067,2025-08-10 09:03:01,ATM Withdrawal,35058.95,Internet Banking,ATM Cash,Successful,Ahmedabad,Customer_067,63,Chennai,Savings,Business,159473.89,2018-12-17
+TXN000439,CUST0020,2025-01-06 23:25:31,Online Purchase,44613.89,ATM,Grocery Store,Failed,Kolkata,Customer_020,26,Bengaluru,Salary,Business,135896.88,2024-05-17
+TXN000440,CUST0064,2025-06-14 08:46:14,Withdrawal,3835.78,Mobile App,Branch Cash,Successful,Mumbai,Customer_064,59,Jaipur,Savings,Business,204733.27,2019-05-11
+TXN000441,CUST0065,2025-07-26 08:33:21,Withdrawal,27569.73,Branch,Branch Cash,Pending,Kolkata,Customer_065,60,Pune,Savings,Premium,31068.6,2017-03-14
+TXN000442,CUST0074,2025-08-17 11:30:26,Bill Payment,4492.19,Branch,Salary Credit,Pending,Mumbai,Customer_074,75,Mumbai,Current,Retail,171311.51,2023-06-24
+TXN000443,CUST0014,2025-10-09 00:00:22,Bill Payment,20675.69,Branch,Other,Failed,Lucknow,Customer_014,59,Pune,Salary,Business,44856.82,2024-03-05
+TXN000444,CUST0082,2025-04-16 23:49:59,Transfer,44516.53,Internet Banking,Other,Successful,Chennai,Customer_082,40,Jaipur,Current,Business,245334.55,2022-01-05
+TXN000445,CUST0007,2025-10-14 22:33:52,Withdrawal,42231.44,UPI,Branch Cash,Pending,Chennai,Customer_007,27,Bengaluru,Current,Retail,25454.6,2017-01-31
+TXN000446,CUST0092,2025-01-02 12:25:42,Bill Payment,5789.77,Mobile App,Fuel Station,Successful,Jaipur,Customer_092,42,Delhi,Salary,Business,76985.09,2022-02-22
+TXN000447,CUST0067,2025-03-26 17:55:42,Transfer,35134.59,ATM,Grocery Store,Pending,Pune,Customer_067,63,Chennai,Savings,Business,159473.89,2018-12-17
+TXN000448,CUST0033,2025-07-21 07:50:57,Online Purchase,9876.48,Internet Banking,Utility Provider,Successful,Chennai,Customer_033,22,Jaipur,Savings,Retail,165788.33,2022-03-01
+TXN000449,CUST0014,2025-08-19 16:39:10,Bill Payment,2420.37,UPI,Utility Provider,Failed,Delhi,Customer_014,59,Pune,Salary,Business,44856.82,2024-03-05
+TXN000450,CUST0064,2025-10-11 15:45:29,Deposit,26565.18,UPI,Salary Credit,Pending,Jaipur,Customer_064,59,Jaipur,Savings,Business,204733.27,2019-05-11
+TXN000451,CUST0100,2025-03-07 03:46:13,Withdrawal,34621.7,Internet Banking,ATM Cash,Failed,Lucknow,Customer_100,54,Bengaluru,Salary,Business,97534.67,2020-06-24
+TXN000452,CUST0042,2025-11-08 09:02:17,Online Purchase,44081.39,Mobile App,Rent Payment,Pending,Chennai,Customer_042,24,Pune,Salary,Premium,90188.65,2020-08-10
+TXN000453,CUST0038,2025-07-31 21:56:14,Bill Payment,40259.36,UPI,Online Marketplace,Successful,Jaipur,Customer_038,55,Bengaluru,Savings,Retail,177690.63,2016-08-29
+TXN000454,CUST0041,2025-11-20 07:54:47,ATM Withdrawal,36867.25,ATM,Other,Successful,Lucknow,Customer_041,54,Kolkata,Savings,Premium,202355.51,2018-02-18
+TXN000455,CUST0092,2025-12-30 23:40:08,Transfer,34361.9,ATM,Online Marketplace,Failed,Jaipur,Customer_092,42,Delhi,Salary,Business,76985.09,2022-02-22
+TXN000456,CUST0089,2025-06-30 20:28:19,ATM Withdrawal,16186.83,Internet Banking,ATM Cash,Failed,Lucknow,Customer_089,39,Lucknow,Current,Business,212383.78,2024-01-27
+TXN000457,CUST0086,2025-10-01 10:24:37,ATM Withdrawal,20932.15,Internet Banking,Other,Successful,Jaipur,Customer_086,30,Hyderabad,Savings,Business,110424.24,2021-10-30
+TXN000458,CUST0014,2025-12-10 02:03:39,Deposit,19105.43,ATM,Salary Credit,Successful,Delhi,Customer_014,59,Pune,Salary,Business,44856.82,2024-03-05
+TXN000459,CUST0037,2025-12-20 10:44:44,ATM Withdrawal,12602.99,ATM,ATM Cash,Failed,Mumbai,Customer_037,32,Pune,Current,Retail,148106.41,2018-07-31
+TXN000460,CUST0046,2025-04-25 23:33:39,Bill Payment,5213.75,UPI,Other,Pending,Bengaluru,Customer_046,29,Hyderabad,Current,Retail,218935.27,2016-11-04
+TXN000461,CUST0066,2025-01-25 13:53:34,ATM Withdrawal,14453.17,Internet Banking,Other,Pending,Chennai,Customer_066,65,Jaipur,Savings,Premium,72234.68,2018-05-12
+TXN000462,CUST0071,2025-04-14 22:35:38,Deposit,746.97,Internet Banking,Cash Deposit,Successful,Chennai,Customer_071,45,Jaipur,Savings,Retail,21122.86,2023-10-01
+TXN000463,CUST0097,2025-04-10 10:42:38,Online Purchase,27376.1,Internet Banking,Fuel Station,Successful,Pune,Customer_097,58,Lucknow,Current,Retail,205059.81,2024-06-03
+TXN000464,CUST0024,2025-07-13 01:28:46,Withdrawal,36780.47,Internet Banking,ATM Cash,Successful,Jaipur,Customer_024,42,Lucknow,Current,Business,64724.99,2022-03-16
+TXN000465,CUST0034,2025-01-03 12:02:07,Withdrawal,8130.35,Internet Banking,Branch Cash,Successful,Mumbai,Customer_034,28,Hyderabad,Salary,Business,107226.64,2018-05-17
+TXN000466,CUST0020,2025-09-09 20:51:01,Transfer,29884.33,UPI,Restaurant,Successful,Pune,Customer_020,26,Bengaluru,Salary,Business,135896.88,2024-05-17
+TXN000467,CUST0091,2025-09-24 02:28:56,Transfer,26317.21,UPI,Online Marketplace,Successful,Ahmedabad,Customer_091,43,Hyderabad,Salary,Retail,49980.42,2023-06-16
+TXN000468,CUST0070,2025-04-24 07:46:04,Online Purchase,20230.51,Mobile App,Electronics Store,Successful,Chennai,Customer_070,58,Hyderabad,Savings,Business,111854.29,2023-11-30
+TXN000469,CUST0038,2025-09-29 17:17:20,Withdrawal,47520.38,UPI,Other,Successful,Pune,Customer_038,55,Bengaluru,Savings,Retail,177690.63,2016-08-29
+TXN000470,CUST0086,2025-01-21 11:41:05,Transfer,22338.8,Internet Banking,Fuel Station,Successful,Ahmedabad,Customer_086,30,Hyderabad,Savings,Business,110424.24,2021-10-30
+TXN000471,CUST0033,2025-09-22 13:39:06,Online Purchase,36226.38,UPI,Grocery Store,Failed,Kolkata,Customer_033,22,Jaipur,Savings,Retail,165788.33,2022-03-01
+TXN000472,CUST0063,2025-04-09 11:39:44,Deposit,14892.06,UPI,Other,Successful,Pune,Customer_063,71,Jaipur,Salary,Premium,153890.25,2025-01-18
+TXN000473,CUST0022,2025-04-18 22:55:11,Online Purchase,26706.97,ATM,Utility Provider,Pending,Pune,Customer_022,50,Kolkata,Savings,Retail,215622.97,2017-09-18
+TXN000474,CUST0027,2025-11-28 02:37:32,Online Purchase,41454.56,ATM,Rent Payment,Successful,Kolkata,Customer_027,28,Kolkata,Savings,Business,219273.6,2018-12-14
+TXN000475,CUST0092,2025-01-28 06:28:49,Transfer,1990.53,Mobile App,Utility Provider,Failed,Pune,Customer_092,42,Delhi,Salary,Business,76985.09,2022-02-22
+TXN000476,CUST0074,2025-07-18 16:25:29,Withdrawal,45558.23,Internet Banking,Branch Cash,Pending,Chennai,Customer_074,75,Mumbai,Current,Retail,171311.51,2023-06-24
+TXN000477,CUST0003,2025-01-04 23:21:12,Bill Payment,33697.61,UPI,Other,Successful,Lucknow,Customer_003,55,Ahmedabad,Savings,Retail,25689.57,2018-08-10
+TXN000478,CUST0006,2025-09-15 03:51:51,ATM Withdrawal,42427.74,Mobile App,Branch Cash,Successful,Lucknow,Customer_006,69,Mumbai,Savings,Business,107097.06,2019-02-12
+TXN000479,CUST0012,2025-07-15 14:23:08,Transfer,38287.18,Branch,Salary Credit,Pending,Delhi,Customer_012,42,Hyderabad,Current,Business,208942.33,2017-10-28
+TXN000480,CUST0069,2025-10-07 10:44:23,Withdrawal,6905.43,ATM,Branch Cash,Successful,Chennai,Customer_069,71,Hyderabad,Savings,Retail,85055.24,2017-06-19
+TXN000481,CUST0002,2025-03-05 01:31:15,Online Purchase,43750.87,Branch,Online Marketplace,Failed,Lucknow,Customer_002,26,Pune,Salary,Business,223314.44,2016-12-22
+TXN000482,CUST0051,2025-06-06 07:38:52,Online Purchase,27421.52,Mobile App,Utility Provider,Successful,Ahmedabad,Customer_051,68,Jaipur,Salary,Business,122951.17,2018-02-16
+TXN000483,CUST0083,2025-04-24 22:27:36,Online Purchase,7208.51,Mobile App,Online Marketplace,Successful,Pune,Customer_083,39,Mumbai,Savings,Premium,46695.53,2018-12-23
+TXN000484,CUST0024,2025-10-09 16:47:38,ATM Withdrawal,40003.04,UPI,ATM Cash,Successful,Hyderabad,Customer_024,42,Lucknow,Current,Business,64724.99,2022-03-16
+TXN000485,CUST0086,2025-10-25 17:44:17,Deposit,12609.31,Mobile App,Salary Credit,Successful,Delhi,Customer_086,30,Hyderabad,Savings,Business,110424.24,2021-10-30
+TXN000486,CUST0086,2025-11-14 02:32:29,ATM Withdrawal,11803.19,ATM,Branch Cash,Successful,Kolkata,Customer_086,30,Hyderabad,Savings,Business,110424.24,2021-10-30
+TXN000487,CUST0058,2025-12-22 21:16:08,Transfer,30855.49,ATM,Restaurant,Failed,Lucknow,Customer_058,38,Hyderabad,Savings,Business,179757.47,2018-09-04
+TXN000488,CUST0047,2025-01-03 11:24:13,Transfer,47937.08,ATM,Online Marketplace,Successful,Ahmedabad,Customer_047,46,Jaipur,Savings,Retail,163905.86,2022-01-23
+TXN000489,CUST0036,2025-09-03 16:51:06,Transfer,6801.86,Internet Banking,Electronics Store,Successful,Hyderabad,Customer_036,59,Chennai,Current,Business,114242.82,2018-10-12
+TXN000490,CUST0063,2025-05-24 05:05:50,Online Purchase,5530.75,UPI,Utility Provider,Successful,Hyderabad,Customer_063,71,Jaipur,Salary,Premium,153890.25,2025-01-18
+TXN000491,CUST0094,2025-01-10 18:27:56,ATM Withdrawal,3915.47,Branch,ATM Cash,Failed,Lucknow,Customer_094,55,Lucknow,Salary,Premium,117584.58,2020-12-16
+TXN000492,CUST0052,2025-10-10 09:29:19,Online Purchase,10716.76,UPI,Grocery Store,Failed,Kolkata,Customer_052,36,Bengaluru,Savings,Business,184594.95,2016-09-06
+TXN000493,CUST0084,2025-10-29 10:35:41,Withdrawal,18354.35,ATM,ATM Cash,Pending,Jaipur,Customer_084,20,Pune,Salary,Premium,88057.56,2024-10-26
+TXN000494,CUST0066,2025-01-06 08:41:50,Deposit,19899.58,UPI,Other,Successful,Jaipur,Customer_066,65,Jaipur,Savings,Premium,72234.68,2018-05-12
+TXN000495,CUST0018,2025-09-05 13:03:48,Bill Payment,8045.2,Branch,Online Marketplace,Successful,Kolkata,Customer_018,35,Pune,Savings,Business,219400.99,2019-07-12
+TXN000496,CUST0030,2025-01-22 07:31:42,Deposit,13291.42,UPI,Salary Credit,Successful,Ahmedabad,Customer_030,28,Jaipur,Salary,Retail,150738.78,2021-06-24
+TXN000497,CUST0061,2025-11-29 11:47:56,Bill Payment,44089.44,Branch,Grocery Store,Failed,Hyderabad,Customer_061,24,Pune,Salary,Retail,127706.46,2017-06-26
+TXN000498,CUST0095,2025-07-12 23:47:58,Transfer,28973.71,Internet Banking,Online Marketplace,Successful,Lucknow,Customer_095,61,Bengaluru,Salary,Premium,198949.51,2024-12-04
+TXN000499,CUST0084,2025-04-25 18:48:01,Deposit,25881.48,Internet Banking,Cash Deposit,Successful,Chennai,Customer_084,20,Pune,Salary,Premium,88057.56,2024-10-26
+TXN000500,CUST0063,2025-09-14 05:03:34,Bill Payment,44369.88,Internet Banking,Grocery Store,Successful,Bengaluru,Customer_063,71,Jaipur,Salary,Premium,153890.25,2025-01-18
+TXN000501,CUST0010,2025-03-18 06:48:18,Online Purchase,32209.5,ATM,Fuel Station,Successful,Lucknow,Customer_010,71,Lucknow,Current,Business,50091.43,2016-10-11
+TXN000502,CUST0092,2025-06-19 04:07:35,Deposit,33089.37,Internet Banking,Cash Deposit,Pending,Kolkata,Customer_092,42,Delhi,Salary,Business,76985.09,2022-02-22
+TXN000503,CUST0027,2025-01-12 08:52:18,Online Purchase,8146.19,Branch,Rent Payment,Successful,Lucknow,Customer_027,28,Kolkata,Savings,Business,219273.6,2018-12-14
+TXN000504,CUST0076,2025-01-21 20:50:08,Withdrawal,6822.73,ATM,Other,Successful,Delhi,Customer_076,27,Bengaluru,Savings,Retail,220650.51,2016-04-11
+TXN000505,CUST0034,2025-11-03 20:31:12,Withdrawal,25880.37,Branch,Branch Cash,Successful,Pune,Customer_034,28,Hyderabad,Salary,Business,107226.64,2018-05-17
+TXN000506,CUST0028,2025-09-04 06:12:36,Bill Payment,30365.64,ATM,Salary Credit,Pending,Lucknow,Customer_028,50,Delhi,Salary,Retail,217953.35,2019-05-07
+TXN000507,CUST0019,2025-11-16 18:35:52,Online Purchase,41040.61,Mobile App,Online Marketplace,Successful,Chennai,Customer_019,31,Kolkata,Current,Business,116065.83,2018-12-20
+TXN000508,CUST0059,2025-07-13 14:02:03,Online Purchase,29570.74,ATM,Fuel Station,Successful,Mumbai,Customer_059,34,Ahmedabad,Savings,Business,162261.45,2021-02-15
+TXN000509,CUST0026,2025-12-17 15:17:03,Online Purchase,42993.63,ATM,Other,Failed,Pune,Customer_026,66,Hyderabad,Salary,Premium,30109.16,2020-11-15
+TXN000510,CUST0023,2025-09-30 18:19:32,Bill Payment,45090.25,Branch,Grocery Store,Successful,Kolkata,Customer_023,58,Delhi,Salary,Premium,150111.24,2020-04-25
+TXN000511,CUST0085,2025-01-01 23:38:16,Withdrawal,45109.04,Internet Banking,Other,Failed,Ahmedabad,Customer_085,38,Ahmedabad,Salary,Business,31122.33,2022-06-19
+TXN000512,CUST0048,2025-04-28 17:33:12,Deposit,34912.38,Internet Banking,Cash Deposit,Successful,Lucknow,Customer_048,71,Mumbai,Savings,Retail,43662.0,2021-06-12
+TXN000513,CUST0095,2025-03-10 09:16:00,ATM Withdrawal,28848.43,Internet Banking,Branch Cash,Successful,Pune,Customer_095,61,Bengaluru,Salary,Premium,198949.51,2024-12-04
+TXN000514,CUST0037,2025-05-12 06:52:55,Online Purchase,43850.64,Branch,Rent Payment,Successful,Lucknow,Customer_037,32,Pune,Current,Retail,148106.41,2018-07-31
+TXN000515,CUST0067,2025-12-02 07:28:44,Deposit,26036.12,Mobile App,Cash Deposit,Pending,Chennai,Customer_067,63,Chennai,Savings,Business,159473.89,2018-12-17
+TXN000516,CUST0014,2025-05-10 09:30:49,Withdrawal,21360.97,UPI,Other,Pending,Lucknow,Customer_014,59,Pune,Salary,Business,44856.82,2024-03-05
+TXN000517,CUST0047,2025-04-15 15:02:42,Online Purchase,13850.47,UPI,Rent Payment,Failed,Kolkata,Customer_047,46,Jaipur,Savings,Retail,163905.86,2022-01-23
+TXN000518,CUST0023,2025-05-10 11:09:53,Transfer,27998.78,UPI,Salary Credit,Successful,Ahmedabad,Customer_023,58,Delhi,Salary,Premium,150111.24,2020-04-25
+TXN000519,CUST0095,2025-03-02 08:21:56,Withdrawal,42764.45,Internet Banking,Other,Successful,Pune,Customer_095,61,Bengaluru,Salary,Premium,198949.51,2024-12-04
+TXN000520,CUST0028,2025-10-09 22:21:21,Online Purchase,20087.99,Branch,Electronics Store,Successful,Ahmedabad,Customer_028,50,Delhi,Salary,Retail,217953.35,2019-05-07
+TXN000521,CUST0082,2025-08-30 21:51:15,Deposit,40238.03,Internet Banking,Salary Credit,Successful,Pune,Customer_082,40,Jaipur,Current,Business,245334.55,2022-01-05
+TXN000522,CUST0034,2025-01-20 13:59:34,Withdrawal,18604.67,Internet Banking,Other,Failed,Jaipur,Customer_034,28,Hyderabad,Salary,Business,107226.64,2018-05-17
+TXN000523,CUST0037,2025-03-31 23:18:44,ATM Withdrawal,48180.14,Internet Banking,ATM Cash,Pending,Mumbai,Customer_037,32,Pune,Current,Retail,148106.41,2018-07-31
+TXN000524,CUST0026,2025-05-27 07:05:25,ATM Withdrawal,46544.85,Branch,Other,Failed,Jaipur,Customer_026,66,Hyderabad,Salary,Premium,30109.16,2020-11-15
+TXN000525,CUST0067,2025-12-12 01:18:46,ATM Withdrawal,11660.38,Mobile App,ATM Cash,Successful,Mumbai,Customer_067,63,Chennai,Savings,Business,159473.89,2018-12-17
+TXN000526,CUST0021,2025-06-30 14:23:12,Deposit,49841.18,Internet Banking,Cash Deposit,Failed,Bengaluru,Customer_021,55,Ahmedabad,Salary,Premium,92094.12,2017-07-20
+TXN000527,CUST0067,2025-02-16 20:00:36,Deposit,36872.58,Mobile App,Salary Credit,Failed,Lucknow,Customer_067,63,Chennai,Savings,Business,159473.89,2018-12-17
+TXN000528,CUST0045,2025-04-26 22:04:37,Transfer,48168.05,ATM,Restaurant,Pending,Ahmedabad,Customer_045,33,Bengaluru,Savings,Business,113531.85,2020-09-24
+TXN000529,CUST0074,2025-09-17 03:52:34,Deposit,13129.26,UPI,Cash Deposit,Successful,Jaipur,Customer_074,75,Mumbai,Current,Retail,171311.51,2023-06-24
+TXN000530,CUST0038,2025-05-12 19:35:04,Transfer,47356.07,UPI,Other,Successful,Kolkata,Customer_038,55,Bengaluru,Savings,Retail,177690.63,2016-08-29
+TXN000531,CUST0049,2025-06-23 16:42:22,Online Purchase,24233.13,Internet Banking,Fuel Station,Failed,Mumbai,Customer_049,48,Bengaluru,Current,Retail,43247.69,2016-01-09
+TXN000532,CUST0062,2025-11-21 08:01:25,Deposit,12965.21,ATM,Cash Deposit,Successful,Ahmedabad,Customer_062,40,Pune,Savings,Premium,73034.38,2020-11-29
+TXN000533,CUST0046,2025-05-08 10:27:35,Online Purchase,26829.03,Branch,Restaurant,Pending,Chennai,Customer_046,29,Hyderabad,Current,Retail,218935.27,2016-11-04
+TXN000534,CUST0010,2025-06-10 12:52:18,Online Purchase,46576.67,ATM,Salary Credit,Failed,Hyderabad,Customer_010,71,Lucknow,Current,Business,50091.43,2016-10-11
+TXN000535,CUST0024,2025-09-13 07:16:10,ATM Withdrawal,34187.05,ATM,ATM Cash,Successful,Hyderabad,Customer_024,42,Lucknow,Current,Business,64724.99,2022-03-16
+TXN000536,CUST0027,2025-11-13 12:57:45,Withdrawal,10218.05,ATM,ATM Cash,Successful,Pune,Customer_027,28,Kolkata,Savings,Business,219273.6,2018-12-14
+TXN000537,CUST0011,2025-11-11 00:14:28,ATM Withdrawal,47793.41,UPI,Branch Cash,Successful,Kolkata,Customer_011,20,Bengaluru,Current,Retail,214191.14,2017-02-17
+TXN000538,CUST0048,2025-09-09 06:39:29,Online Purchase,15839.3,UPI,Restaurant,Successful,Ahmedabad,Customer_048,71,Mumbai,Savings,Retail,43662.0,2021-06-12
+TXN000539,CUST0029,2025-08-05 17:24:54,Online Purchase,6499.47,UPI,Other,Successful,Jaipur,Customer_029,71,Jaipur,Salary,Retail,40327.72,2024-07-20
+TXN000540,CUST0045,2025-08-23 04:22:56,Bill Payment,43033.97,UPI,Online Marketplace,Pending,Chennai,Customer_045,33,Bengaluru,Savings,Business,113531.85,2020-09-24
+TXN000541,CUST0089,2025-07-14 21:09:13,Deposit,689.82,Branch,Salary Credit,Successful,Chennai,Customer_089,39,Lucknow,Current,Business,212383.78,2024-01-27
+TXN000542,CUST0079,2025-05-02 09:48:31,Transfer,9438.91,Internet Banking,Restaurant,Failed,Chennai,Customer_079,72,Kolkata,Savings,Retail,204605.18,2021-02-28
+TXN000543,CUST0047,2025-08-03 13:33:19,Withdrawal,24988.62,Mobile App,ATM Cash,Pending,Hyderabad,Customer_047,46,Jaipur,Savings,Retail,163905.86,2022-01-23
+TXN000544,CUST0058,2025-12-18 08:19:18,Withdrawal,28613.34,Branch,Other,Successful,Bengaluru,Customer_058,38,Hyderabad,Savings,Business,179757.47,2018-09-04
+TXN000545,CUST0072,2025-03-16 05:26:41,Bill Payment,42829.81,Internet Banking,Fuel Station,Successful,Delhi,Customer_072,75,Delhi,Salary,Retail,209062.27,2022-07-13
+TXN000546,CUST0054,2025-10-01 11:29:43,Bill Payment,6810.14,Internet Banking,Other,Successful,Hyderabad,Customer_054,72,Jaipur,Savings,Retail,240292.78,2016-11-24
+TXN000547,CUST0072,2025-12-20 05:56:49,Online Purchase,2480.69,Branch,Utility Provider,Successful,Hyderabad,Customer_072,75,Delhi,Salary,Retail,209062.27,2022-07-13
+TXN000548,CUST0061,2025-06-21 09:27:28,ATM Withdrawal,4905.46,Mobile App,Other,Successful,Jaipur,Customer_061,24,Pune,Salary,Retail,127706.46,2017-06-26
+TXN000549,CUST0072,2025-03-04 12:46:58,Transfer,17272.6,UPI,Rent Payment,Successful,Lucknow,Customer_072,75,Delhi,Salary,Retail,209062.27,2022-07-13
+TXN000550,CUST0074,2025-05-26 12:55:44,ATM Withdrawal,32491.63,Mobile App,ATM Cash,Failed,Kolkata,Customer_074,75,Mumbai,Current,Retail,171311.51,2023-06-24
+TXN000551,CUST0100,2025-07-15 22:20:34,ATM Withdrawal,22401.81,Mobile App,ATM Cash,Pending,Delhi,Customer_100,54,Bengaluru,Salary,Business,97534.67,2020-06-24
+TXN000552,CUST0022,2025-08-04 22:59:02,ATM Withdrawal,40405.09,UPI,Branch Cash,Failed,Ahmedabad,Customer_022,50,Kolkata,Savings,Retail,215622.97,2017-09-18
+TXN000553,CUST0010,2025-06-10 11:32:13,Deposit,8183.77,Mobile App,Salary Credit,Successful,Lucknow,Customer_010,71,Lucknow,Current,Business,50091.43,2016-10-11
+TXN000554,CUST0083,2025-07-05 21:22:08,Bill Payment,13635.28,UPI,Salary Credit,Pending,Ahmedabad,Customer_083,39,Mumbai,Savings,Premium,46695.53,2018-12-23
+TXN000555,CUST0022,2025-05-01 09:09:43,Withdrawal,42725.17,Branch,ATM Cash,Successful,Delhi,Customer_022,50,Kolkata,Savings,Retail,215622.97,2017-09-18
+TXN000556,CUST0051,2025-10-08 01:57:35,Deposit,4868.13,Branch,Cash Deposit,Pending,Jaipur,Customer_051,68,Jaipur,Salary,Business,122951.17,2018-02-16
+TXN000557,CUST0098,2025-03-21 03:04:10,Deposit,5286.03,Internet Banking,Other,Successful,Bengaluru,Customer_098,33,Hyderabad,Savings,Retail,38970.11,2016-07-08
+TXN000558,CUST0032,2025-03-06 04:46:46,ATM Withdrawal,14280.35,UPI,Other,Successful,Mumbai,Customer_032,74,Lucknow,Savings,Retail,183647.13,2025-02-24
+TXN000559,CUST0005,2025-09-01 17:00:35,ATM Withdrawal,17906.38,UPI,Branch Cash,Successful,Jaipur,Customer_005,62,Jaipur,Current,Retail,113679.24,2019-02-13
+TXN000560,CUST0057,2025-10-04 06:26:44,Withdrawal,48480.16,UPI,Other,Failed,Kolkata,Customer_057,57,Pune,Current,Business,146958.89,2021-11-11
+TXN000561,CUST0081,2025-08-11 19:03:30,ATM Withdrawal,31828.97,UPI,Other,Successful,Chennai,Customer_081,43,Chennai,Current,Retail,241805.05,2019-02-17
+TXN000562,CUST0062,2025-08-15 11:12:32,Online Purchase,11433.71,Mobile App,Utility Provider,Pending,Hyderabad,Customer_062,40,Pune,Savings,Premium,73034.38,2020-11-29
+TXN000563,CUST0020,2025-03-11 12:31:13,Transfer,626.74,Mobile App,Other,Pending,Jaipur,Customer_020,26,Bengaluru,Salary,Business,135896.88,2024-05-17
+TXN000564,CUST0002,2025-06-03 00:19:57,ATM Withdrawal,46112.21,Internet Banking,Branch Cash,Successful,Lucknow,Customer_002,26,Pune,Salary,Business,223314.44,2016-12-22
+TXN000565,CUST0030,2025-07-30 20:24:32,Deposit,27455.79,Internet Banking,Salary Credit,Pending,Bengaluru,Customer_030,28,Jaipur,Salary,Retail,150738.78,2021-06-24
+TXN000566,CUST0021,2025-07-13 08:01:53,ATM Withdrawal,36882.18,Mobile App,Branch Cash,Successful,Ahmedabad,Customer_021,55,Ahmedabad,Salary,Premium,92094.12,2017-07-20
+TXN000567,CUST0081,2025-12-22 09:53:53,Withdrawal,25878.84,Mobile App,Other,Failed,Hyderabad,Customer_081,43,Chennai,Current,Retail,241805.05,2019-02-17
+TXN000568,CUST0053,2025-03-11 10:32:37,Withdrawal,42688.75,Branch,ATM Cash,Pending,Lucknow,Customer_053,65,Chennai,Savings,Retail,147083.95,2021-08-21
+TXN000569,CUST0058,2025-04-07 11:40:27,Transfer,35053.58,Branch,Salary Credit,Successful,Mumbai,Customer_058,38,Hyderabad,Savings,Business,179757.47,2018-09-04
+TXN000570,CUST0069,2025-05-25 09:48:03,Deposit,9378.29,ATM,Salary Credit,Pending,Mumbai,Customer_069,71,Hyderabad,Savings,Retail,85055.24,2017-06-19
+TXN000571,CUST0030,2025-04-22 12:26:55,Deposit,7619.12,Internet Banking,Cash Deposit,Successful,Kolkata,Customer_030,28,Jaipur,Salary,Retail,150738.78,2021-06-24
+TXN000572,CUST0048,2025-06-19 02:55:15,Bill Payment,34877.05,ATM,Grocery Store,Successful,Hyderabad,Customer_048,71,Mumbai,Savings,Retail,43662.0,2021-06-12
+TXN000573,CUST0100,2025-04-03 06:59:51,Bill Payment,3662.1,Mobile App,Salary Credit,Pending,Mumbai,Customer_100,54,Bengaluru,Salary,Business,97534.67,2020-06-24
+TXN000574,CUST0016,2025-05-07 01:13:12,ATM Withdrawal,12523.22,ATM,Branch Cash,Pending,Pune,Customer_016,62,Jaipur,Savings,Business,82759.98,2024-08-13
+TXN000575,CUST0067,2025-07-19 11:21:48,ATM Withdrawal,49107.58,Mobile App,Branch Cash,Successful,Mumbai,Customer_067,63,Chennai,Savings,Business,159473.89,2018-12-17
+TXN000576,CUST0096,2025-09-04 23:14:52,Online Purchase,26094.22,Mobile App,Restaurant,Successful,Chennai,Customer_096,65,Delhi,Salary,Retail,72737.14,2023-06-12
+TXN000577,CUST0007,2025-05-01 23:02:36,ATM Withdrawal,10967.63,Internet Banking,ATM Cash,Successful,Mumbai,Customer_007,27,Bengaluru,Current,Retail,25454.6,2017-01-31
+TXN000578,CUST0022,2025-05-05 00:19:30,Transfer,29276.37,Branch,Rent Payment,Failed,Kolkata,Customer_022,50,Kolkata,Savings,Retail,215622.97,2017-09-18
+TXN000579,CUST0089,2025-05-08 05:44:29,Online Purchase,7834.1,Internet Banking,Utility Provider,Successful,Lucknow,Customer_089,39,Lucknow,Current,Business,212383.78,2024-01-27
+TXN000580,CUST0044,2025-11-27 05:36:14,ATM Withdrawal,3096.61,UPI,Branch Cash,Successful,Delhi,Customer_044,21,Ahmedabad,Salary,Premium,200646.65,2017-03-23
+TXN000581,CUST0063,2025-11-27 12:38:43,Withdrawal,15905.3,Internet Banking,Other,Successful,Mumbai,Customer_063,71,Jaipur,Salary,Premium,153890.25,2025-01-18
+TXN000582,CUST0089,2025-05-09 01:26:15,Bill Payment,17972.56,Internet Banking,Online Marketplace,Pending,Jaipur,Customer_089,39,Lucknow,Current,Business,212383.78,2024-01-27
+TXN000583,CUST0038,2025-10-18 06:47:41,Online Purchase,34882.18,UPI,Fuel Station,Successful,Chennai,Customer_038,55,Bengaluru,Savings,Retail,177690.63,2016-08-29
+TXN000584,CUST0094,2025-03-24 02:30:27,Bill Payment,13838.69,UPI,Other,Successful,Kolkata,Customer_094,55,Lucknow,Salary,Premium,117584.58,2020-12-16
+TXN000585,CUST0038,2025-01-01 23:13:47,Transfer,27126.14,UPI,Salary Credit,Pending,Delhi,Customer_038,55,Bengaluru,Savings,Retail,177690.63,2016-08-29
+TXN000586,CUST0003,2025-06-14 02:18:22,Online Purchase,42855.78,UPI,Fuel Station,Pending,Bengaluru,Customer_003,55,Ahmedabad,Savings,Retail,25689.57,2018-08-10
+TXN000587,CUST0068,2025-03-20 22:19:12,ATM Withdrawal,24927.7,Mobile App,Other,Successful,Ahmedabad,Customer_068,50,Kolkata,Current,Retail,25343.87,2020-09-30
+TXN000588,CUST0083,2025-12-04 02:25:39,Transfer,5612.16,Branch,Other,Successful,Delhi,Customer_083,39,Mumbai,Savings,Premium,46695.53,2018-12-23
+TXN000589,CUST0005,2025-02-20 01:09:30,Withdrawal,5442.05,UPI,ATM Cash,Pending,Kolkata,Customer_005,62,Jaipur,Current,Retail,113679.24,2019-02-13
+TXN000590,CUST0068,2025-01-26 13:20:18,Online Purchase,35095.57,ATM,Restaurant,Failed,Pune,Customer_068,50,Kolkata,Current,Retail,25343.87,2020-09-30
+TXN000591,CUST0002,2025-08-28 23:15:44,Withdrawal,32821.89,Branch,ATM Cash,Successful,Jaipur,Customer_002,26,Pune,Salary,Business,223314.44,2016-12-22
+TXN000592,CUST0096,2025-11-12 09:40:40,Bill Payment,41119.12,UPI,Grocery Store,Successful,Pune,Customer_096,65,Delhi,Salary,Retail,72737.14,2023-06-12
+TXN000593,CUST0039,2025-02-19 03:41:07,Deposit,47235.71,ATM,Other,Failed,Ahmedabad,Customer_039,32,Pune,Savings,Premium,20037.19,2018-09-01
+TXN000594,CUST0025,2025-10-19 22:46:02,Withdrawal,26356.98,ATM,ATM Cash,Failed,Jaipur,Customer_025,73,Mumbai,Salary,Business,30851.56,2022-01-08
+TXN000595,CUST0054,2025-10-23 13:01:58,ATM Withdrawal,5365.16,Internet Banking,Other,Pending,Pune,Customer_054,72,Jaipur,Savings,Retail,240292.78,2016-11-24
+TXN000596,CUST0022,2025-06-22 23:56:24,Withdrawal,27543.28,ATM,Other,Failed,Lucknow,Customer_022,50,Kolkata,Savings,Retail,215622.97,2017-09-18
+TXN000597,CUST0057,2025-06-16 13:32:02,Transfer,45134.0,Internet Banking,Other,Pending,Chennai,Customer_057,57,Pune,Current,Business,146958.89,2021-11-11
+TXN000598,CUST0078,2025-07-12 20:02:00,Withdrawal,28200.92,Mobile App,ATM Cash,Successful,Kolkata,Customer_078,33,Hyderabad,Savings,Business,29253.67,2016-06-07
+TXN000599,CUST0058,2025-05-26 21:41:27,Bill Payment,109.76,Branch,Grocery Store,Failed,Delhi,Customer_058,38,Hyderabad,Savings,Business,179757.47,2018-09-04
+TXN000600,CUST0039,2025-04-20 11:27:55,Deposit,15086.66,Branch,Salary Credit,Successful,Jaipur,Customer_039,32,Pune,Savings,Premium,20037.19,2018-09-01
+TXN000601,CUST0066,2025-02-18 01:22:26,Online Purchase,28576.34,Internet Banking,Online Marketplace,Successful,Delhi,Customer_066,65,Jaipur,Savings,Premium,72234.68,2018-05-12
+TXN000602,CUST0018,2025-04-30 09:19:46,Transfer,18417.44,Mobile App,Fuel Station,Successful,Lucknow,Customer_018,35,Pune,Savings,Business,219400.99,2019-07-12
+TXN000603,CUST0052,2025-06-16 17:34:06,Online Purchase,45902.3,ATM,Utility Provider,Pending,Lucknow,Customer_052,36,Bengaluru,Savings,Business,184594.95,2016-09-06
+TXN000604,CUST0013,2025-10-23 13:53:30,Online Purchase,32148.51,Branch,Grocery Store,Successful,Chennai,Customer_013,41,Chennai,Savings,Business,68577.01,2023-08-31
+TXN000605,CUST0045,2025-04-27 23:46:01,Bill Payment,20884.43,UPI,Utility Provider,Successful,Ahmedabad,Customer_045,33,Bengaluru,Savings,Business,113531.85,2020-09-24
+TXN000606,CUST0007,2025-10-04 20:34:04,Transfer,26266.73,ATM,Electronics Store,Successful,Jaipur,Customer_007,27,Bengaluru,Current,Retail,25454.6,2017-01-31
+TXN000607,CUST0090,2025-07-21 16:13:27,Withdrawal,7744.55,UPI,Other,Failed,Jaipur,Customer_090,75,Hyderabad,Salary,Premium,167555.99,2019-08-29
+TXN000608,CUST0012,2025-03-17 04:48:46,Withdrawal,21653.59,Mobile App,Branch Cash,Successful,Kolkata,Customer_012,42,Hyderabad,Current,Business,208942.33,2017-10-28
+TXN000609,CUST0074,2025-05-15 03:05:51,ATM Withdrawal,2560.62,Internet Banking,Branch Cash,Failed,Ahmedabad,Customer_074,75,Mumbai,Current,Retail,171311.51,2023-06-24
+TXN000610,CUST0100,2025-09-04 20:21:48,ATM Withdrawal,6605.72,ATM,ATM Cash,Pending,Ahmedabad,Customer_100,54,Bengaluru,Salary,Business,97534.67,2020-06-24
+TXN000611,CUST0084,2025-05-07 08:49:20,Online Purchase,9885.36,Branch,Other,Successful,Ahmedabad,Customer_084,20,Pune,Salary,Premium,88057.56,2024-10-26
+TXN000612,CUST0042,2025-02-27 15:03:29,ATM Withdrawal,46214.49,Internet Banking,ATM Cash,Successful,Chennai,Customer_042,24,Pune,Salary,Premium,90188.65,2020-08-10
+TXN000613,CUST0025,2025-06-06 06:09:44,Transfer,17291.79,Mobile App,Grocery Store,Failed,Kolkata,Customer_025,73,Mumbai,Salary,Business,30851.56,2022-01-08
+TXN000614,CUST0080,2025-04-13 13:36:37,Withdrawal,22079.12,ATM,ATM Cash,Successful,Pune,Customer_080,40,Hyderabad,Savings,Retail,8356.95,2018-03-02
+TXN000615,CUST0095,2025-03-17 10:28:27,Deposit,12228.11,Branch,Other,Successful,Pune,Customer_095,61,Bengaluru,Salary,Premium,198949.51,2024-12-04
+TXN000616,CUST0040,2025-04-18 19:35:17,Bill Payment,23612.4,ATM,Electronics Store,Successful,Jaipur,Customer_040,35,Kolkata,Savings,Business,35247.18,2022-05-27
+TXN000617,CUST0067,2025-12-22 00:40:10,Transfer,27485.12,Internet Banking,Online Marketplace,Failed,Jaipur,Customer_067,63,Chennai,Savings,Business,159473.89,2018-12-17
+TXN000618,CUST0006,2025-04-13 22:29:57,Transfer,8598.95,Mobile App,Restaurant,Successful,Kolkata,Customer_006,69,Mumbai,Savings,Business,107097.06,2019-02-12
+TXN000619,CUST0084,2025-05-19 13:06:54,Deposit,3423.23,Branch,Other,Successful,Hyderabad,Customer_084,20,Pune,Salary,Premium,88057.56,2024-10-26
+TXN000620,CUST0084,2025-09-18 03:37:35,Bill Payment,11635.31,Mobile App,Rent Payment,Pending,Lucknow,Customer_084,20,Pune,Salary,Premium,88057.56,2024-10-26
+TXN000621,CUST0069,2025-08-23 20:24:50,Deposit,9402.23,Branch,Other,Successful,Bengaluru,Customer_069,71,Hyderabad,Savings,Retail,85055.24,2017-06-19
+TXN000622,CUST0068,2025-03-22 00:40:08,Transfer,16745.12,Mobile App,Rent Payment,Successful,Chennai,Customer_068,50,Kolkata,Current,Retail,25343.87,2020-09-30
+TXN000623,CUST0081,2025-05-22 02:15:27,Transfer,11886.62,Mobile App,Other,Pending,Mumbai,Customer_081,43,Chennai,Current,Retail,241805.05,2019-02-17
+TXN000624,CUST0072,2025-07-21 23:55:05,Transfer,11356.58,ATM,Electronics Store,Successful,Ahmedabad,Customer_072,75,Delhi,Salary,Retail,209062.27,2022-07-13
+TXN000625,CUST0067,2025-12-18 08:16:49,ATM Withdrawal,30661.17,Internet Banking,Other,Successful,Lucknow,Customer_067,63,Chennai,Savings,Business,159473.89,2018-12-17
+TXN000626,CUST0020,2025-08-18 19:44:31,Bill Payment,48529.8,ATM,Electronics Store,Successful,Delhi,Customer_020,26,Bengaluru,Salary,Business,135896.88,2024-05-17
+TXN000627,CUST0075,2025-03-12 11:15:01,Online Purchase,34234.03,UPI,Fuel Station,Successful,Ahmedabad,Customer_075,24,Chennai,Salary,Premium,243524.66,2024-05-27
+TXN000628,CUST0099,2025-03-22 11:33:34,Withdrawal,32845.96,Branch,Other,Failed,Jaipur,Customer_099,33,Kolkata,Salary,Retail,115215.5,2023-01-23
+TXN000629,CUST0093,2025-01-16 11:36:11,Deposit,9288.35,Internet Banking,Salary Credit,Pending,Hyderabad,Customer_093,71,Mumbai,Current,Premium,54520.21,2024-10-23
+TXN000630,CUST0057,2025-05-21 05:31:57,ATM Withdrawal,46695.05,ATM,Other,Successful,Delhi,Customer_057,57,Pune,Current,Business,146958.89,2021-11-11
+TXN000631,CUST0024,2025-11-12 09:42:58,Deposit,38146.13,UPI,Other,Failed,Lucknow,Customer_024,42,Lucknow,Current,Business,64724.99,2022-03-16
+TXN000632,CUST0030,2025-07-03 02:53:37,Online Purchase,11685.91,Internet Banking,Grocery Store,Successful,Jaipur,Customer_030,28,Jaipur,Salary,Retail,150738.78,2021-06-24
+TXN000633,CUST0078,2025-04-05 14:06:25,Bill Payment,35629.75,Internet Banking,Electronics Store,Pending,Delhi,Customer_078,33,Hyderabad,Savings,Business,29253.67,2016-06-07
+TXN000634,CUST0021,2025-01-08 09:49:30,Withdrawal,11391.03,Internet Banking,Branch Cash,Successful,Bengaluru,Customer_021,55,Ahmedabad,Salary,Premium,92094.12,2017-07-20
+TXN000635,CUST0097,2025-11-12 17:50:17,Withdrawal,3400.2,Mobile App,Branch Cash,Pending,Bengaluru,Customer_097,58,Lucknow,Current,Retail,205059.81,2024-06-03
+TXN000636,CUST0055,2025-06-10 14:21:02,Bill Payment,38833.11,UPI,Rent Payment,Failed,Lucknow,Customer_055,72,Delhi,Savings,Business,19320.31,2018-08-21
+TXN000637,CUST0069,2025-09-24 03:58:48,Online Purchase,32105.55,Internet Banking,Grocery Store,Pending,Mumbai,Customer_069,71,Hyderabad,Savings,Retail,85055.24,2017-06-19
+TXN000638,CUST0032,2025-10-13 14:06:17,Online Purchase,26939.67,UPI,Grocery Store,Successful,Bengaluru,Customer_032,74,Lucknow,Savings,Retail,183647.13,2025-02-24
+TXN000639,CUST0038,2025-05-27 16:47:49,Bill Payment,19962.19,ATM,Restaurant,Pending,Hyderabad,Customer_038,55,Bengaluru,Savings,Retail,177690.63,2016-08-29
+TXN000640,CUST0079,2025-08-26 23:31:25,Deposit,34528.65,Internet Banking,Salary Credit,Successful,Jaipur,Customer_079,72,Kolkata,Savings,Retail,204605.18,2021-02-28
+TXN000641,CUST0015,2025-10-07 04:55:34,Withdrawal,38958.68,Internet Banking,Other,Pending,Chennai,Customer_015,33,Delhi,Current,Premium,69312.09,2023-03-06
+TXN000642,CUST0058,2025-12-31 07:21:07,Deposit,9026.04,Internet Banking,Other,Successful,Hyderabad,Customer_058,38,Hyderabad,Savings,Business,179757.47,2018-09-04
+TXN000643,CUST0042,2025-03-25 04:29:53,ATM Withdrawal,32463.96,Branch,Other,Successful,Kolkata,Customer_042,24,Pune,Salary,Premium,90188.65,2020-08-10
+TXN000644,CUST0082,2025-09-19 22:17:05,Transfer,4356.8,ATM,Rent Payment,Pending,Jaipur,Customer_082,40,Jaipur,Current,Business,245334.55,2022-01-05
+TXN000645,CUST0049,2025-10-17 05:27:52,Deposit,38436.19,ATM,Cash Deposit,Successful,Delhi,Customer_049,48,Bengaluru,Current,Retail,43247.69,2016-01-09
+TXN000646,CUST0099,2025-06-08 16:14:51,ATM Withdrawal,2660.39,Mobile App,Branch Cash,Successful,Pune,Customer_099,33,Kolkata,Salary,Retail,115215.5,2023-01-23
+TXN000647,CUST0017,2025-01-07 16:41:55,Withdrawal,276.29,Internet Banking,Branch Cash,Pending,Jaipur,Customer_017,67,Mumbai,Savings,Retail,201748.84,2020-07-01
+TXN000648,CUST0001,2025-04-22 21:26:23,Online Purchase,44146.88,Internet Banking,Fuel Station,Pending,Ahmedabad,Customer_001,58,Pune,Savings,Business,70569.76,2018-07-03
+TXN000649,CUST0057,2025-05-06 19:55:41,Deposit,30100.71,Mobile App,Salary Credit,Failed,Jaipur,Customer_057,57,Pune,Current,Business,146958.89,2021-11-11
+TXN000650,CUST0027,2025-12-01 12:42:26,Deposit,9323.52,Branch,Salary Credit,Successful,Mumbai,Customer_027,28,Kolkata,Savings,Business,219273.6,2018-12-14
+TXN000651,CUST0086,2025-06-19 03:11:35,Online Purchase,41916.92,Branch,Restaurant,Successful,Ahmedabad,Customer_086,30,Hyderabad,Savings,Business,110424.24,2021-10-30
+TXN000652,CUST0023,2025-12-05 21:39:43,Withdrawal,33637.32,UPI,Other,Failed,Delhi,Customer_023,58,Delhi,Salary,Premium,150111.24,2020-04-25
+TXN000653,CUST0059,2025-02-17 10:53:49,ATM Withdrawal,28990.42,Mobile App,ATM Cash,Successful,Ahmedabad,Customer_059,34,Ahmedabad,Savings,Business,162261.45,2021-02-15
+TXN000654,CUST0009,2025-05-30 17:08:30,Bill Payment,42181.15,ATM,Utility Provider,Successful,Hyderabad,Customer_009,47,Jaipur,Savings,Premium,22003.05,2019-04-15
+TXN000655,CUST0043,2025-12-23 07:36:40,Online Purchase,20746.52,UPI,Fuel Station,Successful,Pune,Customer_043,47,Mumbai,Salary,Business,246080.89,2017-02-07
+TXN000656,CUST0074,2025-02-14 17:36:34,ATM Withdrawal,48969.56,UPI,Other,Successful,Ahmedabad,Customer_074,75,Mumbai,Current,Retail,171311.51,2023-06-24
+TXN000657,CUST0078,2025-03-08 22:21:56,Transfer,13057.04,UPI,Electronics Store,Pending,Jaipur,Customer_078,33,Hyderabad,Savings,Business,29253.67,2016-06-07
+TXN000658,CUST0094,2025-11-09 08:28:23,ATM Withdrawal,24937.28,Mobile App,ATM Cash,Successful,Mumbai,Customer_094,55,Lucknow,Salary,Premium,117584.58,2020-12-16
+TXN000659,CUST0016,2025-04-17 22:24:09,Deposit,23297.79,Internet Banking,Salary Credit,Pending,Mumbai,Customer_016,62,Jaipur,Savings,Business,82759.98,2024-08-13
+TXN000660,CUST0043,2025-01-06 23:19:27,Transfer,28064.73,ATM,Fuel Station,Successful,Hyderabad,Customer_043,47,Mumbai,Salary,Business,246080.89,2017-02-07
+TXN000661,CUST0009,2025-06-15 00:13:23,Transfer,15084.17,Branch,Other,Successful,Chennai,Customer_009,47,Jaipur,Savings,Premium,22003.05,2019-04-15
+TXN000662,CUST0051,2025-03-31 07:03:50,ATM Withdrawal,28489.18,Mobile App,ATM Cash,Successful,Kolkata,Customer_051,68,Jaipur,Salary,Business,122951.17,2018-02-16
+TXN000663,CUST0061,2025-03-21 22:50:08,Deposit,32318.05,Internet Banking,Cash Deposit,Failed,Chennai,Customer_061,24,Pune,Salary,Retail,127706.46,2017-06-26
+TXN000664,CUST0060,2025-09-24 10:53:55,Bill Payment,46396.72,UPI,Grocery Store,Successful,Jaipur,Customer_060,38,Pune,Savings,Premium,156236.92,2022-04-25
+TXN000665,CUST0069,2025-06-19 12:52:26,Deposit,10492.3,Branch,Other,Successful,Hyderabad,Customer_069,71,Hyderabad,Savings,Retail,85055.24,2017-06-19
+TXN000666,CUST0004,2025-03-26 20:47:19,Transfer,49182.58,UPI,Other,Pending,Delhi,Customer_004,50,Lucknow,Savings,Business,51712.32,2023-04-15
+TXN000667,CUST0077,2025-12-28 11:27:02,Deposit,43243.23,Branch,Cash Deposit,Successful,Ahmedabad,Customer_077,29,Chennai,Current,Business,216355.85,2025-02-02
+TXN000668,CUST0012,2025-08-20 11:01:06,Bill Payment,43864.73,ATM,Electronics Store,Failed,Hyderabad,Customer_012,42,Hyderabad,Current,Business,208942.33,2017-10-28
+TXN000669,CUST0023,2025-04-14 03:22:17,Deposit,18773.36,Internet Banking,Salary Credit,Failed,Mumbai,Customer_023,58,Delhi,Salary,Premium,150111.24,2020-04-25
+TXN000670,CUST0062,2025-09-05 19:03:52,Online Purchase,7788.48,Mobile App,Electronics Store,Successful,Delhi,Customer_062,40,Pune,Savings,Premium,73034.38,2020-11-29
+TXN000671,CUST0099,2025-12-13 04:49:55,Deposit,41124.71,ATM,Other,Successful,Kolkata,Customer_099,33,Kolkata,Salary,Retail,115215.5,2023-01-23
+TXN000672,CUST0050,2025-01-03 11:19:20,ATM Withdrawal,43254.03,Branch,ATM Cash,Failed,Pune,Customer_050,42,Hyderabad,Current,Premium,107194.35,2024-03-11
+TXN000673,CUST0043,2025-09-24 23:59:34,Bill Payment,44470.38,Mobile App,Utility Provider,Successful,Lucknow,Customer_043,47,Mumbai,Salary,Business,246080.89,2017-02-07
+TXN000674,CUST0098,2025-06-14 07:18:07,Transfer,31978.66,ATM,Fuel Station,Successful,Hyderabad,Customer_098,33,Hyderabad,Savings,Retail,38970.11,2016-07-08
+TXN000675,CUST0069,2025-05-20 05:26:11,Transfer,38662.08,ATM,Utility Provider,Successful,Pune,Customer_069,71,Hyderabad,Savings,Retail,85055.24,2017-06-19
+TXN000676,CUST0002,2025-04-16 19:45:10,Online Purchase,28025.33,Mobile App,Utility Provider,Failed,Chennai,Customer_002,26,Pune,Salary,Business,223314.44,2016-12-22
+TXN000677,CUST0035,2025-10-21 08:54:49,Withdrawal,47169.56,ATM,Branch Cash,Successful,Hyderabad,Customer_035,52,Bengaluru,Salary,Premium,101250.59,2023-07-14
+TXN000678,CUST0079,2025-03-08 01:03:20,Transfer,27074.8,Internet Banking,Grocery Store,Successful,Pune,Customer_079,72,Kolkata,Savings,Retail,204605.18,2021-02-28
+TXN000679,CUST0050,2025-04-02 21:42:14,Deposit,4397.37,UPI,Cash Deposit,Pending,Lucknow,Customer_050,42,Hyderabad,Current,Premium,107194.35,2024-03-11
+TXN000680,CUST0046,2025-12-10 19:25:24,Transfer,16683.37,Branch,Fuel Station,Pending,Lucknow,Customer_046,29,Hyderabad,Current,Retail,218935.27,2016-11-04
+TXN000681,CUST0017,2025-08-28 03:32:28,Deposit,40661.27,Internet Banking,Other,Successful,Kolkata,Customer_017,67,Mumbai,Savings,Retail,201748.84,2020-07-01
+TXN000682,CUST0061,2025-11-12 09:23:43,Withdrawal,47377.67,Mobile App,ATM Cash,Pending,Delhi,Customer_061,24,Pune,Salary,Retail,127706.46,2017-06-26
+TXN000683,CUST0090,2025-08-21 17:44:58,ATM Withdrawal,16583.37,Branch,Branch Cash,Successful,Kolkata,Customer_090,75,Hyderabad,Salary,Premium,167555.99,2019-08-29
+TXN000684,CUST0015,2025-05-25 12:41:33,Transfer,23984.74,UPI,Online Marketplace,Failed,Delhi,Customer_015,33,Delhi,Current,Premium,69312.09,2023-03-06
+TXN000685,CUST0066,2025-02-24 11:51:52,Deposit,20343.73,UPI,Other,Successful,Hyderabad,Customer_066,65,Jaipur,Savings,Premium,72234.68,2018-05-12
+TXN000686,CUST0069,2025-05-03 22:36:19,Bill Payment,20100.74,ATM,Rent Payment,Failed,Delhi,Customer_069,71,Hyderabad,Savings,Retail,85055.24,2017-06-19
+TXN000687,CUST0062,2025-12-22 21:30:59,Bill Payment,3396.39,Internet Banking,Fuel Station,Pending,Lucknow,Customer_062,40,Pune,Savings,Premium,73034.38,2020-11-29
+TXN000688,CUST0044,2025-12-06 02:50:09,Online Purchase,34737.24,UPI,Online Marketplace,Pending,Pune,Customer_044,21,Ahmedabad,Salary,Premium,200646.65,2017-03-23
+TXN000689,CUST0076,2025-02-19 16:12:35,Online Purchase,23199.13,ATM,Other,Successful,Ahmedabad,Customer_076,27,Bengaluru,Savings,Retail,220650.51,2016-04-11
+TXN000690,CUST0009,2025-06-17 17:59:48,Online Purchase,5526.36,Branch,Rent Payment,Successful,Bengaluru,Customer_009,47,Jaipur,Savings,Premium,22003.05,2019-04-15
+TXN000691,CUST0018,2025-03-17 05:25:58,Online Purchase,45172.47,Internet Banking,Grocery Store,Failed,Hyderabad,Customer_018,35,Pune,Savings,Business,219400.99,2019-07-12
+TXN000692,CUST0050,2025-04-16 11:31:37,Online Purchase,28938.78,Mobile App,Fuel Station,Failed,Hyderabad,Customer_050,42,Hyderabad,Current,Premium,107194.35,2024-03-11
+TXN000693,CUST0056,2025-02-15 21:12:59,ATM Withdrawal,49130.76,Branch,Branch Cash,Failed,Jaipur,Customer_056,43,Pune,Salary,Retail,145782.47,2016-06-11
+TXN000694,CUST0052,2025-07-09 19:59:03,Withdrawal,42640.01,Branch,ATM Cash,Successful,Jaipur,Customer_052,36,Bengaluru,Savings,Business,184594.95,2016-09-06
+TXN000695,CUST0046,2025-05-01 15:43:05,Deposit,43076.27,UPI,Salary Credit,Pending,Chennai,Customer_046,29,Hyderabad,Current,Retail,218935.27,2016-11-04
+TXN000696,CUST0092,2025-10-07 07:41:24,Bill Payment,20361.03,ATM,Rent Payment,Pending,Delhi,Customer_092,42,Delhi,Salary,Business,76985.09,2022-02-22
+TXN000697,CUST0025,2025-08-02 05:37:00,Online Purchase,19291.29,Mobile App,Electronics Store,Successful,Delhi,Customer_025,73,Mumbai,Salary,Business,30851.56,2022-01-08
+TXN000698,CUST0002,2025-09-07 23:57:15,Deposit,32454.62,Internet Banking,Salary Credit,Successful,Pune,Customer_002,26,Pune,Salary,Business,223314.44,2016-12-22
+TXN000699,CUST0018,2025-12-23 22:00:23,ATM Withdrawal,40316.49,Internet Banking,Branch Cash,Failed,Delhi,Customer_018,35,Pune,Savings,Business,219400.99,2019-07-12
+TXN000700,CUST0059,2025-07-16 12:56:10,Online Purchase,21263.82,ATM,Salary Credit,Successful,Ahmedabad,Customer_059,34,Ahmedabad,Savings,Business,162261.45,2021-02-15
+TXN000701,CUST0078,2025-05-02 18:16:02,Deposit,28939.13,Mobile App,Other,Pending,Jaipur,Customer_078,33,Hyderabad,Savings,Business,29253.67,2016-06-07
+TXN000702,CUST0074,2025-10-18 17:35:42,Transfer,1769.75,Mobile App,Grocery Store,Successful,Lucknow,Customer_074,75,Mumbai,Current,Retail,171311.51,2023-06-24
+TXN000703,CUST0062,2025-09-27 10:10:24,ATM Withdrawal,4095.15,Internet Banking,Other,Failed,Pune,Customer_062,40,Pune,Savings,Premium,73034.38,2020-11-29
+TXN000704,CUST0067,2025-11-19 02:50:34,Online Purchase,4513.47,UPI,Salary Credit,Failed,Hyderabad,Customer_067,63,Chennai,Savings,Business,159473.89,2018-12-17
+TXN000705,CUST0079,2025-01-06 17:04:15,Deposit,45188.91,Internet Banking,Other,Failed,Kolkata,Customer_079,72,Kolkata,Savings,Retail,204605.18,2021-02-28
+TXN000706,CUST0074,2025-05-31 10:31:47,ATM Withdrawal,16642.55,ATM,Branch Cash,Successful,Lucknow,Customer_074,75,Mumbai,Current,Retail,171311.51,2023-06-24
+TXN000707,CUST0096,2025-02-01 22:54:43,Transfer,36375.89,Internet Banking,Restaurant,Failed,Delhi,Customer_096,65,Delhi,Salary,Retail,72737.14,2023-06-12
+TXN000708,CUST0074,2025-11-16 00:59:38,Deposit,32850.36,Mobile App,Cash Deposit,Pending,Pune,Customer_074,75,Mumbai,Current,Retail,171311.51,2023-06-24
+TXN000709,CUST0017,2025-05-10 04:49:32,Online Purchase,3935.43,UPI,Restaurant,Successful,Hyderabad,Customer_017,67,Mumbai,Savings,Retail,201748.84,2020-07-01
+TXN000710,CUST0033,2025-03-31 21:32:44,Deposit,37097.32,ATM,Other,Pending,Chennai,Customer_033,22,Jaipur,Savings,Retail,165788.33,2022-03-01
+TXN000711,CUST0023,2025-09-06 06:34:59,Transfer,39148.13,UPI,Fuel Station,Successful,Chennai,Customer_023,58,Delhi,Salary,Premium,150111.24,2020-04-25
+TXN000712,CUST0011,2025-09-11 15:02:05,Withdrawal,29817.65,Internet Banking,ATM Cash,Successful,Kolkata,Customer_011,20,Bengaluru,Current,Retail,214191.14,2017-02-17
+TXN000713,CUST0093,2025-06-26 01:58:40,ATM Withdrawal,8447.43,Mobile App,Other,Successful,Mumbai,Customer_093,71,Mumbai,Current,Premium,54520.21,2024-10-23
+TXN000714,CUST0022,2025-09-01 19:23:18,Bill Payment,19997.37,ATM,Restaurant,Pending,Ahmedabad,Customer_022,50,Kolkata,Savings,Retail,215622.97,2017-09-18
+TXN000715,CUST0061,2025-01-07 10:30:52,Transfer,7342.98,Internet Banking,Rent Payment,Pending,Chennai,Customer_061,24,Pune,Salary,Retail,127706.46,2017-06-26
+TXN000716,CUST0068,2025-09-30 23:12:28,ATM Withdrawal,47797.95,Mobile App,ATM Cash,Pending,Lucknow,Customer_068,50,Kolkata,Current,Retail,25343.87,2020-09-30
+TXN000717,CUST0084,2025-02-20 09:17:48,Transfer,16814.87,UPI,Restaurant,Pending,Kolkata,Customer_084,20,Pune,Salary,Premium,88057.56,2024-10-26
+TXN000718,CUST0099,2025-12-11 21:26:05,ATM Withdrawal,37479.64,ATM,Other,Failed,Chennai,Customer_099,33,Kolkata,Salary,Retail,115215.5,2023-01-23
+TXN000719,CUST0087,2025-10-08 00:23:06,ATM Withdrawal,49661.42,Branch,Branch Cash,Successful,Mumbai,Customer_087,69,Jaipur,Salary,Business,235215.12,2024-04-06
+TXN000720,CUST0053,2025-08-17 12:47:53,Deposit,26310.69,ATM,Other,Successful,Hyderabad,Customer_053,65,Chennai,Savings,Retail,147083.95,2021-08-21
+TXN000721,CUST0025,2025-01-30 21:37:54,Deposit,1282.65,ATM,Salary Credit,Failed,Pune,Customer_025,73,Mumbai,Salary,Business,30851.56,2022-01-08
+TXN000722,CUST0091,2025-03-08 13:41:17,Deposit,4410.68,UPI,Other,Successful,Pune,Customer_091,43,Hyderabad,Salary,Retail,49980.42,2023-06-16
+TXN000723,CUST0090,2025-12-05 02:45:24,Withdrawal,12741.45,Internet Banking,Branch Cash,Successful,Ahmedabad,Customer_090,75,Hyderabad,Salary,Premium,167555.99,2019-08-29
+TXN000724,CUST0089,2025-05-12 05:53:49,ATM Withdrawal,38517.04,Branch,Branch Cash,Successful,Mumbai,Customer_089,39,Lucknow,Current,Business,212383.78,2024-01-27
+TXN000725,CUST0049,2025-05-13 09:38:10,Bill Payment,16699.47,ATM,Grocery Store,Pending,Pune,Customer_049,48,Bengaluru,Current,Retail,43247.69,2016-01-09
+TXN000726,CUST0063,2025-11-27 17:54:54,Withdrawal,30554.06,Branch,ATM Cash,Successful,Jaipur,Customer_063,71,Jaipur,Salary,Premium,153890.25,2025-01-18
+TXN000727,CUST0099,2025-08-15 09:25:47,Bill Payment,10997.49,Branch,Utility Provider,Successful,Pune,Customer_099,33,Kolkata,Salary,Retail,115215.5,2023-01-23
+TXN000728,CUST0010,2025-01-10 18:07:14,Online Purchase,36404.5,ATM,Salary Credit,Successful,Mumbai,Customer_010,71,Lucknow,Current,Business,50091.43,2016-10-11
+TXN000729,CUST0086,2025-07-20 20:55:19,Bill Payment,13395.18,Branch,Electronics Store,Failed,Kolkata,Customer_086,30,Hyderabad,Savings,Business,110424.24,2021-10-30
+TXN000730,CUST0062,2025-10-04 08:13:22,Bill Payment,20255.25,Branch,Utility Provider,Pending,Kolkata,Customer_062,40,Pune,Savings,Premium,73034.38,2020-11-29
+TXN000731,CUST0016,2025-06-20 11:01:32,Online Purchase,26811.67,Internet Banking,Electronics Store,Successful,Pune,Customer_016,62,Jaipur,Savings,Business,82759.98,2024-08-13
+TXN000732,CUST0047,2025-02-11 16:44:05,Online Purchase,42681.77,Mobile App,Electronics Store,Successful,Delhi,Customer_047,46,Jaipur,Savings,Retail,163905.86,2022-01-23
+TXN000733,CUST0071,2025-04-08 10:52:53,Deposit,48378.9,Internet Banking,Other,Successful,Chennai,Customer_071,45,Jaipur,Savings,Retail,21122.86,2023-10-01
+TXN000734,CUST0063,2025-04-08 05:05:42,Deposit,44272.19,Branch,Cash Deposit,Successful,Mumbai,Customer_063,71,Jaipur,Salary,Premium,153890.25,2025-01-18
+TXN000735,CUST0093,2025-02-02 19:40:51,Online Purchase,12000.41,Mobile App,Rent Payment,Pending,Jaipur,Customer_093,71,Mumbai,Current,Premium,54520.21,2024-10-23
+TXN000736,CUST0058,2025-06-22 01:33:31,Deposit,1948.43,Internet Banking,Salary Credit,Successful,Bengaluru,Customer_058,38,Hyderabad,Savings,Business,179757.47,2018-09-04
+TXN000737,CUST0084,2025-10-02 05:25:23,ATM Withdrawal,26203.67,UPI,Other,Successful,Pune,Customer_084,20,Pune,Salary,Premium,88057.56,2024-10-26
+TXN000738,CUST0005,2025-01-10 17:09:23,ATM Withdrawal,7165.36,UPI,Other,Successful,Bengaluru,Customer_005,62,Jaipur,Current,Retail,113679.24,2019-02-13
+TXN000739,CUST0090,2025-11-20 01:49:08,ATM Withdrawal,6613.83,Mobile App,ATM Cash,Successful,Kolkata,Customer_090,75,Hyderabad,Salary,Premium,167555.99,2019-08-29
+TXN000740,CUST0079,2025-02-24 04:09:25,Withdrawal,41784.07,Internet Banking,ATM Cash,Failed,Lucknow,Customer_079,72,Kolkata,Savings,Retail,204605.18,2021-02-28
+TXN000741,CUST0029,2025-06-22 14:38:12,Deposit,40242.23,Mobile App,Cash Deposit,Successful,Lucknow,Customer_029,71,Jaipur,Salary,Retail,40327.72,2024-07-20
+TXN000742,CUST0070,2025-01-24 21:35:36,Withdrawal,16147.34,ATM,ATM Cash,Successful,Pune,Customer_070,58,Hyderabad,Savings,Business,111854.29,2023-11-30
+TXN000743,CUST0016,2025-03-28 13:28:07,Transfer,7147.72,UPI,Rent Payment,Successful,Kolkata,Customer_016,62,Jaipur,Savings,Business,82759.98,2024-08-13
+TXN000744,CUST0032,2025-11-20 22:17:53,Online Purchase,2130.87,Internet Banking,Utility Provider,Successful,Mumbai,Customer_032,74,Lucknow,Savings,Retail,183647.13,2025-02-24
+TXN000745,CUST0063,2025-02-15 23:43:46,Deposit,416.84,UPI,Salary Credit,Successful,Ahmedabad,Customer_063,71,Jaipur,Salary,Premium,153890.25,2025-01-18
+TXN000746,CUST0089,2025-03-15 23:17:43,Bill Payment,34648.68,Mobile App,Fuel Station,Failed,Kolkata,Customer_089,39,Lucknow,Current,Business,212383.78,2024-01-27
+TXN000747,CUST0053,2025-12-21 01:22:11,Withdrawal,46910.67,UPI,Other,Successful,Kolkata,Customer_053,65,Chennai,Savings,Retail,147083.95,2021-08-21
+TXN000748,CUST0079,2025-06-28 15:14:51,Deposit,31396.86,Branch,Cash Deposit,Failed,Bengaluru,Customer_079,72,Kolkata,Savings,Retail,204605.18,2021-02-28
+TXN000749,CUST0025,2025-11-13 13:10:35,Deposit,49331.52,UPI,Salary Credit,Failed,Bengaluru,Customer_025,73,Mumbai,Salary,Business,30851.56,2022-01-08
+TXN000750,CUST0060,2025-01-28 07:03:11,ATM Withdrawal,33000.43,Branch,Branch Cash,Successful,Kolkata,Customer_060,38,Pune,Savings,Premium,156236.92,2022-04-25
+TXN000751,CUST0064,2025-01-28 23:28:43,Withdrawal,8072.0,Mobile App,ATM Cash,Successful,Bengaluru,Customer_064,59,Jaipur,Savings,Business,204733.27,2019-05-11
+TXN000752,CUST0056,2025-01-23 03:48:06,Transfer,16781.3,Branch,Salary Credit,Failed,Delhi,Customer_056,43,Pune,Salary,Retail,145782.47,2016-06-11
+TXN000753,CUST0021,2025-02-06 08:34:01,Deposit,24304.56,Internet Banking,Salary Credit,Failed,Lucknow,Customer_021,55,Ahmedabad,Salary,Premium,92094.12,2017-07-20
+TXN000754,CUST0042,2025-04-28 04:00:35,Bill Payment,10017.69,Mobile App,Electronics Store,Successful,Pune,Customer_042,24,Pune,Salary,Premium,90188.65,2020-08-10
+TXN000755,CUST0031,2025-07-12 08:02:02,ATM Withdrawal,20688.51,Branch,ATM Cash,Pending,Lucknow,Customer_031,19,Pune,Current,Premium,61764.45,2018-09-13
+TXN000756,CUST0063,2025-04-21 22:11:19,Deposit,44535.39,Internet Banking,Salary Credit,Successful,Ahmedabad,Customer_063,71,Jaipur,Salary,Premium,153890.25,2025-01-18
+TXN000757,CUST0048,2025-11-20 13:03:21,Withdrawal,22941.24,Mobile App,ATM Cash,Successful,Chennai,Customer_048,71,Mumbai,Savings,Retail,43662.0,2021-06-12
+TXN000758,CUST0017,2025-05-24 04:58:11,Deposit,34641.31,Branch,Salary Credit,Pending,Kolkata,Customer_017,67,Mumbai,Savings,Retail,201748.84,2020-07-01
+TXN000759,CUST0054,2025-06-01 21:58:39,Withdrawal,38040.95,ATM,ATM Cash,Failed,Delhi,Customer_054,72,Jaipur,Savings,Retail,240292.78,2016-11-24
+TXN000760,CUST0074,2025-07-30 18:59:49,Online Purchase,42764.7,Internet Banking,Utility Provider,Successful,Lucknow,Customer_074,75,Mumbai,Current,Retail,171311.51,2023-06-24
+TXN000761,CUST0061,2025-05-07 09:01:23,Bill Payment,14030.63,Mobile App,Rent Payment,Pending,Lucknow,Customer_061,24,Pune,Salary,Retail,127706.46,2017-06-26
+TXN000762,CUST0029,2025-08-02 01:36:36,Online Purchase,47317.99,Branch,Grocery Store,Pending,Jaipur,Customer_029,71,Jaipur,Salary,Retail,40327.72,2024-07-20
+TXN000763,CUST0005,2025-12-23 03:34:04,Bill Payment,26602.97,Internet Banking,Salary Credit,Pending,Bengaluru,Customer_005,62,Jaipur,Current,Retail,113679.24,2019-02-13
+TXN000764,CUST0011,2025-04-22 04:49:54,Online Purchase,37678.63,Mobile App,Rent Payment,Successful,Bengaluru,Customer_011,20,Bengaluru,Current,Retail,214191.14,2017-02-17
+TXN000765,CUST0083,2025-06-06 05:53:27,Deposit,894.92,Internet Banking,Other,Failed,Lucknow,Customer_083,39,Mumbai,Savings,Premium,46695.53,2018-12-23
+TXN000766,CUST0004,2025-12-27 14:45:31,Bill Payment,23241.66,ATM,Online Marketplace,Successful,Kolkata,Customer_004,50,Lucknow,Savings,Business,51712.32,2023-04-15
+TXN000767,CUST0091,2025-02-06 14:00:46,ATM Withdrawal,168.05,Mobile App,Other,Failed,Mumbai,Customer_091,43,Hyderabad,Salary,Retail,49980.42,2023-06-16
+TXN000768,CUST0038,2025-10-22 07:32:31,Bill Payment,37669.11,Branch,Other,Failed,Chennai,Customer_038,55,Bengaluru,Savings,Retail,177690.63,2016-08-29
+TXN000769,CUST0095,2025-07-06 01:52:38,Deposit,25785.35,Branch,Other,Pending,Chennai,Customer_095,61,Bengaluru,Salary,Premium,198949.51,2024-12-04
+TXN000770,CUST0060,2025-03-31 23:35:57,Online Purchase,2139.63,UPI,Electronics Store,Successful,Jaipur,Customer_060,38,Pune,Savings,Premium,156236.92,2022-04-25
+TXN000771,CUST0091,2025-05-03 19:38:50,Withdrawal,7006.45,Branch,Branch Cash,Pending,Lucknow,Customer_091,43,Hyderabad,Salary,Retail,49980.42,2023-06-16
+TXN000772,CUST0090,2025-06-14 12:50:30,Withdrawal,37683.36,Mobile App,ATM Cash,Failed,Ahmedabad,Customer_090,75,Hyderabad,Salary,Premium,167555.99,2019-08-29
+TXN000773,CUST0036,2025-08-20 17:42:10,Deposit,3262.12,UPI,Cash Deposit,Failed,Pune,Customer_036,59,Chennai,Current,Business,114242.82,2018-10-12
+TXN000774,CUST0061,2025-05-30 16:27:21,ATM Withdrawal,26642.03,UPI,Other,Successful,Pune,Customer_061,24,Pune,Salary,Retail,127706.46,2017-06-26
+TXN000775,CUST0025,2025-04-02 10:29:57,Bill Payment,4456.71,Branch,Rent Payment,Successful,Delhi,Customer_025,73,Mumbai,Salary,Business,30851.56,2022-01-08
+TXN000776,CUST0036,2025-03-19 07:26:12,Deposit,34884.4,UPI,Cash Deposit,Successful,Hyderabad,Customer_036,59,Chennai,Current,Business,114242.82,2018-10-12
+TXN000777,CUST0054,2025-08-31 12:37:22,ATM Withdrawal,27117.6,Internet Banking,ATM Cash,Pending,Mumbai,Customer_054,72,Jaipur,Savings,Retail,240292.78,2016-11-24
+TXN000778,CUST0038,2025-09-24 23:28:18,Withdrawal,3241.18,Mobile App,ATM Cash,Pending,Lucknow,Customer_038,55,Bengaluru,Savings,Retail,177690.63,2016-08-29
+TXN000779,CUST0044,2025-09-06 21:36:12,ATM Withdrawal,32337.96,UPI,Branch Cash,Failed,Kolkata,Customer_044,21,Ahmedabad,Salary,Premium,200646.65,2017-03-23
+TXN000780,CUST0059,2025-03-29 09:27:59,Transfer,28405.86,ATM,Restaurant,Pending,Chennai,Customer_059,34,Ahmedabad,Savings,Business,162261.45,2021-02-15
+TXN000781,CUST0037,2025-08-22 06:03:25,Deposit,7502.08,UPI,Cash Deposit,Successful,Jaipur,Customer_037,32,Pune,Current,Retail,148106.41,2018-07-31
+TXN000782,CUST0037,2025-12-21 05:35:17,Withdrawal,48662.98,ATM,Other,Successful,Pune,Customer_037,32,Pune,Current,Retail,148106.41,2018-07-31
+TXN000783,CUST0006,2025-05-14 13:27:33,Transfer,28768.81,ATM,Salary Credit,Successful,Jaipur,Customer_006,69,Mumbai,Savings,Business,107097.06,2019-02-12
+TXN000784,CUST0091,2025-03-17 13:34:38,Deposit,33311.11,Internet Banking,Cash Deposit,Failed,Delhi,Customer_091,43,Hyderabad,Salary,Retail,49980.42,2023-06-16
+TXN000785,CUST0069,2025-07-27 18:10:59,Transfer,6162.35,ATM,Grocery Store,Pending,Chennai,Customer_069,71,Hyderabad,Savings,Retail,85055.24,2017-06-19
+TXN000786,CUST0020,2025-09-17 12:03:41,Deposit,48510.49,Mobile App,Other,Pending,Hyderabad,Customer_020,26,Bengaluru,Salary,Business,135896.88,2024-05-17
+TXN000787,CUST0097,2025-06-23 04:05:21,Online Purchase,33377.7,Internet Banking,Salary Credit,Successful,Delhi,Customer_097,58,Lucknow,Current,Retail,205059.81,2024-06-03
+TXN000788,CUST0087,2025-07-25 22:28:59,Online Purchase,5932.12,ATM,Grocery Store,Pending,Chennai,Customer_087,69,Jaipur,Salary,Business,235215.12,2024-04-06
+TXN000789,CUST0012,2025-10-26 19:10:00,Transfer,2846.18,ATM,Fuel Station,Successful,Bengaluru,Customer_012,42,Hyderabad,Current,Business,208942.33,2017-10-28
+TXN000790,CUST0003,2025-12-13 03:10:52,Deposit,26966.77,UPI,Cash Deposit,Pending,Bengaluru,Customer_003,55,Ahmedabad,Savings,Retail,25689.57,2018-08-10
+TXN000791,CUST0063,2025-01-29 13:08:45,Transfer,30198.28,Internet Banking,Other,Successful,Ahmedabad,Customer_063,71,Jaipur,Salary,Premium,153890.25,2025-01-18
+TXN000792,CUST0048,2025-06-26 12:47:32,Bill Payment,18704.27,Mobile App,Restaurant,Pending,Jaipur,Customer_048,71,Mumbai,Savings,Retail,43662.0,2021-06-12
+TXN000793,CUST0012,2025-08-01 16:06:39,Withdrawal,36419.88,Mobile App,Branch Cash,Successful,Ahmedabad,Customer_012,42,Hyderabad,Current,Business,208942.33,2017-10-28
+TXN000794,CUST0094,2025-03-15 07:33:54,Bill Payment,7064.43,Mobile App,Utility Provider,Pending,Jaipur,Customer_094,55,Lucknow,Salary,Premium,117584.58,2020-12-16
+TXN000795,CUST0043,2025-07-12 03:13:13,Deposit,46664.33,Branch,Other,Pending,Hyderabad,Customer_043,47,Mumbai,Salary,Business,246080.89,2017-02-07
+TXN000796,CUST0054,2025-10-18 04:59:07,Withdrawal,27835.11,ATM,Other,Successful,Ahmedabad,Customer_054,72,Jaipur,Savings,Retail,240292.78,2016-11-24
+TXN000797,CUST0038,2025-10-27 11:03:54,Online Purchase,24580.22,Internet Banking,Restaurant,Failed,Kolkata,Customer_038,55,Bengaluru,Savings,Retail,177690.63,2016-08-29
+TXN000798,CUST0029,2025-05-15 10:55:43,Deposit,39581.86,Internet Banking,Salary Credit,Successful,Hyderabad,Customer_029,71,Jaipur,Salary,Retail,40327.72,2024-07-20
+TXN000799,CUST0054,2025-11-27 08:54:39,Withdrawal,24645.14,Branch,Other,Successful,Hyderabad,Customer_054,72,Jaipur,Savings,Retail,240292.78,2016-11-24
+TXN000800,CUST0064,2025-10-25 17:29:38,Deposit,29984.68,UPI,Cash Deposit,Pending,Hyderabad,Customer_064,59,Jaipur,Savings,Business,204733.27,2019-05-11
+TXN000801,CUST0081,2025-03-03 13:35:16,ATM Withdrawal,23854.43,UPI,Other,Failed,Mumbai,Customer_081,43,Chennai,Current,Retail,241805.05,2019-02-17
+TXN000802,CUST0034,2025-06-13 16:47:09,Withdrawal,29124.56,ATM,ATM Cash,Successful,Delhi,Customer_034,28,Hyderabad,Salary,Business,107226.64,2018-05-17
+TXN000803,CUST0007,2025-01-25 10:33:12,Transfer,18122.06,Mobile App,Electronics Store,Failed,Pune,Customer_007,27,Bengaluru,Current,Retail,25454.6,2017-01-31
+TXN000804,CUST0066,2025-02-18 21:48:00,Withdrawal,38345.48,ATM,ATM Cash,Failed,Chennai,Customer_066,65,Jaipur,Savings,Premium,72234.68,2018-05-12
+TXN000805,CUST0041,2025-12-17 13:11:56,ATM Withdrawal,40013.87,Branch,Branch Cash,Failed,Lucknow,Customer_041,54,Kolkata,Savings,Premium,202355.51,2018-02-18
+TXN000806,CUST0046,2025-05-25 13:34:51,Withdrawal,743.59,Internet Banking,Other,Pending,Chennai,Customer_046,29,Hyderabad,Current,Retail,218935.27,2016-11-04
+TXN000807,CUST0021,2025-04-24 06:51:36,Deposit,10972.02,UPI,Other,Failed,Jaipur,Customer_021,55,Ahmedabad,Salary,Premium,92094.12,2017-07-20
+TXN000808,CUST0069,2025-08-02 16:45:57,ATM Withdrawal,27600.53,Branch,ATM Cash,Successful,Delhi,Customer_069,71,Hyderabad,Savings,Retail,85055.24,2017-06-19
+TXN000809,CUST0003,2025-03-13 16:05:25,Bill Payment,17475.67,UPI,Electronics Store,Failed,Chennai,Customer_003,55,Ahmedabad,Savings,Retail,25689.57,2018-08-10
+TXN000810,CUST0023,2025-03-02 08:05:44,ATM Withdrawal,15303.74,ATM,Other,Successful,Bengaluru,Customer_023,58,Delhi,Salary,Premium,150111.24,2020-04-25
+TXN000811,CUST0040,2025-08-06 04:04:03,Withdrawal,10571.07,Branch,ATM Cash,Successful,Kolkata,Customer_040,35,Kolkata,Savings,Business,35247.18,2022-05-27
+TXN000812,CUST0097,2025-01-17 18:41:42,Bill Payment,2221.6,UPI,Utility Provider,Successful,Kolkata,Customer_097,58,Lucknow,Current,Retail,205059.81,2024-06-03
+TXN000813,CUST0016,2025-12-08 00:22:26,Transfer,2259.75,Branch,Restaurant,Successful,Lucknow,Customer_016,62,Jaipur,Savings,Business,82759.98,2024-08-13
+TXN000814,CUST0027,2025-12-10 12:47:56,Online Purchase,45068.63,Branch,Online Marketplace,Successful,Delhi,Customer_027,28,Kolkata,Savings,Business,219273.6,2018-12-14
+TXN000815,CUST0096,2025-06-30 05:50:44,Transfer,47444.7,UPI,Electronics Store,Failed,Bengaluru,Customer_096,65,Delhi,Salary,Retail,72737.14,2023-06-12
+TXN000816,CUST0065,2025-09-28 07:54:02,Online Purchase,3510.02,ATM,Grocery Store,Successful,Delhi,Customer_065,60,Pune,Savings,Premium,31068.6,2017-03-14
+TXN000817,CUST0097,2025-04-20 18:21:25,Online Purchase,316.01,Internet Banking,Utility Provider,Successful,Lucknow,Customer_097,58,Lucknow,Current,Retail,205059.81,2024-06-03
+TXN000818,CUST0024,2025-04-03 12:55:07,Bill Payment,33708.93,Internet Banking,Utility Provider,Pending,Bengaluru,Customer_024,42,Lucknow,Current,Business,64724.99,2022-03-16
+TXN000819,CUST0066,2025-03-05 16:57:46,Withdrawal,20438.14,Branch,Branch Cash,Failed,Delhi,Customer_066,65,Jaipur,Savings,Premium,72234.68,2018-05-12
+TXN000820,CUST0064,2025-01-21 02:59:40,Transfer,35266.07,Mobile App,Other,Pending,Pune,Customer_064,59,Jaipur,Savings,Business,204733.27,2019-05-11
+TXN000821,CUST0050,2025-12-18 16:09:50,Transfer,22901.59,ATM,Restaurant,Failed,Ahmedabad,Customer_050,42,Hyderabad,Current,Premium,107194.35,2024-03-11
+TXN000822,CUST0038,2025-09-01 13:22:41,Bill Payment,9520.37,ATM,Utility Provider,Successful,Kolkata,Customer_038,55,Bengaluru,Savings,Retail,177690.63,2016-08-29
+TXN000823,CUST0087,2025-12-04 03:05:41,Deposit,19878.85,Branch,Other,Successful,Ahmedabad,Customer_087,69,Jaipur,Salary,Business,235215.12,2024-04-06
+TXN000824,CUST0052,2025-03-28 02:21:21,ATM Withdrawal,29568.81,Mobile App,ATM Cash,Successful,Chennai,Customer_052,36,Bengaluru,Savings,Business,184594.95,2016-09-06
+TXN000825,CUST0026,2025-03-04 08:28:42,Online Purchase,42217.07,Internet Banking,Rent Payment,Pending,Hyderabad,Customer_026,66,Hyderabad,Salary,Premium,30109.16,2020-11-15
+TXN000826,CUST0098,2025-05-20 23:26:28,ATM Withdrawal,38322.01,Internet Banking,Other,Successful,Kolkata,Customer_098,33,Hyderabad,Savings,Retail,38970.11,2016-07-08
+TXN000827,CUST0086,2025-09-19 10:09:14,Online Purchase,47511.93,ATM,Salary Credit,Pending,Pune,Customer_086,30,Hyderabad,Savings,Business,110424.24,2021-10-30
+TXN000828,CUST0016,2025-11-18 04:54:03,Transfer,24518.13,Branch,Fuel Station,Successful,Mumbai,Customer_016,62,Jaipur,Savings,Business,82759.98,2024-08-13
+TXN000829,CUST0009,2025-07-15 22:00:44,Bill Payment,33937.56,Mobile App,Online Marketplace,Successful,Hyderabad,Customer_009,47,Jaipur,Savings,Premium,22003.05,2019-04-15
+TXN000830,CUST0080,2025-12-05 18:55:50,Online Purchase,4907.05,Internet Banking,Utility Provider,Pending,Bengaluru,Customer_080,40,Hyderabad,Savings,Retail,8356.95,2018-03-02
+TXN000831,CUST0038,2025-05-14 19:44:58,ATM Withdrawal,24945.16,Mobile App,Other,Failed,Jaipur,Customer_038,55,Bengaluru,Savings,Retail,177690.63,2016-08-29
+TXN000832,CUST0003,2025-07-16 16:23:17,Deposit,49536.51,Mobile App,Salary Credit,Pending,Kolkata,Customer_003,55,Ahmedabad,Savings,Retail,25689.57,2018-08-10
+TXN000833,CUST0059,2025-12-04 11:02:00,Deposit,1739.7,ATM,Other,Pending,Ahmedabad,Customer_059,34,Ahmedabad,Savings,Business,162261.45,2021-02-15
+TXN000834,CUST0018,2025-02-26 20:42:40,Transfer,35814.59,Internet Banking,Salary Credit,Failed,Jaipur,Customer_018,35,Pune,Savings,Business,219400.99,2019-07-12
+TXN000835,CUST0074,2025-09-17 02:01:45,Bill Payment,23847.96,Internet Banking,Online Marketplace,Successful,Kolkata,Customer_074,75,Mumbai,Current,Retail,171311.51,2023-06-24
+TXN000836,CUST0076,2025-05-26 11:40:06,Bill Payment,30885.29,Branch,Electronics Store,Successful,Lucknow,Customer_076,27,Bengaluru,Savings,Retail,220650.51,2016-04-11
+TXN000837,CUST0006,2025-10-26 00:58:45,Withdrawal,41863.01,Mobile App,Branch Cash,Pending,Pune,Customer_006,69,Mumbai,Savings,Business,107097.06,2019-02-12
+TXN000838,CUST0055,2025-06-29 02:03:18,Transfer,49598.08,ATM,Rent Payment,Successful,Bengaluru,Customer_055,72,Delhi,Savings,Business,19320.31,2018-08-21
+TXN000839,CUST0083,2025-06-06 04:10:03,Transfer,29667.33,Mobile App,Utility Provider,Successful,Mumbai,Customer_083,39,Mumbai,Savings,Premium,46695.53,2018-12-23
+TXN000840,CUST0069,2025-10-18 18:44:30,Transfer,1965.14,Internet Banking,Rent Payment,Successful,Mumbai,Customer_069,71,Hyderabad,Savings,Retail,85055.24,2017-06-19
+TXN000841,CUST0090,2025-07-13 20:45:57,Bill Payment,29440.66,Internet Banking,Electronics Store,Successful,Lucknow,Customer_090,75,Hyderabad,Salary,Premium,167555.99,2019-08-29
+TXN000842,CUST0013,2025-06-22 18:05:07,Bill Payment,5092.83,UPI,Fuel Station,Successful,Delhi,Customer_013,41,Chennai,Savings,Business,68577.01,2023-08-31
+TXN000843,CUST0079,2025-04-14 18:05:36,Transfer,18230.38,Branch,Rent Payment,Failed,Bengaluru,Customer_079,72,Kolkata,Savings,Retail,204605.18,2021-02-28
+TXN000844,CUST0037,2025-04-26 22:44:23,Transfer,2471.81,Branch,Rent Payment,Failed,Pune,Customer_037,32,Pune,Current,Retail,148106.41,2018-07-31
+TXN000845,CUST0076,2025-09-01 15:33:01,Transfer,13740.91,ATM,Other,Successful,Pune,Customer_076,27,Bengaluru,Savings,Retail,220650.51,2016-04-11
+TXN000846,CUST0084,2025-08-10 19:39:32,Transfer,25281.51,Mobile App,Restaurant,Successful,Ahmedabad,Customer_084,20,Pune,Salary,Premium,88057.56,2024-10-26
+TXN000847,CUST0052,2025-12-10 19:56:10,Transfer,31285.7,ATM,Salary Credit,Successful,Jaipur,Customer_052,36,Bengaluru,Savings,Business,184594.95,2016-09-06
+TXN000848,CUST0024,2025-05-18 23:13:34,Online Purchase,25010.26,UPI,Salary Credit,Failed,Ahmedabad,Customer_024,42,Lucknow,Current,Business,64724.99,2022-03-16
+TXN000849,CUST0073,2025-04-13 13:15:46,ATM Withdrawal,31375.25,Internet Banking,Other,Successful,Bengaluru,Customer_073,53,Delhi,Current,Retail,12852.64,2020-02-02
+TXN000850,CUST0020,2025-08-11 14:56:13,ATM Withdrawal,34296.8,Mobile App,Branch Cash,Successful,Bengaluru,Customer_020,26,Bengaluru,Salary,Business,135896.88,2024-05-17
+TXN000851,CUST0053,2025-05-12 21:53:24,Transfer,41203.16,ATM,Online Marketplace,Pending,Bengaluru,Customer_053,65,Chennai,Savings,Retail,147083.95,2021-08-21
+TXN000852,CUST0015,2025-06-08 16:53:58,Withdrawal,9676.61,Internet Banking,ATM Cash,Failed,Ahmedabad,Customer_015,33,Delhi,Current,Premium,69312.09,2023-03-06
+TXN000853,CUST0055,2025-03-23 09:55:44,ATM Withdrawal,45292.22,ATM,ATM Cash,Successful,Hyderabad,Customer_055,72,Delhi,Savings,Business,19320.31,2018-08-21
+TXN000854,CUST0036,2025-01-22 17:41:20,ATM Withdrawal,27580.23,Branch,Other,Successful,Pune,Customer_036,59,Chennai,Current,Business,114242.82,2018-10-12
+TXN000855,CUST0041,2025-07-28 13:13:56,Online Purchase,14969.16,Branch,Utility Provider,Pending,Delhi,Customer_041,54,Kolkata,Savings,Premium,202355.51,2018-02-18
+TXN000856,CUST0031,2025-03-03 19:00:14,Deposit,28591.57,UPI,Other,Failed,Hyderabad,Customer_031,19,Pune,Current,Premium,61764.45,2018-09-13
+TXN000857,CUST0064,2025-06-10 11:59:20,Deposit,11980.04,UPI,Salary Credit,Pending,Bengaluru,Customer_064,59,Jaipur,Savings,Business,204733.27,2019-05-11
+TXN000858,CUST0055,2025-04-20 09:59:45,Withdrawal,7299.47,Internet Banking,ATM Cash,Pending,Hyderabad,Customer_055,72,Delhi,Savings,Business,19320.31,2018-08-21
+TXN000859,CUST0076,2025-12-25 04:06:46,Deposit,24568.89,Mobile App,Cash Deposit,Failed,Ahmedabad,Customer_076,27,Bengaluru,Savings,Retail,220650.51,2016-04-11
+TXN000860,CUST0061,2025-03-16 13:12:58,ATM Withdrawal,12392.7,Internet Banking,Branch Cash,Successful,Hyderabad,Customer_061,24,Pune,Salary,Retail,127706.46,2017-06-26
+TXN000861,CUST0003,2025-01-18 01:59:26,ATM Withdrawal,48343.58,ATM,Other,Successful,Jaipur,Customer_003,55,Ahmedabad,Savings,Retail,25689.57,2018-08-10
+TXN000862,CUST0050,2025-12-17 04:26:37,Transfer,31983.56,UPI,Electronics Store,Successful,Kolkata,Customer_050,42,Hyderabad,Current,Premium,107194.35,2024-03-11
+TXN000863,CUST0050,2025-05-11 10:57:18,Deposit,45498.48,Branch,Cash Deposit,Successful,Hyderabad,Customer_050,42,Hyderabad,Current,Premium,107194.35,2024-03-11
+TXN000864,CUST0027,2025-06-12 23:27:46,Withdrawal,45802.95,Internet Banking,Other,Successful,Hyderabad,Customer_027,28,Kolkata,Savings,Business,219273.6,2018-12-14
+TXN000865,CUST0011,2025-06-20 15:22:40,Bill Payment,23607.46,Branch,Rent Payment,Successful,Hyderabad,Customer_011,20,Bengaluru,Current,Retail,214191.14,2017-02-17
+TXN000866,CUST0065,2025-10-08 11:53:50,Deposit,17657.63,Internet Banking,Other,Successful,Mumbai,Customer_065,60,Pune,Savings,Premium,31068.6,2017-03-14
+TXN000867,CUST0083,2025-11-25 04:57:17,ATM Withdrawal,9268.61,Branch,Branch Cash,Pending,Bengaluru,Customer_083,39,Mumbai,Savings,Premium,46695.53,2018-12-23
+TXN000868,CUST0081,2025-02-26 05:44:46,Transfer,15754.72,ATM,Utility Provider,Failed,Delhi,Customer_081,43,Chennai,Current,Retail,241805.05,2019-02-17
+TXN000869,CUST0077,2025-08-20 17:25:00,ATM Withdrawal,20574.78,ATM,Branch Cash,Successful,Delhi,Customer_077,29,Chennai,Current,Business,216355.85,2025-02-02
+TXN000870,CUST0088,2025-04-12 03:04:22,Online Purchase,41355.75,Internet Banking,Restaurant,Successful,Delhi,Customer_088,60,Bengaluru,Current,Premium,19818.52,2023-06-13
+TXN000871,CUST0051,2025-01-11 00:50:10,Bill Payment,47243.38,UPI,Fuel Station,Failed,Bengaluru,Customer_051,68,Jaipur,Salary,Business,122951.17,2018-02-16
+TXN000872,CUST0012,2025-01-26 14:36:04,Bill Payment,9993.48,UPI,Online Marketplace,Pending,Lucknow,Customer_012,42,Hyderabad,Current,Business,208942.33,2017-10-28
+TXN000873,CUST0034,2025-03-29 20:39:09,Withdrawal,4544.16,Branch,Branch Cash,Successful,Jaipur,Customer_034,28,Hyderabad,Salary,Business,107226.64,2018-05-17
+TXN000874,CUST0056,2025-03-02 08:10:23,Bill Payment,41380.15,ATM,Salary Credit,Successful,Hyderabad,Customer_056,43,Pune,Salary,Retail,145782.47,2016-06-11
+TXN000875,CUST0037,2025-08-09 07:31:20,ATM Withdrawal,24758.99,UPI,ATM Cash,Successful,Hyderabad,Customer_037,32,Pune,Current,Retail,148106.41,2018-07-31
+TXN000876,CUST0094,2025-07-29 05:18:49,ATM Withdrawal,9549.22,Branch,ATM Cash,Successful,Hyderabad,Customer_094,55,Lucknow,Salary,Premium,117584.58,2020-12-16
+TXN000877,CUST0031,2025-07-09 21:13:22,Online Purchase,22603.74,Internet Banking,Fuel Station,Successful,Mumbai,Customer_031,19,Pune,Current,Premium,61764.45,2018-09-13
+TXN000878,CUST0061,2025-07-23 07:43:35,Withdrawal,43585.03,Internet Banking,Other,Pending,Lucknow,Customer_061,24,Pune,Salary,Retail,127706.46,2017-06-26
+TXN000879,CUST0033,2025-01-27 12:07:08,Deposit,4854.44,ATM,Salary Credit,Pending,Chennai,Customer_033,22,Jaipur,Savings,Retail,165788.33,2022-03-01
+TXN000880,CUST0078,2025-12-30 01:39:25,ATM Withdrawal,48363.77,Branch,Other,Successful,Jaipur,Customer_078,33,Hyderabad,Savings,Business,29253.67,2016-06-07
+TXN000881,CUST0080,2025-12-10 13:30:14,Bill Payment,15195.12,ATM,Rent Payment,Failed,Mumbai,Customer_080,40,Hyderabad,Savings,Retail,8356.95,2018-03-02
+TXN000882,CUST0075,2025-09-10 12:20:56,Withdrawal,13088.55,Internet Banking,Other,Successful,Pune,Customer_075,24,Chennai,Salary,Premium,243524.66,2024-05-27
+TXN000883,CUST0041,2025-05-14 04:15:14,ATM Withdrawal,26568.15,Mobile App,ATM Cash,Successful,Delhi,Customer_041,54,Kolkata,Savings,Premium,202355.51,2018-02-18
+TXN000884,CUST0064,2025-05-25 09:35:00,Transfer,37416.39,UPI,Rent Payment,Successful,Jaipur,Customer_064,59,Jaipur,Savings,Business,204733.27,2019-05-11
+TXN000885,CUST0041,2025-09-09 05:30:26,Bill Payment,44644.32,UPI,Electronics Store,Pending,Mumbai,Customer_041,54,Kolkata,Savings,Premium,202355.51,2018-02-18
+TXN000886,CUST0025,2025-01-19 17:07:16,Withdrawal,2822.9,Mobile App,ATM Cash,Successful,Kolkata,Customer_025,73,Mumbai,Salary,Business,30851.56,2022-01-08
+TXN000887,CUST0056,2025-01-21 16:04:30,Deposit,49760.57,Mobile App,Cash Deposit,Failed,Kolkata,Customer_056,43,Pune,Salary,Retail,145782.47,2016-06-11
+TXN000888,CUST0059,2025-03-05 12:43:43,Bill Payment,5713.3,Branch,Online Marketplace,Successful,Hyderabad,Customer_059,34,Ahmedabad,Savings,Business,162261.45,2021-02-15
+TXN000889,CUST0024,2025-10-16 21:19:25,Withdrawal,37521.84,ATM,Branch Cash,Failed,Mumbai,Customer_024,42,Lucknow,Current,Business,64724.99,2022-03-16
+TXN000890,CUST0068,2025-05-07 18:08:08,Online Purchase,9110.39,Branch,Utility Provider,Successful,Mumbai,Customer_068,50,Kolkata,Current,Retail,25343.87,2020-09-30
+TXN000891,CUST0037,2025-07-21 13:36:03,ATM Withdrawal,49068.59,UPI,ATM Cash,Successful,Chennai,Customer_037,32,Pune,Current,Retail,148106.41,2018-07-31
+TXN000892,CUST0020,2025-12-04 17:28:15,Deposit,4145.06,Internet Banking,Other,Successful,Lucknow,Customer_020,26,Bengaluru,Salary,Business,135896.88,2024-05-17
+TXN000893,CUST0085,2025-12-02 22:39:34,Deposit,16538.4,Internet Banking,Salary Credit,Successful,Lucknow,Customer_085,38,Ahmedabad,Salary,Business,31122.33,2022-06-19
+TXN000894,CUST0017,2025-05-25 11:45:58,Withdrawal,43177.61,Branch,Other,Successful,Jaipur,Customer_017,67,Mumbai,Savings,Retail,201748.84,2020-07-01
+TXN000895,CUST0078,2025-04-02 08:44:27,Bill Payment,4718.3,Internet Banking,Restaurant,Successful,Mumbai,Customer_078,33,Hyderabad,Savings,Business,29253.67,2016-06-07
+TXN000896,CUST0027,2025-05-26 23:33:45,Withdrawal,19486.29,ATM,Branch Cash,Successful,Hyderabad,Customer_027,28,Kolkata,Savings,Business,219273.6,2018-12-14
+TXN000897,CUST0063,2025-12-17 21:58:23,Bill Payment,36820.88,ATM,Restaurant,Successful,Pune,Customer_063,71,Jaipur,Salary,Premium,153890.25,2025-01-18
+TXN000898,CUST0048,2025-07-18 17:20:47,Online Purchase,10073.58,Mobile App,Salary Credit,Failed,Lucknow,Customer_048,71,Mumbai,Savings,Retail,43662.0,2021-06-12
+TXN000899,CUST0055,2025-11-11 06:47:06,Deposit,37848.88,Internet Banking,Cash Deposit,Pending,Pune,Customer_055,72,Delhi,Savings,Business,19320.31,2018-08-21
+TXN000900,CUST0006,2025-12-13 08:09:50,Online Purchase,17153.07,ATM,Salary Credit,Pending,Jaipur,Customer_006,69,Mumbai,Savings,Business,107097.06,2019-02-12
+TXN000901,CUST0081,2025-08-28 15:55:25,ATM Withdrawal,26281.42,Branch,Branch Cash,Pending,Hyderabad,Customer_081,43,Chennai,Current,Retail,241805.05,2019-02-17
+TXN000902,CUST0020,2025-05-08 19:02:42,Withdrawal,34247.27,Internet Banking,Branch Cash,Successful,Lucknow,Customer_020,26,Bengaluru,Salary,Business,135896.88,2024-05-17
+TXN000903,CUST0007,2025-09-20 03:55:07,Online Purchase,3918.97,UPI,Grocery Store,Pending,Ahmedabad,Customer_007,27,Bengaluru,Current,Retail,25454.6,2017-01-31
+TXN000904,CUST0013,2025-07-01 09:16:45,Bill Payment,33076.68,UPI,Restaurant,Successful,Jaipur,Customer_013,41,Chennai,Savings,Business,68577.01,2023-08-31
+TXN000905,CUST0003,2025-04-02 06:38:02,Deposit,37051.76,Internet Banking,Cash Deposit,Successful,Pune,Customer_003,55,Ahmedabad,Savings,Retail,25689.57,2018-08-10
+TXN000906,CUST0054,2025-08-21 16:22:55,ATM Withdrawal,14952.61,UPI,Other,Successful,Chennai,Customer_054,72,Jaipur,Savings,Retail,240292.78,2016-11-24
+TXN000907,CUST0024,2025-11-06 09:26:29,Withdrawal,9335.86,Branch,Other,Pending,Jaipur,Customer_024,42,Lucknow,Current,Business,64724.99,2022-03-16
+TXN000908,CUST0003,2025-03-29 23:52:37,Deposit,19807.2,Internet Banking,Salary Credit,Pending,Ahmedabad,Customer_003,55,Ahmedabad,Savings,Retail,25689.57,2018-08-10
+TXN000909,CUST0085,2025-06-05 22:31:07,ATM Withdrawal,30134.18,UPI,Branch Cash,Successful,Ahmedabad,Customer_085,38,Ahmedabad,Salary,Business,31122.33,2022-06-19
+TXN000910,CUST0039,2025-04-08 04:04:28,Deposit,6341.97,Branch,Salary Credit,Successful,Mumbai,Customer_039,32,Pune,Savings,Premium,20037.19,2018-09-01
+TXN000911,CUST0027,2025-08-12 22:47:38,Bill Payment,32466.3,UPI,Fuel Station,Successful,Pune,Customer_027,28,Kolkata,Savings,Business,219273.6,2018-12-14
+TXN000912,CUST0039,2025-01-12 04:14:24,Bill Payment,7493.47,ATM,Rent Payment,Successful,Kolkata,Customer_039,32,Pune,Savings,Premium,20037.19,2018-09-01
+TXN000913,CUST0063,2025-10-27 08:50:01,Bill Payment,1079.43,ATM,Salary Credit,Successful,Lucknow,Customer_063,71,Jaipur,Salary,Premium,153890.25,2025-01-18
+TXN000914,CUST0051,2025-11-19 15:43:15,Deposit,16759.12,Internet Banking,Salary Credit,Pending,Lucknow,Customer_051,68,Jaipur,Salary,Business,122951.17,2018-02-16
+TXN000915,CUST0077,2025-01-19 17:44:57,ATM Withdrawal,27759.8,Internet Banking,Branch Cash,Pending,Jaipur,Customer_077,29,Chennai,Current,Business,216355.85,2025-02-02
+TXN000916,CUST0076,2025-09-07 08:26:36,ATM Withdrawal,30613.62,Branch,Other,Failed,Mumbai,Customer_076,27,Bengaluru,Savings,Retail,220650.51,2016-04-11
+TXN000917,CUST0055,2025-05-18 23:36:14,Online Purchase,15860.92,Internet Banking,Utility Provider,Pending,Pune,Customer_055,72,Delhi,Savings,Business,19320.31,2018-08-21
+TXN000918,CUST0064,2025-08-18 15:52:57,Online Purchase,46954.33,Branch,Electronics Store,Successful,Hyderabad,Customer_064,59,Jaipur,Savings,Business,204733.27,2019-05-11
+TXN000919,CUST0093,2025-04-29 18:28:56,Withdrawal,23515.1,ATM,Branch Cash,Failed,Chennai,Customer_093,71,Mumbai,Current,Premium,54520.21,2024-10-23
+TXN000920,CUST0078,2025-05-31 14:12:46,ATM Withdrawal,32882.21,Internet Banking,ATM Cash,Successful,Kolkata,Customer_078,33,Hyderabad,Savings,Business,29253.67,2016-06-07
+TXN000921,CUST0021,2025-12-08 17:34:53,Online Purchase,10439.71,ATM,Utility Provider,Successful,Bengaluru,Customer_021,55,Ahmedabad,Salary,Premium,92094.12,2017-07-20
+TXN000922,CUST0021,2025-09-10 11:03:20,Online Purchase,24660.07,ATM,Rent Payment,Successful,Jaipur,Customer_021,55,Ahmedabad,Salary,Premium,92094.12,2017-07-20
+TXN000923,CUST0007,2025-07-02 05:46:28,Deposit,18003.46,ATM,Cash Deposit,Failed,Mumbai,Customer_007,27,Bengaluru,Current,Retail,25454.6,2017-01-31
+TXN000924,CUST0009,2025-03-03 20:27:40,Transfer,21587.96,ATM,Fuel Station,Pending,Hyderabad,Customer_009,47,Jaipur,Savings,Premium,22003.05,2019-04-15
+TXN000925,CUST0044,2025-05-17 05:30:15,Transfer,38491.76,UPI,Other,Failed,Pune,Customer_044,21,Ahmedabad,Salary,Premium,200646.65,2017-03-23
+TXN000926,CUST0091,2025-08-23 04:02:19,Deposit,46338.94,Branch,Cash Deposit,Failed,Lucknow,Customer_091,43,Hyderabad,Salary,Retail,49980.42,2023-06-16
+TXN000927,CUST0014,2025-03-27 22:56:05,Online Purchase,2194.27,Branch,Utility Provider,Successful,Chennai,Customer_014,59,Pune,Salary,Business,44856.82,2024-03-05
+TXN000928,CUST0021,2025-09-17 18:08:45,ATM Withdrawal,14676.94,Branch,Branch Cash,Successful,Chennai,Customer_021,55,Ahmedabad,Salary,Premium,92094.12,2017-07-20
+TXN000929,CUST0043,2025-08-13 15:08:13,Withdrawal,6236.88,Branch,ATM Cash,Successful,Kolkata,Customer_043,47,Mumbai,Salary,Business,246080.89,2017-02-07
+TXN000930,CUST0044,2025-05-17 13:33:35,Transfer,25300.63,Internet Banking,Utility Provider,Successful,Bengaluru,Customer_044,21,Ahmedabad,Salary,Premium,200646.65,2017-03-23
+TXN000931,CUST0020,2025-03-12 15:36:46,Online Purchase,21143.94,Internet Banking,Fuel Station,Pending,Kolkata,Customer_020,26,Bengaluru,Salary,Business,135896.88,2024-05-17
+TXN000932,CUST0067,2025-08-15 05:18:02,ATM Withdrawal,18152.54,Branch,ATM Cash,Failed,Pune,Customer_067,63,Chennai,Savings,Business,159473.89,2018-12-17
+TXN000933,CUST0011,2025-08-11 02:14:16,Transfer,15808.75,Internet Banking,Online Marketplace,Successful,Delhi,Customer_011,20,Bengaluru,Current,Retail,214191.14,2017-02-17
+TXN000934,CUST0074,2025-12-05 18:55:28,Deposit,48888.88,Mobile App,Other,Pending,Ahmedabad,Customer_074,75,Mumbai,Current,Retail,171311.51,2023-06-24
+TXN000935,CUST0088,2025-06-10 12:31:49,ATM Withdrawal,27725.16,Branch,Branch Cash,Successful,Jaipur,Customer_088,60,Bengaluru,Current,Premium,19818.52,2023-06-13
+TXN000936,CUST0079,2025-11-26 07:28:07,Withdrawal,35044.72,UPI,Branch Cash,Failed,Lucknow,Customer_079,72,Kolkata,Savings,Retail,204605.18,2021-02-28
+TXN000937,CUST0084,2025-04-12 10:58:42,Bill Payment,34903.8,Branch,Rent Payment,Successful,Jaipur,Customer_084,20,Pune,Salary,Premium,88057.56,2024-10-26
+TXN000938,CUST0043,2025-09-24 19:41:22,Bill Payment,36282.42,Mobile App,Online Marketplace,Successful,Pune,Customer_043,47,Mumbai,Salary,Business,246080.89,2017-02-07
+TXN000939,CUST0066,2025-11-22 05:49:35,Online Purchase,15681.4,Branch,Electronics Store,Successful,Jaipur,Customer_066,65,Jaipur,Savings,Premium,72234.68,2018-05-12
+TXN000940,CUST0076,2025-08-05 18:23:47,Transfer,12142.85,Branch,Restaurant,Successful,Chennai,Customer_076,27,Bengaluru,Savings,Retail,220650.51,2016-04-11
+TXN000941,CUST0034,2025-01-25 23:42:02,ATM Withdrawal,25424.22,Branch,ATM Cash,Pending,Hyderabad,Customer_034,28,Hyderabad,Salary,Business,107226.64,2018-05-17
+TXN000942,CUST0074,2025-05-01 21:10:30,ATM Withdrawal,360.15,UPI,Branch Cash,Failed,Lucknow,Customer_074,75,Mumbai,Current,Retail,171311.51,2023-06-24
+TXN000943,CUST0030,2025-07-13 18:55:13,Transfer,15030.16,ATM,Online Marketplace,Successful,Chennai,Customer_030,28,Jaipur,Salary,Retail,150738.78,2021-06-24
+TXN000944,CUST0067,2025-08-21 03:34:03,Online Purchase,9708.51,ATM,Electronics Store,Pending,Ahmedabad,Customer_067,63,Chennai,Savings,Business,159473.89,2018-12-17
+TXN000945,CUST0011,2025-09-01 07:49:12,Deposit,3203.46,Internet Banking,Salary Credit,Successful,Chennai,Customer_011,20,Bengaluru,Current,Retail,214191.14,2017-02-17
+TXN000946,CUST0087,2025-09-23 14:22:24,Online Purchase,20197.41,Mobile App,Other,Failed,Kolkata,Customer_087,69,Jaipur,Salary,Business,235215.12,2024-04-06
+TXN000947,CUST0082,2025-08-02 05:55:44,Bill Payment,49825.94,ATM,Salary Credit,Failed,Delhi,Customer_082,40,Jaipur,Current,Business,245334.55,2022-01-05
+TXN000948,CUST0063,2025-09-20 19:15:55,ATM Withdrawal,22939.87,Branch,Other,Successful,Kolkata,Customer_063,71,Jaipur,Salary,Premium,153890.25,2025-01-18
+TXN000949,CUST0061,2025-07-09 04:19:26,Deposit,37350.17,UPI,Other,Pending,Pune,Customer_061,24,Pune,Salary,Retail,127706.46,2017-06-26
+TXN000950,CUST0016,2025-09-25 05:34:53,Transfer,28631.06,Branch,Grocery Store,Successful,Hyderabad,Customer_016,62,Jaipur,Savings,Business,82759.98,2024-08-13
+TXN000951,CUST0048,2025-03-15 05:10:30,Transfer,14769.67,UPI,Grocery Store,Pending,Mumbai,Customer_048,71,Mumbai,Savings,Retail,43662.0,2021-06-12
+TXN000952,CUST0040,2025-01-02 04:27:13,Transfer,10857.51,UPI,Salary Credit,Successful,Pune,Customer_040,35,Kolkata,Savings,Business,35247.18,2022-05-27
+TXN000953,CUST0006,2025-10-17 16:28:13,Bill Payment,24110.7,Mobile App,Restaurant,Pending,Kolkata,Customer_006,69,Mumbai,Savings,Business,107097.06,2019-02-12
+TXN000954,CUST0093,2025-09-16 23:10:22,Online Purchase,6727.2,Internet Banking,Online Marketplace,Pending,Kolkata,Customer_093,71,Mumbai,Current,Premium,54520.21,2024-10-23
+TXN000955,CUST0020,2025-12-07 22:42:15,ATM Withdrawal,16328.29,Internet Banking,Other,Pending,Bengaluru,Customer_020,26,Bengaluru,Salary,Business,135896.88,2024-05-17
+TXN000956,CUST0051,2025-05-23 23:31:01,Transfer,27095.62,Branch,Salary Credit,Successful,Mumbai,Customer_051,68,Jaipur,Salary,Business,122951.17,2018-02-16
+TXN000957,CUST0074,2025-06-08 20:25:37,ATM Withdrawal,39828.32,Branch,Other,Failed,Pune,Customer_074,75,Mumbai,Current,Retail,171311.51,2023-06-24
+TXN000958,CUST0025,2025-10-19 18:59:47,Online Purchase,27137.53,ATM,Grocery Store,Pending,Jaipur,Customer_025,73,Mumbai,Salary,Business,30851.56,2022-01-08
+TXN000959,CUST0003,2025-04-03 00:41:26,Deposit,32946.9,Mobile App,Other,Successful,Bengaluru,Customer_003,55,Ahmedabad,Savings,Retail,25689.57,2018-08-10
+TXN000960,CUST0091,2025-11-07 11:39:59,Online Purchase,22267.05,Internet Banking,Other,Failed,Mumbai,Customer_091,43,Hyderabad,Salary,Retail,49980.42,2023-06-16
+TXN000961,CUST0063,2025-08-01 00:52:33,Deposit,17063.83,UPI,Salary Credit,Successful,Ahmedabad,Customer_063,71,Jaipur,Salary,Premium,153890.25,2025-01-18
+TXN000962,CUST0033,2025-10-05 06:07:20,Deposit,5820.77,Mobile App,Salary Credit,Successful,Delhi,Customer_033,22,Jaipur,Savings,Retail,165788.33,2022-03-01
+TXN000963,CUST0033,2025-12-14 06:09:36,Deposit,7795.95,Branch,Cash Deposit,Failed,Chennai,Customer_033,22,Jaipur,Savings,Retail,165788.33,2022-03-01
+TXN000964,CUST0024,2025-07-19 03:35:42,Deposit,35693.7,Mobile App,Cash Deposit,Successful,Ahmedabad,Customer_024,42,Lucknow,Current,Business,64724.99,2022-03-16
+TXN000965,CUST0042,2025-01-27 07:22:29,Transfer,18838.11,ATM,Utility Provider,Failed,Lucknow,Customer_042,24,Pune,Salary,Premium,90188.65,2020-08-10
+TXN000966,CUST0031,2025-07-17 04:11:23,Bill Payment,25480.2,Mobile App,Other,Successful,Chennai,Customer_031,19,Pune,Current,Premium,61764.45,2018-09-13
+TXN000967,CUST0060,2025-01-15 14:50:11,Online Purchase,20413.12,ATM,Salary Credit,Successful,Hyderabad,Customer_060,38,Pune,Savings,Premium,156236.92,2022-04-25
+TXN000968,CUST0071,2025-10-12 23:43:20,Online Purchase,33787.36,ATM,Fuel Station,Successful,Lucknow,Customer_071,45,Jaipur,Savings,Retail,21122.86,2023-10-01
+TXN000969,CUST0053,2025-04-15 05:11:00,Bill Payment,4287.03,Mobile App,Other,Failed,Delhi,Customer_053,65,Chennai,Savings,Retail,147083.95,2021-08-21
+TXN000970,CUST0032,2025-08-20 01:31:17,Online Purchase,47635.37,Branch,Other,Pending,Lucknow,Customer_032,74,Lucknow,Savings,Retail,183647.13,2025-02-24
+TXN000971,CUST0038,2025-01-31 17:33:21,ATM Withdrawal,48606.88,Mobile App,ATM Cash,Failed,Hyderabad,Customer_038,55,Bengaluru,Savings,Retail,177690.63,2016-08-29
+TXN000972,CUST0088,2025-10-27 18:34:49,Bill Payment,49962.17,Mobile App,Fuel Station,Successful,Delhi,Customer_088,60,Bengaluru,Current,Premium,19818.52,2023-06-13
+TXN000973,CUST0095,2025-02-15 14:23:33,Online Purchase,28197.77,Branch,Restaurant,Successful,Jaipur,Customer_095,61,Bengaluru,Salary,Premium,198949.51,2024-12-04
+TXN000974,CUST0036,2025-06-12 12:28:29,Bill Payment,10621.42,Mobile App,Other,Pending,Hyderabad,Customer_036,59,Chennai,Current,Business,114242.82,2018-10-12
+TXN000975,CUST0032,2025-04-18 16:44:26,ATM Withdrawal,49152.8,UPI,Branch Cash,Successful,Mumbai,Customer_032,74,Lucknow,Savings,Retail,183647.13,2025-02-24
+TXN000976,CUST0089,2025-11-08 17:20:59,Withdrawal,32357.52,Branch,ATM Cash,Successful,Delhi,Customer_089,39,Lucknow,Current,Business,212383.78,2024-01-27
+TXN000977,CUST0053,2025-07-21 19:35:33,Online Purchase,44773.88,Branch,Salary Credit,Successful,Jaipur,Customer_053,65,Chennai,Savings,Retail,147083.95,2021-08-21
+TXN000978,CUST0004,2025-06-30 13:42:12,ATM Withdrawal,22314.32,UPI,ATM Cash,Successful,Ahmedabad,Customer_004,50,Lucknow,Savings,Business,51712.32,2023-04-15
+TXN000979,CUST0023,2025-08-25 13:29:19,ATM Withdrawal,49191.4,ATM,ATM Cash,Pending,Mumbai,Customer_023,58,Delhi,Salary,Premium,150111.24,2020-04-25
+TXN000980,CUST0029,2025-12-15 13:01:40,ATM Withdrawal,1087.11,ATM,Branch Cash,Successful,Lucknow,Customer_029,71,Jaipur,Salary,Retail,40327.72,2024-07-20
+TXN000981,CUST0081,2025-04-30 17:58:44,Transfer,40439.88,Mobile App,Fuel Station,Successful,Hyderabad,Customer_081,43,Chennai,Current,Retail,241805.05,2019-02-17
+TXN000982,CUST0064,2025-01-04 07:08:21,ATM Withdrawal,35377.7,Internet Banking,ATM Cash,Successful,Hyderabad,Customer_064,59,Jaipur,Savings,Business,204733.27,2019-05-11
+TXN000983,CUST0073,2025-04-10 20:35:48,Online Purchase,24751.16,UPI,Other,Failed,Delhi,Customer_073,53,Delhi,Current,Retail,12852.64,2020-02-02
+TXN000984,CUST0009,2025-03-07 09:27:09,Online Purchase,6499.5,UPI,Utility Provider,Successful,Jaipur,Customer_009,47,Jaipur,Savings,Premium,22003.05,2019-04-15
+TXN000985,CUST0094,2025-12-21 19:24:13,Transfer,9673.39,UPI,Grocery Store,Successful,Jaipur,Customer_094,55,Lucknow,Salary,Premium,117584.58,2020-12-16
+TXN000986,CUST0059,2025-12-11 23:40:00,Deposit,46900.73,Branch,Other,Successful,Ahmedabad,Customer_059,34,Ahmedabad,Savings,Business,162261.45,2021-02-15
+TXN000987,CUST0053,2025-08-27 18:02:35,Transfer,6173.71,Mobile App,Other,Failed,Mumbai,Customer_053,65,Chennai,Savings,Retail,147083.95,2021-08-21
+TXN000988,CUST0093,2025-09-30 16:20:33,Withdrawal,2443.54,Mobile App,Branch Cash,Successful,Ahmedabad,Customer_093,71,Mumbai,Current,Premium,54520.21,2024-10-23
+TXN000989,CUST0025,2025-04-26 15:25:50,Transfer,4182.26,Branch,Grocery Store,Successful,Bengaluru,Customer_025,73,Mumbai,Salary,Business,30851.56,2022-01-08
+TXN000990,CUST0022,2025-01-15 17:28:30,Transfer,15609.21,Internet Banking,Utility Provider,Successful,Lucknow,Customer_022,50,Kolkata,Savings,Retail,215622.97,2017-09-18
+TXN000991,CUST0081,2025-02-25 17:14:32,Transfer,42041.33,ATM,Fuel Station,Successful,Mumbai,Customer_081,43,Chennai,Current,Retail,241805.05,2019-02-17
+TXN000992,CUST0043,2025-11-04 22:33:27,Online Purchase,39726.14,Internet Banking,Utility Provider,Successful,Kolkata,Customer_043,47,Mumbai,Salary,Business,246080.89,2017-02-07
+TXN000993,CUST0075,2025-01-18 13:44:25,Deposit,4368.18,Mobile App,Salary Credit,Successful,Delhi,Customer_075,24,Chennai,Salary,Premium,243524.66,2024-05-27
+TXN000994,CUST0008,2025-02-03 03:42:26,Bill Payment,2833.96,Branch,Rent Payment,Failed,Mumbai,Customer_008,40,Chennai,Salary,Premium,202264.25,2024-03-07
+TXN000995,CUST0038,2025-04-30 21:49:47,Bill Payment,20143.98,UPI,Rent Payment,Successful,Kolkata,Customer_038,55,Bengaluru,Savings,Retail,177690.63,2016-08-29
+TXN000996,CUST0050,2025-06-23 23:41:57,Bill Payment,39778.72,Branch,Utility Provider,Pending,Jaipur,Customer_050,42,Hyderabad,Current,Premium,107194.35,2024-03-11
+TXN000997,CUST0043,2025-01-07 21:40:10,Online Purchase,9704.82,Branch,Utility Provider,Failed,Bengaluru,Customer_043,47,Mumbai,Salary,Business,246080.89,2017-02-07
+TXN000998,CUST0074,2025-07-01 15:19:42,Withdrawal,31904.45,Internet Banking,Branch Cash,Failed,Kolkata,Customer_074,75,Mumbai,Current,Retail,171311.51,2023-06-24
+TXN000999,CUST0024,2025-01-31 04:38:55,Withdrawal,6969.87,Mobile App,ATM Cash,Failed,Ahmedabad,Customer_024,42,Lucknow,Current,Business,64724.99,2022-03-16
+TXN001000,CUST0066,2025-10-26 19:42:08,ATM Withdrawal,37743.24,ATM,Branch Cash,Successful,Kolkata,Customer_066,65,Jaipur,Savings,Premium,72234.68,2018-05-12
